@@ -1,0 +1,27 @@
+{
+  "data": "data/complaints.csv",
+  "sample": 200000,
+  "seed": 42,
+  "test_ratio": 0.2,
+  "val_ratio": 0.15,
+  "tune": false,
+  "n_boot": 1000,
+  "models": [
+    "majority",
+    "product_rule",
+    "meta_lr",
+    "text_lr",
+    "fusion_lr",
+    "fusion_lgbm"
+  ],
+  "tfidf": {
+    "max_features": 20000,
+    "min_df": 2,
+    "ngram_range": [1, 2]
+  },
+  "lr": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 300
+  }
+}

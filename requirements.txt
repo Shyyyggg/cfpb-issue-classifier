@@ -1,3 +1,6 @@
 pytest>=8.0
 matplotlib>=3.8
 scikit-learn>=1.4
+pandas>=2.0
+# 可选：只有跑 fusion_lgbm 时需要
+# lightgbm>=4.0

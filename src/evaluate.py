@@ -39,6 +39,15 @@ def macro_f1(y_true: List[str], y_pred: List[str]) -> float:
     return sum(v["f1"] for v in per.values()) / len(per) if per else 0.0
 
 
+def weighted_f1(y_true: List[str], y_pred: List[str]) -> float:
+    """按真实支持数加权的 F1，补充宏 F1 对长尾类别过度敏感的问题。"""
+    if not y_true:
+        return 0.0
+    per = per_class_f1(y_true, y_pred)
+    total = len(y_true)
+    return sum(v["f1"] * v["support"] for v in per.values()) / total
+
+
 def accuracy(y_true: List[str], y_pred: List[str]) -> float:
     if not y_true:
         return 0.0

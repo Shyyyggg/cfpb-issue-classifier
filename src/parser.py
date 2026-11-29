@@ -56,6 +56,7 @@ class Complaint:
     company: str = UNKNOWN
     state: str = UNKNOWN
     zip_code: str = UNKNOWN
+    tags: str = UNKNOWN
     submitted_via: str = UNKNOWN
     company_response: str = UNKNOWN
     timely_response: str = UNKNOWN
@@ -110,6 +111,7 @@ def row_to_complaint(row: list) -> Complaint:
         company=(vals[7].strip('"') or UNKNOWN),
         state=(vals[8].upper() or UNKNOWN),
         zip_code=vals[9] or UNKNOWN,
+        tags=vals[10] or UNKNOWN,
         submitted_via=vals[11] or UNKNOWN,
         company_response=vals[13] or UNKNOWN,
         timely_response=vals[14] or UNKNOWN,
