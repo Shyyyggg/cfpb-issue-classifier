@@ -295,7 +295,10 @@ def build(md_path: Path, out_path: Path, body_pt=10.0, lh=1.30,
                         cand = p2
                         break
             if cand is not None:
-                doc.add_picture(str(cand), width=Cm(11.0))
+                # 单栏图（混淆条形图）给 9.3 cm，好和表 4 挤在同一页；
+                # 双面板图 1 需要宽度，保持 11 cm。
+                w = Cm(9.3) if "fig2" in str(cand) else Cm(11.0)
+                doc.add_picture(str(cand), width=w)
                 picpar = doc.paragraphs[-1]
                 picpar.alignment = WD_ALIGN_PARAGRAPH.CENTER
                 picpar.paragraph_format.keep_with_next = True

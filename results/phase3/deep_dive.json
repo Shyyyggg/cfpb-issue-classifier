@@ -1,0 +1,182 @@
+{
+  "config": {
+    "data": "D:/QQ/complaints.csv/complaints.csv",
+    "sample": 200000,
+    "seed": 42,
+    "n_boot": 1000,
+    "params": {
+      "meta_lr": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "fusion_lr": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "fusion_no_h_lr": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "text_lr": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      }
+    }
+  },
+  "split": {
+    "n_test": 16931,
+    "n_test_text": 1469,
+    "n_labels": 75
+  },
+  "models": {
+    "meta_lr": {
+      "macro_f1": 0.1511,
+      "accuracy": 0.168,
+      "seconds": 45.69,
+      "n": 16931
+    },
+    "fusion_lr": {
+      "macro_f1": 0.1868,
+      "accuracy": 0.2565,
+      "seconds": 282.93,
+      "n": 16931
+    },
+    "fusion_no_h_lr": {
+      "macro_f1": 0.1856,
+      "accuracy": 0.2564,
+      "seconds": 242.15,
+      "n": 16931
+    },
+    "text_lr": {
+      "macro_f1": 0.2547,
+      "accuracy": 0.388,
+      "seconds": 94.52,
+      "n": 1469
+    }
+  },
+  "subgroup_diffs": [
+    {
+      "pair": "融合 vs 元数据｜all",
+      "n": 16931,
+      "n_labels": 75,
+      "diff": 0.0355,
+      "ci95": [
+        0.0243,
+        0.0465
+      ],
+      "p_two_sided": 0.0,
+      "significant": true
+    },
+    {
+      "pair": "融合 vs 元数据｜有叙事",
+      "n": 1469,
+      "n_labels": 68,
+      "diff": 0.0952,
+      "ci95": [
+        0.0725,
+        0.1177
+      ],
+      "p_two_sided": 0.0,
+      "significant": true
+    },
+    {
+      "pair": "融合 vs 元数据｜无叙事",
+      "n": 15462,
+      "n_labels": 71,
+      "diff": 0.0097,
+      "ci95": [
+        -0.0,
+        0.0193
+      ],
+      "p_two_sided": 0.052,
+      "significant": false
+    },
+    {
+      "pair": "A3 vs A0｜all",
+      "n": 16931,
+      "n_labels": 75,
+      "diff": -0.001,
+      "ci95": [
+        -0.0074,
+        0.0053
+      ],
+      "p_two_sided": 0.754,
+      "significant": false
+    },
+    {
+      "pair": "A3 vs A0｜有叙事",
+      "n": 1469,
+      "n_labels": 68,
+      "diff": 0.003,
+      "ci95": [
+        -0.0042,
+        0.0118
+      ],
+      "p_two_sided": 0.448,
+      "significant": false
+    },
+    {
+      "pair": "A3 vs A0｜无叙事",
+      "n": 15462,
+      "n_labels": 71,
+      "diff": 0.0012,
+      "ci95": [
+        -0.0066,
+        0.0085
+      ],
+      "p_two_sided": 0.708,
+      "significant": false
+    },
+    {
+      "pair": "text_lr vs 融合｜有叙事",
+      "n": 1469,
+      "n_labels": 68,
+      "diff": -0.0123,
+      "ci95": [
+        -0.045,
+        0.0185
+      ],
+      "p_two_sided": 0.46,
+      "significant": false
+    }
+  ],
+  "inconsistency_fusion_vs_meta": {
+    "all": {
+      "n": 16931,
+      "both_right": 2491,
+      "a_right_b_wrong": 1852,
+      "a_wrong_b_right": 353,
+      "both_wrong": 12235
+    },
+    "有叙事": {
+      "n": 1469,
+      "both_right": 186,
+      "a_right_b_wrong": 339,
+      "a_wrong_b_right": 53,
+      "both_wrong": 891
+    },
+    "无叙事": {
+      "n": 15462,
+      "both_right": 2305,
+      "a_right_b_wrong": 1513,
+      "a_wrong_b_right": 300,
+      "both_wrong": 11344
+    }
+  },
+  "error_split": {
+    "total_errors": 12588,
+    "data_issue": 64,
+    "ambiguity": 6511,
+    "representation": {
+      "total": 6013,
+      "no_narrative": 5231,
+      "narr_lt_40": 0,
+      "narr_ge_40": 782
+    },
+    "shares": {
+      "data_issue": 0.0051,
+      "ambiguity": 0.5172,
+      "representation": 0.4777
+    }
+  }
+}

@@ -1,0 +1,4458 @@
+{
+  "config": {
+    "data": "D:/QQ/complaints.csv/complaints.csv",
+    "sample": 200000,
+    "seed": 42,
+    "test_ratio": 0.2,
+    "val_ratio": 0.15,
+    "models": [
+      "majority",
+      "product_rule",
+      "meta_lr",
+      "text_lr",
+      "fusion_lr",
+      "fusion_no_h_lr"
+    ],
+    "models_executed": [
+      "majority",
+      "product_rule",
+      "meta_lr",
+      "text_lr",
+      "fusion_lr",
+      "fusion_no_h_lr"
+    ],
+    "tune": true,
+    "n_boot": 1000,
+    "cut_date": "2024-07-01"
+  },
+  "split": {
+    "n_train": 34513,
+    "n_val": 6091,
+    "n_test": 44049,
+    "n_test_text": 11887,
+    "n_labels": 80,
+    "cut_date": "2024-07-01",
+    "test_start": "2024-07-01",
+    "dedup": {
+      "before": 200000,
+      "after": 84653,
+      "removed": 115347
+    }
+  },
+  "results": [
+    {
+      "model": "majority",
+      "mode": "rule",
+      "eval_subset": "full",
+      "params": {},
+      "params_from": "default",
+      "ablation_of": null,
+      "val": {
+        "n": 6091,
+        "n_labels": 74,
+        "n_tail_labels": 42,
+        "accuracy": 0.3254,
+        "macro_f1": 0.0066,
+        "macro_f1_ci95": [
+          0.0066,
+          0.0066
+        ],
+        "macro_f1_tail": 0.0117,
+        "weighted_f1": 0.1598
+      },
+      "test": {
+        "n": 44049,
+        "n_labels": 80,
+        "n_tail_labels": 60,
+        "accuracy": 0.4145,
+        "macro_f1": 0.0073,
+        "macro_f1_ci95": [
+          0.0073,
+          0.0073
+        ],
+        "macro_f1_tail": 0.0098,
+        "weighted_f1": 0.2429
+      },
+      "seconds": 227.61,
+      "per_class": [
+        {
+          "label": "Incorrect information on your report",
+          "support": 18257,
+          "precision": 0.4145,
+          "recall": 1.0,
+          "f1": 0.586
+        },
+        {
+          "label": "Improper use of your report",
+          "support": 7462,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "support": 5947,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Attempts to collect debt not owed",
+          "support": 2331,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Took or threatened to take negative or legal action",
+          "support": 1144,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing an account",
+          "support": 1062,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Written notification about debt",
+          "support": 967,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "False statements or representation",
+          "support": 786,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a purchase shown on your statement",
+          "support": 564,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Other transaction problem",
+          "support": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble during payment process",
+          "support": 338,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Dealing with your lender or servicer",
+          "support": 260,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Fraud or scam",
+          "support": 231,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "support": 231,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Communication tactics",
+          "support": 225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a lender or other company charging your account",
+          "support": 215,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Other features, terms, or problems",
+          "support": 212,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Closing an account",
+          "support": 204,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Fees or interest",
+          "support": 196,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a credit card",
+          "support": 186,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unable to get your credit report or credit score",
+          "support": 158,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay mortgage",
+          "support": 152,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Closing your account",
+          "support": 149,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Opening an account",
+          "support": 148,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem when making payments",
+          "support": 142,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing the loan or lease",
+          "support": 140,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem caused by your funds being low",
+          "support": 131,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Repossession",
+          "support": 122,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized transactions or other transaction problem",
+          "support": 120,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "support": 110,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Electronic communications",
+          "support": 93,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "support": 84,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to repay your loan",
+          "support": 82,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems at the end of the loan or lease",
+          "support": 80,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble using your card",
+          "support": 80,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan or lease",
+          "support": 76,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble accessing funds in your mobile or digital wallet",
+          "support": 76,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble using the card",
+          "support": 65,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Applying for a mortgage or refinancing an existing mortgage",
+          "support": 64,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Closing on a mortgage",
+          "support": 63,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Advertising and marketing, including promotional offers",
+          "support": 62,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Money was not available when promised",
+          "support": 57,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay your loan",
+          "support": 54,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "support": 50,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Confusing or missing disclosures",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Threatened to contact someone or share information improperly",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a purchase or transfer",
+          "support": 44,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing, opening, or closing your mobile wallet account",
+          "support": 35,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting the loan",
+          "support": 32,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unexpected or other fees",
+          "support": 29,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Other service problem",
+          "support": 27,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem getting a card or closing an account",
+          "support": 25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with customer service",
+          "support": 25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Didn't provide services promised",
+          "support": 24,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with the payoff process at the end of the loan",
+          "support": 23,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay your bill",
+          "support": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "support": 20,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Confusing or misleading advertising or marketing",
+          "support": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a line of credit",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Charged upfront or unexpected fees",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized withdrawals or charges",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Wrong amount charged or received",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Money was taken from your bank account on the wrong day or for the wrong amount",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't contact lender or servicer",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issues with repayment",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Loan payment wasn't credited to your account",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue where my lender is my school",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Lost or stolen money order",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem adding money",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Received a loan you didn't apply for",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue with income share agreement",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't stop withdrawals from your bank account",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "General",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Vehicle was repossessed or sold the vehicle",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with cash advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with overdraft",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems receiving the advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Was approved for a loan, but didn't receive the money",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Improper use of your report",
+          "pred": "Incorrect information on your report",
+          "count": 7462
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Incorrect information on your report",
+          "count": 5947
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Incorrect information on your report",
+          "count": 2331
+        },
+        {
+          "true": "Took or threatened to take negative or legal action",
+          "pred": "Incorrect information on your report",
+          "count": 1144
+        },
+        {
+          "true": "Managing an account",
+          "pred": "Incorrect information on your report",
+          "count": 1062
+        },
+        {
+          "true": "Written notification about debt",
+          "pred": "Incorrect information on your report",
+          "count": 967
+        },
+        {
+          "true": "False statements or representation",
+          "pred": "Incorrect information on your report",
+          "count": 786
+        },
+        {
+          "true": "Problem with a purchase shown on your statement",
+          "pred": "Incorrect information on your report",
+          "count": 564
+        },
+        {
+          "true": "Other transaction problem",
+          "pred": "Incorrect information on your report",
+          "count": 350
+        },
+        {
+          "true": "Trouble during payment process",
+          "pred": "Incorrect information on your report",
+          "count": 338
+        },
+        {
+          "true": "Dealing with your lender or servicer",
+          "pred": "Incorrect information on your report",
+          "count": 260
+        },
+        {
+          "true": "Fraud or scam",
+          "pred": "Incorrect information on your report",
+          "count": 231
+        },
+        {
+          "true": "Problem with fraud alerts or security freezes",
+          "pred": "Incorrect information on your report",
+          "count": 231
+        },
+        {
+          "true": "Communication tactics",
+          "pred": "Incorrect information on your report",
+          "count": 225
+        },
+        {
+          "true": "Problem with a lender or other company charging your account",
+          "pred": "Incorrect information on your report",
+          "count": 215
+        },
+        {
+          "true": "Other features, terms, or problems",
+          "pred": "Incorrect information on your report",
+          "count": 212
+        },
+        {
+          "true": "Closing an account",
+          "pred": "Incorrect information on your report",
+          "count": 204
+        },
+        {
+          "true": "Fees or interest",
+          "pred": "Incorrect information on your report",
+          "count": 196
+        },
+        {
+          "true": "Getting a credit card",
+          "pred": "Incorrect information on your report",
+          "count": 186
+        },
+        {
+          "true": "Unable to get your credit report or credit score",
+          "pred": "Incorrect information on your report",
+          "count": 158
+        }
+      ],
+      "subgroups": [
+        {
+          "n": 11887,
+          "n_labels": 77,
+          "n_tail_labels": 57,
+          "accuracy": 0.3113,
+          "macro_f1": 0.0062,
+          "macro_f1_ci95": [
+            0.0062,
+            0.0062
+          ],
+          "macro_f1_tail": 0.0083,
+          "weighted_f1": 0.1478,
+          "group": "有叙事"
+        },
+        {
+          "n": 32162,
+          "n_labels": 75,
+          "n_tail_labels": 56,
+          "accuracy": 0.4526,
+          "macro_f1": 0.0083,
+          "macro_f1_ci95": [
+            0.0083,
+            0.0083
+          ],
+          "macro_f1_tail": 0.0111,
+          "weighted_f1": 0.2821,
+          "group": "无叙事"
+        }
+      ]
+    },
+    {
+      "model": "product_rule",
+      "mode": "rule",
+      "eval_subset": "full",
+      "params": {},
+      "params_from": "default",
+      "ablation_of": null,
+      "val": {
+        "n": 6091,
+        "n_labels": 74,
+        "n_tail_labels": 42,
+        "accuracy": 0.4454,
+        "macro_f1": 0.0606,
+        "macro_f1_ci95": [
+          0.0598,
+          0.0618
+        ],
+        "macro_f1_tail": 0.0984,
+        "weighted_f1": 0.2898
+      },
+      "test": {
+        "n": 44049,
+        "n_labels": 80,
+        "n_tail_labels": 60,
+        "accuracy": 0.5117,
+        "macro_f1": 0.0546,
+        "macro_f1_ci95": [
+          0.0541,
+          0.0551
+        ],
+        "macro_f1_tail": 0.0728,
+        "weighted_f1": 0.3598
+      },
+      "seconds": 193.47,
+      "per_class": [
+        {
+          "label": "Incorrect information on your report",
+          "support": 18257,
+          "precision": 0.5655,
+          "recall": 0.982,
+          "f1": 0.7177
+        },
+        {
+          "label": "Improper use of your report",
+          "support": 7462,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "support": 5947,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Attempts to collect debt not owed",
+          "support": 2331,
+          "precision": 0.4168,
+          "recall": 1.0,
+          "f1": 0.5883
+        },
+        {
+          "label": "Took or threatened to take negative or legal action",
+          "support": 1144,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing an account",
+          "support": 1062,
+          "precision": 0.5976,
+          "recall": 1.0,
+          "f1": 0.7482
+        },
+        {
+          "label": "Written notification about debt",
+          "support": 967,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "False statements or representation",
+          "support": 786,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a purchase shown on your statement",
+          "support": 564,
+          "precision": 0.2796,
+          "recall": 1.0,
+          "f1": 0.437
+        },
+        {
+          "label": "Other transaction problem",
+          "support": 350,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble during payment process",
+          "support": 338,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Dealing with your lender or servicer",
+          "support": 260,
+          "precision": 0.5896,
+          "recall": 1.0,
+          "f1": 0.7418
+        },
+        {
+          "label": "Fraud or scam",
+          "support": 231,
+          "precision": 0.2379,
+          "recall": 1.0,
+          "f1": 0.3844
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "support": 231,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Communication tactics",
+          "support": 225,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a lender or other company charging your account",
+          "support": 215,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Other features, terms, or problems",
+          "support": 212,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Closing an account",
+          "support": 204,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Fees or interest",
+          "support": 196,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a credit card",
+          "support": 186,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unable to get your credit report or credit score",
+          "support": 158,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay mortgage",
+          "support": 152,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Closing your account",
+          "support": 149,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Opening an account",
+          "support": 148,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem when making payments",
+          "support": 142,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing the loan or lease",
+          "support": 140,
+          "precision": 0.1707,
+          "recall": 1.0,
+          "f1": 0.2917
+        },
+        {
+          "label": "Problem caused by your funds being low",
+          "support": 131,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Repossession",
+          "support": 122,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized transactions or other transaction problem",
+          "support": 120,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "support": 110,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Electronic communications",
+          "support": 93,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "support": 84,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to repay your loan",
+          "support": 82,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems at the end of the loan or lease",
+          "support": 80,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble using your card",
+          "support": 80,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan or lease",
+          "support": 76,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble accessing funds in your mobile or digital wallet",
+          "support": 76,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Trouble using the card",
+          "support": 65,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Applying for a mortgage or refinancing an existing mortgage",
+          "support": 64,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Closing on a mortgage",
+          "support": 63,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Advertising and marketing, including promotional offers",
+          "support": 62,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Money was not available when promised",
+          "support": 57,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay your loan",
+          "support": 54,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "support": 50,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Confusing or missing disclosures",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Threatened to contact someone or share information improperly",
+          "support": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a purchase or transfer",
+          "support": 44,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing, opening, or closing your mobile wallet account",
+          "support": 35,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting the loan",
+          "support": 32,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unexpected or other fees",
+          "support": 29,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Other service problem",
+          "support": 27,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem getting a card or closing an account",
+          "support": 25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with customer service",
+          "support": 25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Didn't provide services promised",
+          "support": 24,
+          "precision": 0.2963,
+          "recall": 1.0,
+          "f1": 0.4571
+        },
+        {
+          "label": "Problem with the payoff process at the end of the loan",
+          "support": 23,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay your bill",
+          "support": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "support": 20,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Confusing or misleading advertising or marketing",
+          "support": 18,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a line of credit",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Charged upfront or unexpected fees",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized withdrawals or charges",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Wrong amount charged or received",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Money was taken from your bank account on the wrong day or for the wrong amount",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't contact lender or servicer",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issues with repayment",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Loan payment wasn't credited to your account",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue where my lender is my school",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Lost or stolen money order",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem adding money",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Received a loan you didn't apply for",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue with income share agreement",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't stop withdrawals from your bank account",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "General",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Vehicle was repossessed or sold the vehicle",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with cash advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with overdraft",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems receiving the advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Was approved for a loan, but didn't receive the money",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Improper use of your report",
+          "pred": "Incorrect information on your report",
+          "count": 7413
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Incorrect information on your report",
+          "count": 5830
+        },
+        {
+          "true": "Took or threatened to take negative or legal action",
+          "pred": "Attempts to collect debt not owed",
+          "count": 1144
+        },
+        {
+          "true": "Written notification about debt",
+          "pred": "Attempts to collect debt not owed",
+          "count": 967
+        },
+        {
+          "true": "False statements or representation",
+          "pred": "Attempts to collect debt not owed",
+          "count": 786
+        },
+        {
+          "true": "Other transaction problem",
+          "pred": "Fraud or scam",
+          "count": 350
+        },
+        {
+          "true": "Communication tactics",
+          "pred": "Attempts to collect debt not owed",
+          "count": 225
+        },
+        {
+          "true": "Problem with fraud alerts or security freezes",
+          "pred": "Incorrect information on your report",
+          "count": 222
+        },
+        {
+          "true": "Problem with a lender or other company charging your account",
+          "pred": "Managing an account",
+          "count": 215
+        },
+        {
+          "true": "Other features, terms, or problems",
+          "pred": "Problem with a purchase shown on your statement",
+          "count": 212
+        },
+        {
+          "true": "Closing an account",
+          "pred": "Managing an account",
+          "count": 204
+        },
+        {
+          "true": "Fees or interest",
+          "pred": "Problem with a purchase shown on your statement",
+          "count": 196
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with a purchase shown on your statement",
+          "count": 190
+        },
+        {
+          "true": "Getting a credit card",
+          "pred": "Problem with a purchase shown on your statement",
+          "count": 186
+        },
+        {
+          "true": "Unable to get your credit report or credit score",
+          "pred": "Incorrect information on your report",
+          "count": 151
+        },
+        {
+          "true": "Closing your account",
+          "pred": "Problem with a purchase shown on your statement",
+          "count": 149
+        },
+        {
+          "true": "Opening an account",
+          "pred": "Managing an account",
+          "count": 148
+        },
+        {
+          "true": "Problem caused by your funds being low",
+          "pred": "Managing an account",
+          "count": 131
+        },
+        {
+          "true": "Repossession",
+          "pred": "Managing the loan or lease",
+          "count": 122
+        },
+        {
+          "true": "Unauthorized transactions or other transaction problem",
+          "pred": "Fraud or scam",
+          "count": 120
+        }
+      ],
+      "subgroups": [
+        {
+          "n": 11887,
+          "n_labels": 77,
+          "n_tail_labels": 57,
+          "accuracy": 0.4514,
+          "macro_f1": 0.0557,
+          "macro_f1_ci95": [
+            0.055,
+            0.0565
+          ],
+          "macro_f1_tail": 0.0752,
+          "weighted_f1": 0.297,
+          "group": "有叙事"
+        },
+        {
+          "n": 32162,
+          "n_labels": 75,
+          "n_tail_labels": 56,
+          "accuracy": 0.534,
+          "macro_f1": 0.059,
+          "macro_f1_ci95": [
+            0.0582,
+            0.0598
+          ],
+          "macro_f1_tail": 0.079,
+          "weighted_f1": 0.3835,
+          "group": "无叙事"
+        }
+      ]
+    },
+    {
+      "model": "meta_lr",
+      "mode": "meta",
+      "eval_subset": "full",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "params_from": "val_grid",
+      "ablation_of": null,
+      "val": {
+        "n": 6091,
+        "n_labels": 74,
+        "n_tail_labels": 42,
+        "accuracy": 0.1573,
+        "macro_f1": 0.1535,
+        "macro_f1_ci95": [
+          0.1328,
+          0.1713
+        ],
+        "macro_f1_tail": 0.1933,
+        "weighted_f1": 0.1871
+      },
+      "test": {
+        "n": 44049,
+        "n_labels": 80,
+        "n_tail_labels": 60,
+        "accuracy": 0.1452,
+        "macro_f1": 0.147,
+        "macro_f1_ci95": [
+          0.1384,
+          0.1547
+        ],
+        "macro_f1_tail": 0.1892,
+        "weighted_f1": 0.1752
+      },
+      "seconds": 268.13,
+      "per_class": [
+        {
+          "label": "Incorrect information on your report",
+          "support": 18257,
+          "precision": 0.5808,
+          "recall": 0.0734,
+          "f1": 0.1303
+        },
+        {
+          "label": "Improper use of your report",
+          "support": 7462,
+          "precision": 0.2577,
+          "recall": 0.1421,
+          "f1": 0.1831
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "support": 5947,
+          "precision": 0.1977,
+          "recall": 0.2425,
+          "f1": 0.2178
+        },
+        {
+          "label": "Attempts to collect debt not owed",
+          "support": 2331,
+          "precision": 0.4346,
+          "recall": 0.2252,
+          "f1": 0.2967
+        },
+        {
+          "label": "Took or threatened to take negative or legal action",
+          "support": 1144,
+          "precision": 0.1384,
+          "recall": 0.0848,
+          "f1": 0.1051
+        },
+        {
+          "label": "Managing an account",
+          "support": 1062,
+          "precision": 0.6338,
+          "recall": 0.0847,
+          "f1": 0.1495
+        },
+        {
+          "label": "Written notification about debt",
+          "support": 967,
+          "precision": 0.2712,
+          "recall": 0.2544,
+          "f1": 0.2625
+        },
+        {
+          "label": "False statements or representation",
+          "support": 786,
+          "precision": 0.1631,
+          "recall": 0.0967,
+          "f1": 0.1214
+        },
+        {
+          "label": "Problem with a purchase shown on your statement",
+          "support": 564,
+          "precision": 0.3606,
+          "recall": 0.133,
+          "f1": 0.1943
+        },
+        {
+          "label": "Other transaction problem",
+          "support": 350,
+          "precision": 0.637,
+          "recall": 0.5114,
+          "f1": 0.5674
+        },
+        {
+          "label": "Trouble during payment process",
+          "support": 338,
+          "precision": 0.6202,
+          "recall": 0.3817,
+          "f1": 0.4725
+        },
+        {
+          "label": "Dealing with your lender or servicer",
+          "support": 260,
+          "precision": 0.5815,
+          "recall": 0.7,
+          "f1": 0.6353
+        },
+        {
+          "label": "Fraud or scam",
+          "support": 231,
+          "precision": 0.2596,
+          "recall": 0.2641,
+          "f1": 0.2618
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "support": 231,
+          "precision": 0.0131,
+          "recall": 0.2381,
+          "f1": 0.0249
+        },
+        {
+          "label": "Communication tactics",
+          "support": 225,
+          "precision": 0.0628,
+          "recall": 0.1244,
+          "f1": 0.0835
+        },
+        {
+          "label": "Problem with a lender or other company charging your account",
+          "support": 215,
+          "precision": 0.1808,
+          "recall": 0.307,
+          "f1": 0.2276
+        },
+        {
+          "label": "Other features, terms, or problems",
+          "support": 212,
+          "precision": 0.1083,
+          "recall": 0.1226,
+          "f1": 0.115
+        },
+        {
+          "label": "Closing an account",
+          "support": 204,
+          "precision": 0.1581,
+          "recall": 0.2255,
+          "f1": 0.1859
+        },
+        {
+          "label": "Fees or interest",
+          "support": 196,
+          "precision": 0.1634,
+          "recall": 0.1684,
+          "f1": 0.1658
+        },
+        {
+          "label": "Getting a credit card",
+          "support": 186,
+          "precision": 0.1223,
+          "recall": 0.1828,
+          "f1": 0.1466
+        },
+        {
+          "label": "Unable to get your credit report or credit score",
+          "support": 158,
+          "precision": 0.0054,
+          "recall": 0.1519,
+          "f1": 0.0104
+        },
+        {
+          "label": "Struggling to pay mortgage",
+          "support": 152,
+          "precision": 0.3088,
+          "recall": 0.2763,
+          "f1": 0.2917
+        },
+        {
+          "label": "Closing your account",
+          "support": 149,
+          "precision": 0.1142,
+          "recall": 0.1946,
+          "f1": 0.1439
+        },
+        {
+          "label": "Opening an account",
+          "support": 148,
+          "precision": 0.1277,
+          "recall": 0.2838,
+          "f1": 0.1761
+        },
+        {
+          "label": "Problem when making payments",
+          "support": 142,
+          "precision": 0.1181,
+          "recall": 0.1197,
+          "f1": 0.1189
+        },
+        {
+          "label": "Managing the loan or lease",
+          "support": 140,
+          "precision": 0.2328,
+          "recall": 0.1929,
+          "f1": 0.2109
+        },
+        {
+          "label": "Problem caused by your funds being low",
+          "support": 131,
+          "precision": 0.0751,
+          "recall": 0.1221,
+          "f1": 0.093
+        },
+        {
+          "label": "Repossession",
+          "support": 122,
+          "precision": 0.2667,
+          "recall": 0.1311,
+          "f1": 0.1758
+        },
+        {
+          "label": "Unauthorized transactions or other transaction problem",
+          "support": 120,
+          "precision": 0.3252,
+          "recall": 0.4417,
+          "f1": 0.3746
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "support": 110,
+          "precision": 0.0031,
+          "recall": 0.1182,
+          "f1": 0.006
+        },
+        {
+          "label": "Electronic communications",
+          "support": 93,
+          "precision": 0.0375,
+          "recall": 0.1183,
+          "f1": 0.057
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "support": 84,
+          "precision": 0.2881,
+          "recall": 0.2024,
+          "f1": 0.2378
+        },
+        {
+          "label": "Struggling to repay your loan",
+          "support": 82,
+          "precision": 0.2222,
+          "recall": 0.2439,
+          "f1": 0.2326
+        },
+        {
+          "label": "Problems at the end of the loan or lease",
+          "support": 80,
+          "precision": 0.2286,
+          "recall": 0.3,
+          "f1": 0.2595
+        },
+        {
+          "label": "Trouble using your card",
+          "support": 80,
+          "precision": 0.0529,
+          "recall": 0.125,
+          "f1": 0.0743
+        },
+        {
+          "label": "Getting a loan or lease",
+          "support": 76,
+          "precision": 0.1776,
+          "recall": 0.3553,
+          "f1": 0.2368
+        },
+        {
+          "label": "Trouble accessing funds in your mobile or digital wallet",
+          "support": 76,
+          "precision": 0.2,
+          "recall": 0.0395,
+          "f1": 0.0659
+        },
+        {
+          "label": "Trouble using the card",
+          "support": 65,
+          "precision": 0.4464,
+          "recall": 0.3846,
+          "f1": 0.4132
+        },
+        {
+          "label": "Applying for a mortgage or refinancing an existing mortgage",
+          "support": 64,
+          "precision": 0.1212,
+          "recall": 0.25,
+          "f1": 0.1633
+        },
+        {
+          "label": "Closing on a mortgage",
+          "support": 63,
+          "precision": 0.1333,
+          "recall": 0.2222,
+          "f1": 0.1667
+        },
+        {
+          "label": "Advertising and marketing, including promotional offers",
+          "support": 62,
+          "precision": 0.0282,
+          "recall": 0.0806,
+          "f1": 0.0418
+        },
+        {
+          "label": "Money was not available when promised",
+          "support": 57,
+          "precision": 0.2,
+          "recall": 0.2456,
+          "f1": 0.2205
+        },
+        {
+          "label": "Struggling to pay your loan",
+          "support": 54,
+          "precision": 0.0265,
+          "recall": 0.0556,
+          "f1": 0.0359
+        },
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "support": 50,
+          "precision": 0.1961,
+          "recall": 0.8,
+          "f1": 0.315
+        },
+        {
+          "label": "Confusing or missing disclosures",
+          "support": 47,
+          "precision": 0.2812,
+          "recall": 0.1915,
+          "f1": 0.2278
+        },
+        {
+          "label": "Threatened to contact someone or share information improperly",
+          "support": 47,
+          "precision": 0.0097,
+          "recall": 0.1915,
+          "f1": 0.0185
+        },
+        {
+          "label": "Problem with a purchase or transfer",
+          "support": 44,
+          "precision": 0.1667,
+          "recall": 0.1364,
+          "f1": 0.15
+        },
+        {
+          "label": "Managing, opening, or closing your mobile wallet account",
+          "support": 35,
+          "precision": 0.1316,
+          "recall": 0.2857,
+          "f1": 0.1802
+        },
+        {
+          "label": "Getting the loan",
+          "support": 32,
+          "precision": 0.2857,
+          "recall": 0.3125,
+          "f1": 0.2985
+        },
+        {
+          "label": "Unexpected or other fees",
+          "support": 29,
+          "precision": 0.0741,
+          "recall": 0.069,
+          "f1": 0.0714
+        },
+        {
+          "label": "Other service problem",
+          "support": 27,
+          "precision": 0.1087,
+          "recall": 0.1852,
+          "f1": 0.137
+        },
+        {
+          "label": "Problem getting a card or closing an account",
+          "support": 25,
+          "precision": 0.1667,
+          "recall": 0.16,
+          "f1": 0.1633
+        },
+        {
+          "label": "Problem with customer service",
+          "support": 25,
+          "precision": 0.3333,
+          "recall": 0.16,
+          "f1": 0.2162
+        },
+        {
+          "label": "Didn't provide services promised",
+          "support": 24,
+          "precision": 0.3871,
+          "recall": 0.5,
+          "f1": 0.4364
+        },
+        {
+          "label": "Problem with the payoff process at the end of the loan",
+          "support": 23,
+          "precision": 0.1,
+          "recall": 0.1304,
+          "f1": 0.1132
+        },
+        {
+          "label": "Struggling to pay your bill",
+          "support": 22,
+          "precision": 0.0208,
+          "recall": 0.1818,
+          "f1": 0.0374
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "support": 20,
+          "precision": 0.1,
+          "recall": 0.05,
+          "f1": 0.0667
+        },
+        {
+          "label": "Confusing or misleading advertising or marketing",
+          "support": 18,
+          "precision": 0.0417,
+          "recall": 0.0556,
+          "f1": 0.0476
+        },
+        {
+          "label": "Getting a line of credit",
+          "support": 10,
+          "precision": 0.25,
+          "recall": 0.8,
+          "f1": 0.381
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "support": 10,
+          "precision": 0.0794,
+          "recall": 0.5,
+          "f1": 0.137
+        },
+        {
+          "label": "Charged upfront or unexpected fees",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized withdrawals or charges",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Wrong amount charged or received",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan",
+          "support": 7,
+          "precision": 0.0556,
+          "recall": 0.1429,
+          "f1": 0.08
+        },
+        {
+          "label": "Money was taken from your bank account on the wrong day or for the wrong amount",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't contact lender or servicer",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issues with repayment",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Loan payment wasn't credited to your account",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue where my lender is my school",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Lost or stolen money order",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem adding money",
+          "support": 4,
+          "precision": 0.0625,
+          "recall": 0.25,
+          "f1": 0.1
+        },
+        {
+          "label": "Received a loan you didn't apply for",
+          "support": 4,
+          "precision": 0.1364,
+          "recall": 0.75,
+          "f1": 0.2308
+        },
+        {
+          "label": "Issue with income share agreement",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't stop withdrawals from your bank account",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "General",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Vehicle was repossessed or sold the vehicle",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with cash advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with overdraft",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems receiving the advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Was approved for a loan, but didn't receive the money",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 4159
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 2574
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 2421
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 2354
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Improper use of your report",
+          "count": 2230
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 1626
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 1034
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 1002
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 972
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 775
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 765
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Improper use of your report",
+          "count": 752
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 741
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Incorrect information on your report",
+          "count": 515
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Incorrect information on your report",
+          "count": 420
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Written notification about debt",
+          "count": 408
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Threatened to contact someone or share information improperly",
+          "count": 369
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Took or threatened to take negative or legal action",
+          "count": 311
+        },
+        {
+          "true": "Took or threatened to take negative or legal action",
+          "pred": "Attempts to collect debt not owed",
+          "count": 250
+        },
+        {
+          "true": "Took or threatened to take negative or legal action",
+          "pred": "Threatened to contact someone or share information improperly",
+          "count": 230
+        }
+      ],
+      "subgroups": [
+        {
+          "n": 11887,
+          "n_labels": 77,
+          "n_tail_labels": 57,
+          "accuracy": 0.1631,
+          "macro_f1": 0.1623,
+          "macro_f1_ci95": [
+            0.1489,
+            0.1739
+          ],
+          "macro_f1_tail": 0.1953,
+          "weighted_f1": 0.1892,
+          "group": "有叙事"
+        },
+        {
+          "n": 32162,
+          "n_labels": 75,
+          "n_tail_labels": 56,
+          "accuracy": 0.1386,
+          "macro_f1": 0.1457,
+          "macro_f1_ci95": [
+            0.1356,
+            0.1563
+          ],
+          "macro_f1_tail": 0.1858,
+          "weighted_f1": 0.1703,
+          "group": "无叙事"
+        }
+      ]
+    },
+    {
+      "model": "text_lr",
+      "mode": "text",
+      "eval_subset": "text",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "params_from": "val_grid",
+      "ablation_of": null,
+      "val": {
+        "n": 3039,
+        "n_labels": 69,
+        "n_tail_labels": 31,
+        "accuracy": 0.3689,
+        "macro_f1": 0.2312,
+        "macro_f1_ci95": [
+          0.2116,
+          0.2507
+        ],
+        "macro_f1_tail": 0.3656,
+        "weighted_f1": 0.3977
+      },
+      "test": {
+        "n": 11887,
+        "n_labels": 77,
+        "n_tail_labels": 57,
+        "accuracy": 0.3347,
+        "macro_f1": 0.1997,
+        "macro_f1_ci95": [
+          0.1894,
+          0.2088
+        ],
+        "macro_f1_tail": 0.2655,
+        "weighted_f1": 0.3533
+      },
+      "seconds": 179.71,
+      "per_class": [
+        {
+          "label": "Incorrect information on your report",
+          "support": 3700,
+          "precision": 0.6606,
+          "recall": 0.2451,
+          "f1": 0.3576
+        },
+        {
+          "label": "Improper use of your report",
+          "support": 1817,
+          "precision": 0.63,
+          "recall": 0.344,
+          "f1": 0.445
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "support": 1492,
+          "precision": 0.2575,
+          "recall": 0.5402,
+          "f1": 0.3488
+        },
+        {
+          "label": "Attempts to collect debt not owed",
+          "support": 684,
+          "precision": 0.4251,
+          "recall": 0.1535,
+          "f1": 0.2256
+        },
+        {
+          "label": "Managing an account",
+          "support": 507,
+          "precision": 0.6414,
+          "recall": 0.2998,
+          "f1": 0.4086
+        },
+        {
+          "label": "Written notification about debt",
+          "support": 288,
+          "precision": 0.205,
+          "recall": 0.5451,
+          "f1": 0.2979
+        },
+        {
+          "label": "False statements or representation",
+          "support": 274,
+          "precision": 0.1856,
+          "recall": 0.0657,
+          "f1": 0.097
+        },
+        {
+          "label": "Problem with a purchase shown on your statement",
+          "support": 257,
+          "precision": 0.5785,
+          "recall": 0.7315,
+          "f1": 0.646
+        },
+        {
+          "label": "Other transaction problem",
+          "support": 219,
+          "precision": 0.2268,
+          "recall": 0.1005,
+          "f1": 0.1392
+        },
+        {
+          "label": "Took or threatened to take negative or legal action",
+          "support": 155,
+          "precision": 0.277,
+          "recall": 0.2645,
+          "f1": 0.2706
+        },
+        {
+          "label": "Trouble during payment process",
+          "support": 149,
+          "precision": 0.797,
+          "recall": 0.7114,
+          "f1": 0.7518
+        },
+        {
+          "label": "Problem with a lender or other company charging your account",
+          "support": 118,
+          "precision": 0.2418,
+          "recall": 0.3729,
+          "f1": 0.2933
+        },
+        {
+          "label": "Fraud or scam",
+          "support": 115,
+          "precision": 0.2652,
+          "recall": 0.4174,
+          "f1": 0.3243
+        },
+        {
+          "label": "Other features, terms, or problems",
+          "support": 113,
+          "precision": 0.3818,
+          "recall": 0.1858,
+          "f1": 0.25
+        },
+        {
+          "label": "Dealing with your lender or servicer",
+          "support": 109,
+          "precision": 0.4214,
+          "recall": 0.6147,
+          "f1": 0.5
+        },
+        {
+          "label": "Fees or interest",
+          "support": 109,
+          "precision": 0.5042,
+          "recall": 0.5505,
+          "f1": 0.5263
+        },
+        {
+          "label": "Closing an account",
+          "support": 103,
+          "precision": 0.3373,
+          "recall": 0.5534,
+          "f1": 0.4191
+        },
+        {
+          "label": "Communication tactics",
+          "support": 95,
+          "precision": 0.3621,
+          "recall": 0.4421,
+          "f1": 0.3981
+        },
+        {
+          "label": "Getting a credit card",
+          "support": 85,
+          "precision": 0.2677,
+          "recall": 0.4,
+          "f1": 0.3208
+        },
+        {
+          "label": "Closing your account",
+          "support": 83,
+          "precision": 0.3333,
+          "recall": 0.5181,
+          "f1": 0.4057
+        },
+        {
+          "label": "Problem caused by your funds being low",
+          "support": 79,
+          "precision": 0.7083,
+          "recall": 0.6456,
+          "f1": 0.6755
+        },
+        {
+          "label": "Managing the loan or lease",
+          "support": 77,
+          "precision": 0.2364,
+          "recall": 0.3377,
+          "f1": 0.2781
+        },
+        {
+          "label": "Opening an account",
+          "support": 74,
+          "precision": 0.3158,
+          "recall": 0.4865,
+          "f1": 0.383
+        },
+        {
+          "label": "Problem when making payments",
+          "support": 69,
+          "precision": 0.1789,
+          "recall": 0.3188,
+          "f1": 0.2292
+        },
+        {
+          "label": "Unable to get your credit report or credit score",
+          "support": 61,
+          "precision": 0.2298,
+          "recall": 0.6066,
+          "f1": 0.3333
+        },
+        {
+          "label": "Unauthorized transactions or other transaction problem",
+          "support": 59,
+          "precision": 0.1133,
+          "recall": 0.3898,
+          "f1": 0.1756
+        },
+        {
+          "label": "Repossession",
+          "support": 57,
+          "precision": 0.5,
+          "recall": 0.0526,
+          "f1": 0.0952
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "support": 53,
+          "precision": 0.0508,
+          "recall": 0.1698,
+          "f1": 0.0783
+        },
+        {
+          "label": "Struggling to pay mortgage",
+          "support": 53,
+          "precision": 0.5,
+          "recall": 0.5849,
+          "f1": 0.5391
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "support": 52,
+          "precision": 0.4068,
+          "recall": 0.4615,
+          "f1": 0.4324
+        },
+        {
+          "label": "Struggling to repay your loan",
+          "support": 50,
+          "precision": 0.425,
+          "recall": 0.34,
+          "f1": 0.3778
+        },
+        {
+          "label": "Electronic communications",
+          "support": 42,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan or lease",
+          "support": 41,
+          "precision": 0.197,
+          "recall": 0.3171,
+          "f1": 0.243
+        },
+        {
+          "label": "Problems at the end of the loan or lease",
+          "support": 41,
+          "precision": 0.4,
+          "recall": 0.3902,
+          "f1": 0.3951
+        },
+        {
+          "label": "Trouble using your card",
+          "support": 41,
+          "precision": 0.2653,
+          "recall": 0.3171,
+          "f1": 0.2889
+        },
+        {
+          "label": "Trouble accessing funds in your mobile or digital wallet",
+          "support": 39,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "support": 38,
+          "precision": 0.3571,
+          "recall": 0.5263,
+          "f1": 0.4255
+        },
+        {
+          "label": "Advertising and marketing, including promotional offers",
+          "support": 36,
+          "precision": 0.32,
+          "recall": 0.4444,
+          "f1": 0.3721
+        },
+        {
+          "label": "Closing on a mortgage",
+          "support": 36,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        {
+          "label": "Trouble using the card",
+          "support": 35,
+          "precision": 0.5294,
+          "recall": 0.7714,
+          "f1": 0.6279
+        },
+        {
+          "label": "Applying for a mortgage or refinancing an existing mortgage",
+          "support": 34,
+          "precision": 0.3939,
+          "recall": 0.3824,
+          "f1": 0.3881
+        },
+        {
+          "label": "Money was not available when promised",
+          "support": 31,
+          "precision": 0.2188,
+          "recall": 0.2258,
+          "f1": 0.2222
+        },
+        {
+          "label": "Struggling to pay your loan",
+          "support": 27,
+          "precision": 0.0405,
+          "recall": 0.1111,
+          "f1": 0.0594
+        },
+        {
+          "label": "Confusing or missing disclosures",
+          "support": 25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "support": 22,
+          "precision": 0.0714,
+          "recall": 0.0455,
+          "f1": 0.0556
+        },
+        {
+          "label": "Threatened to contact someone or share information improperly",
+          "support": 20,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with a purchase or transfer",
+          "support": 19,
+          "precision": 0.0541,
+          "recall": 0.1053,
+          "f1": 0.0714
+        },
+        {
+          "label": "Getting the loan",
+          "support": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Other service problem",
+          "support": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with the payoff process at the end of the loan",
+          "support": 16,
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2
+        },
+        {
+          "label": "Unexpected or other fees",
+          "support": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Managing, opening, or closing your mobile wallet account",
+          "support": 15,
+          "precision": 0.1111,
+          "recall": 0.2,
+          "f1": 0.1429
+        },
+        {
+          "label": "Problem with customer service",
+          "support": 14,
+          "precision": 0.3333,
+          "recall": 0.0714,
+          "f1": 0.1176
+        },
+        {
+          "label": "Didn't provide services promised",
+          "support": 13,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Confusing or misleading advertising or marketing",
+          "support": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem getting a card or closing an account",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "support": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a line of credit",
+          "support": 8,
+          "precision": 0.1111,
+          "recall": 0.125,
+          "f1": 0.1176
+        },
+        {
+          "label": "Unauthorized withdrawals or charges",
+          "support": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Struggling to pay your bill",
+          "support": 6,
+          "precision": 0.1,
+          "recall": 0.1667,
+          "f1": 0.125
+        },
+        {
+          "label": "Money was taken from your bank account on the wrong day or for the wrong amount",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Wrong amount charged or received",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Loan payment wasn't credited to your account",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't contact lender or servicer",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Charged upfront or unexpected fees",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue where my lender is my school",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue with income share agreement",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Received a loan you didn't apply for",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issues with repayment",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem adding money",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Lost or stolen money order",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with cash advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with overdraft",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems receiving the advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Was approved for a loan, but didn't receive the money",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 1465
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 556
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Improper use of your report",
+          "count": 256
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Incorrect information on your report",
+          "count": 218
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Written notification about debt",
+          "count": 186
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Incorrect information on your report",
+          "count": 117
+        },
+        {
+          "true": "False statements or representation",
+          "pred": "Written notification about debt",
+          "count": 105
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Written notification about debt",
+          "count": 105
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 103
+        },
+        {
+          "true": "Other transaction problem",
+          "pred": "Unauthorized transactions or other transaction problem",
+          "count": 82
+        },
+        {
+          "true": "Managing an account",
+          "pred": "Problem with a lender or other company charging your account",
+          "count": 79
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Incorrect information on your report",
+          "count": 72
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 71
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Improper use of your report",
+          "count": 69
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Written notification about debt",
+          "count": 61
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Written notification about debt",
+          "count": 60
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 56
+        },
+        {
+          "true": "Managing an account",
+          "pred": "Closing an account",
+          "count": 55
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 52
+        },
+        {
+          "true": "Other transaction problem",
+          "pred": "Fraud or scam",
+          "count": 47
+        }
+      ],
+      "subgroups": [
+        {
+          "n": 11887,
+          "n_labels": 77,
+          "n_tail_labels": 57,
+          "accuracy": 0.3347,
+          "macro_f1": 0.1997,
+          "macro_f1_ci95": [
+            0.1897,
+            0.2087
+          ],
+          "macro_f1_tail": 0.2655,
+          "weighted_f1": 0.3533,
+          "group": "有叙事"
+        },
+        {
+          "group": "无叙事",
+          "n": 0
+        }
+      ]
+    },
+    {
+      "model": "fusion_lr",
+      "mode": "fusion",
+      "eval_subset": "full",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "params_from": "val_grid",
+      "ablation_of": null,
+      "val": {
+        "n": 6091,
+        "n_labels": 74,
+        "n_tail_labels": 42,
+        "accuracy": 0.298,
+        "macro_f1": 0.2054,
+        "macro_f1_ci95": [
+          0.1847,
+          0.2219
+        ],
+        "macro_f1_tail": 0.2877,
+        "weighted_f1": 0.3344
+      },
+      "test": {
+        "n": 44049,
+        "n_labels": 80,
+        "n_tail_labels": 60,
+        "accuracy": 0.2372,
+        "macro_f1": 0.1861,
+        "macro_f1_ci95": [
+          0.1769,
+          0.195
+        ],
+        "macro_f1_tail": 0.2398,
+        "weighted_f1": 0.2557
+      },
+      "seconds": 661.5,
+      "per_class": [
+        {
+          "label": "Incorrect information on your report",
+          "support": 18257,
+          "precision": 0.6476,
+          "recall": 0.1275,
+          "f1": 0.2131
+        },
+        {
+          "label": "Improper use of your report",
+          "support": 7462,
+          "precision": 0.303,
+          "recall": 0.2919,
+          "f1": 0.2973
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "support": 5947,
+          "precision": 0.2053,
+          "recall": 0.429,
+          "f1": 0.2777
+        },
+        {
+          "label": "Attempts to collect debt not owed",
+          "support": 2331,
+          "precision": 0.4792,
+          "recall": 0.2716,
+          "f1": 0.3467
+        },
+        {
+          "label": "Took or threatened to take negative or legal action",
+          "support": 1144,
+          "precision": 0.1718,
+          "recall": 0.0734,
+          "f1": 0.1029
+        },
+        {
+          "label": "Managing an account",
+          "support": 1062,
+          "precision": 0.6835,
+          "recall": 0.1911,
+          "f1": 0.2987
+        },
+        {
+          "label": "Written notification about debt",
+          "support": 967,
+          "precision": 0.2754,
+          "recall": 0.3702,
+          "f1": 0.3158
+        },
+        {
+          "label": "False statements or representation",
+          "support": 786,
+          "precision": 0.177,
+          "recall": 0.0763,
+          "f1": 0.1067
+        },
+        {
+          "label": "Problem with a purchase shown on your statement",
+          "support": 564,
+          "precision": 0.677,
+          "recall": 0.4273,
+          "f1": 0.5239
+        },
+        {
+          "label": "Other transaction problem",
+          "support": 350,
+          "precision": 0.65,
+          "recall": 0.4086,
+          "f1": 0.5018
+        },
+        {
+          "label": "Trouble during payment process",
+          "support": 338,
+          "precision": 0.7425,
+          "recall": 0.5118,
+          "f1": 0.606
+        },
+        {
+          "label": "Dealing with your lender or servicer",
+          "support": 260,
+          "precision": 0.5951,
+          "recall": 0.7462,
+          "f1": 0.6621
+        },
+        {
+          "label": "Fraud or scam",
+          "support": 231,
+          "precision": 0.3143,
+          "recall": 0.4286,
+          "f1": 0.3626
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "support": 231,
+          "precision": 0.0428,
+          "recall": 0.2684,
+          "f1": 0.0739
+        },
+        {
+          "label": "Communication tactics",
+          "support": 225,
+          "precision": 0.1325,
+          "recall": 0.2444,
+          "f1": 0.1719
+        },
+        {
+          "label": "Problem with a lender or other company charging your account",
+          "support": 215,
+          "precision": 0.2317,
+          "recall": 0.3535,
+          "f1": 0.2799
+        },
+        {
+          "label": "Other features, terms, or problems",
+          "support": 212,
+          "precision": 0.1784,
+          "recall": 0.2028,
+          "f1": 0.1898
+        },
+        {
+          "label": "Closing an account",
+          "support": 204,
+          "precision": 0.241,
+          "recall": 0.3627,
+          "f1": 0.2896
+        },
+        {
+          "label": "Fees or interest",
+          "support": 196,
+          "precision": 0.3144,
+          "recall": 0.3112,
+          "f1": 0.3128
+        },
+        {
+          "label": "Getting a credit card",
+          "support": 186,
+          "precision": 0.1948,
+          "recall": 0.4462,
+          "f1": 0.2712
+        },
+        {
+          "label": "Unable to get your credit report or credit score",
+          "support": 158,
+          "precision": 0.0166,
+          "recall": 0.2342,
+          "f1": 0.031
+        },
+        {
+          "label": "Struggling to pay mortgage",
+          "support": 152,
+          "precision": 0.3832,
+          "recall": 0.4211,
+          "f1": 0.4013
+        },
+        {
+          "label": "Closing your account",
+          "support": 149,
+          "precision": 0.2234,
+          "recall": 0.2953,
+          "f1": 0.2543
+        },
+        {
+          "label": "Opening an account",
+          "support": 148,
+          "precision": 0.2213,
+          "recall": 0.3514,
+          "f1": 0.2715
+        },
+        {
+          "label": "Problem when making payments",
+          "support": 142,
+          "precision": 0.2097,
+          "recall": 0.1831,
+          "f1": 0.1955
+        },
+        {
+          "label": "Managing the loan or lease",
+          "support": 140,
+          "precision": 0.3179,
+          "recall": 0.3429,
+          "f1": 0.3299
+        },
+        {
+          "label": "Problem caused by your funds being low",
+          "support": 131,
+          "precision": 0.2687,
+          "recall": 0.3282,
+          "f1": 0.2955
+        },
+        {
+          "label": "Repossession",
+          "support": 122,
+          "precision": 0.3061,
+          "recall": 0.123,
+          "f1": 0.1754
+        },
+        {
+          "label": "Unauthorized transactions or other transaction problem",
+          "support": 120,
+          "precision": 0.3243,
+          "recall": 0.4,
+          "f1": 0.3582
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "support": 110,
+          "precision": 0.0067,
+          "recall": 0.1273,
+          "f1": 0.0128
+        },
+        {
+          "label": "Electronic communications",
+          "support": 93,
+          "precision": 0.0282,
+          "recall": 0.0645,
+          "f1": 0.0392
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "support": 84,
+          "precision": 0.3253,
+          "recall": 0.3214,
+          "f1": 0.3234
+        },
+        {
+          "label": "Struggling to repay your loan",
+          "support": 82,
+          "precision": 0.2667,
+          "recall": 0.2927,
+          "f1": 0.2791
+        },
+        {
+          "label": "Problems at the end of the loan or lease",
+          "support": 80,
+          "precision": 0.2989,
+          "recall": 0.325,
+          "f1": 0.3114
+        },
+        {
+          "label": "Trouble using your card",
+          "support": 80,
+          "precision": 0.1376,
+          "recall": 0.1875,
+          "f1": 0.1587
+        },
+        {
+          "label": "Getting a loan or lease",
+          "support": 76,
+          "precision": 0.252,
+          "recall": 0.4211,
+          "f1": 0.3153
+        },
+        {
+          "label": "Trouble accessing funds in your mobile or digital wallet",
+          "support": 76,
+          "precision": 0.1,
+          "recall": 0.0132,
+          "f1": 0.0233
+        },
+        {
+          "label": "Trouble using the card",
+          "support": 65,
+          "precision": 0.4364,
+          "recall": 0.3692,
+          "f1": 0.4
+        },
+        {
+          "label": "Applying for a mortgage or refinancing an existing mortgage",
+          "support": 64,
+          "precision": 0.1835,
+          "recall": 0.3125,
+          "f1": 0.2312
+        },
+        {
+          "label": "Closing on a mortgage",
+          "support": 63,
+          "precision": 0.2286,
+          "recall": 0.254,
+          "f1": 0.2406
+        },
+        {
+          "label": "Advertising and marketing, including promotional offers",
+          "support": 62,
+          "precision": 0.1224,
+          "recall": 0.1935,
+          "f1": 0.15
+        },
+        {
+          "label": "Money was not available when promised",
+          "support": 57,
+          "precision": 0.209,
+          "recall": 0.2456,
+          "f1": 0.2258
+        },
+        {
+          "label": "Struggling to pay your loan",
+          "support": 54,
+          "precision": 0.0167,
+          "recall": 0.037,
+          "f1": 0.023
+        },
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "support": 50,
+          "precision": 0.1897,
+          "recall": 0.88,
+          "f1": 0.3121
+        },
+        {
+          "label": "Confusing or missing disclosures",
+          "support": 47,
+          "precision": 0.25,
+          "recall": 0.2128,
+          "f1": 0.2299
+        },
+        {
+          "label": "Threatened to contact someone or share information improperly",
+          "support": 47,
+          "precision": 0.005,
+          "recall": 0.0638,
+          "f1": 0.0092
+        },
+        {
+          "label": "Problem with a purchase or transfer",
+          "support": 44,
+          "precision": 0.1842,
+          "recall": 0.1591,
+          "f1": 0.1707
+        },
+        {
+          "label": "Managing, opening, or closing your mobile wallet account",
+          "support": 35,
+          "precision": 0.1415,
+          "recall": 0.4286,
+          "f1": 0.2128
+        },
+        {
+          "label": "Getting the loan",
+          "support": 32,
+          "precision": 0.2895,
+          "recall": 0.3438,
+          "f1": 0.3143
+        },
+        {
+          "label": "Unexpected or other fees",
+          "support": 29,
+          "precision": 0.1111,
+          "recall": 0.069,
+          "f1": 0.0851
+        },
+        {
+          "label": "Other service problem",
+          "support": 27,
+          "precision": 0.0909,
+          "recall": 0.1852,
+          "f1": 0.122
+        },
+        {
+          "label": "Problem getting a card or closing an account",
+          "support": 25,
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1": 0.2
+        },
+        {
+          "label": "Problem with customer service",
+          "support": 25,
+          "precision": 0.3077,
+          "recall": 0.16,
+          "f1": 0.2105
+        },
+        {
+          "label": "Didn't provide services promised",
+          "support": 24,
+          "precision": 0.4545,
+          "recall": 0.4167,
+          "f1": 0.4348
+        },
+        {
+          "label": "Problem with the payoff process at the end of the loan",
+          "support": 23,
+          "precision": 0.1364,
+          "recall": 0.1304,
+          "f1": 0.1333
+        },
+        {
+          "label": "Struggling to pay your bill",
+          "support": 22,
+          "precision": 0.0078,
+          "recall": 0.0455,
+          "f1": 0.0132
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "support": 20,
+          "precision": 0.125,
+          "recall": 0.05,
+          "f1": 0.0714
+        },
+        {
+          "label": "Confusing or misleading advertising or marketing",
+          "support": 18,
+          "precision": 0.0667,
+          "recall": 0.0556,
+          "f1": 0.0606
+        },
+        {
+          "label": "Getting a line of credit",
+          "support": 10,
+          "precision": 0.25,
+          "recall": 0.8,
+          "f1": 0.381
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "support": 10,
+          "precision": 0.1143,
+          "recall": 0.4,
+          "f1": 0.1778
+        },
+        {
+          "label": "Charged upfront or unexpected fees",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized withdrawals or charges",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Wrong amount charged or received",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Money was taken from your bank account on the wrong day or for the wrong amount",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't contact lender or servicer",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issues with repayment",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Loan payment wasn't credited to your account",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue where my lender is my school",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Lost or stolen money order",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem adding money",
+          "support": 4,
+          "precision": 0.1667,
+          "recall": 0.25,
+          "f1": 0.2
+        },
+        {
+          "label": "Received a loan you didn't apply for",
+          "support": 4,
+          "precision": 0.1875,
+          "recall": 0.75,
+          "f1": 0.3
+        },
+        {
+          "label": "Issue with income share agreement",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't stop withdrawals from your bank account",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "General",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Vehicle was repossessed or sold the vehicle",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with cash advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with overdraft",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems receiving the advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Was approved for a loan, but didn't receive the money",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 7067
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Improper use of your report",
+          "count": 3755
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 2712
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 1308
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 1219
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Improper use of your report",
+          "count": 1163
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 803
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Incorrect information on your report",
+          "count": 694
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Written notification about debt",
+          "count": 562
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Incorrect information on your report",
+          "count": 521
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 494
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 456
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 368
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 353
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 323
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Threatened to contact someone or share information improperly",
+          "count": 242
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 235
+        },
+        {
+          "true": "Took or threatened to take negative or legal action",
+          "pred": "Attempts to collect debt not owed",
+          "count": 231
+        },
+        {
+          "true": "Written notification about debt",
+          "pred": "Attempts to collect debt not owed",
+          "count": 217
+        },
+        {
+          "true": "Managing an account",
+          "pred": "Problem with a lender or other company charging your account",
+          "count": 198
+        }
+      ],
+      "subgroups": [
+        {
+          "n": 11887,
+          "n_labels": 77,
+          "n_tail_labels": 57,
+          "accuracy": 0.3548,
+          "macro_f1": 0.2478,
+          "macro_f1_ci95": [
+            0.2335,
+            0.26
+          ],
+          "macro_f1_tail": 0.308,
+          "weighted_f1": 0.3959,
+          "group": "有叙事"
+        },
+        {
+          "n": 32162,
+          "n_labels": 75,
+          "n_tail_labels": 56,
+          "accuracy": 0.1937,
+          "macro_f1": 0.1408,
+          "macro_f1_ci95": [
+            0.1296,
+            0.1507
+          ],
+          "macro_f1_tail": 0.18,
+          "weighted_f1": 0.1997,
+          "group": "无叙事"
+        }
+      ]
+    },
+    {
+      "model": "fusion_no_h_lr",
+      "mode": "fusion_no_indicator",
+      "eval_subset": "full",
+      "params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "params_from": "fusion_lr",
+      "ablation_of": "fusion_lr",
+      "val": {
+        "n": 6091,
+        "n_labels": 74,
+        "n_tail_labels": 42,
+        "accuracy": 0.2947,
+        "macro_f1": 0.2047,
+        "macro_f1_ci95": [
+          0.1827,
+          0.2225
+        ],
+        "macro_f1_tail": 0.2798,
+        "weighted_f1": 0.3367
+      },
+      "test": {
+        "n": 44049,
+        "n_labels": 80,
+        "n_tail_labels": 60,
+        "accuracy": 0.2479,
+        "macro_f1": 0.1839,
+        "macro_f1_ci95": [
+          0.1749,
+          0.1924
+        ],
+        "macro_f1_tail": 0.2415,
+        "weighted_f1": 0.2805
+      },
+      "seconds": 356.63,
+      "per_class": [
+        {
+          "label": "Incorrect information on your report",
+          "support": 18257,
+          "precision": 0.6306,
+          "recall": 0.1798,
+          "f1": 0.2798
+        },
+        {
+          "label": "Improper use of your report",
+          "support": 7462,
+          "precision": 0.3238,
+          "recall": 0.2402,
+          "f1": 0.2758
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "support": 5947,
+          "precision": 0.2102,
+          "recall": 0.3999,
+          "f1": 0.2755
+        },
+        {
+          "label": "Attempts to collect debt not owed",
+          "support": 2331,
+          "precision": 0.4764,
+          "recall": 0.3072,
+          "f1": 0.3735
+        },
+        {
+          "label": "Took or threatened to take negative or legal action",
+          "support": 1144,
+          "precision": 0.1737,
+          "recall": 0.0787,
+          "f1": 0.1083
+        },
+        {
+          "label": "Managing an account",
+          "support": 1062,
+          "precision": 0.6879,
+          "recall": 0.1827,
+          "f1": 0.2887
+        },
+        {
+          "label": "Written notification about debt",
+          "support": 967,
+          "precision": 0.2775,
+          "recall": 0.365,
+          "f1": 0.3153
+        },
+        {
+          "label": "False statements or representation",
+          "support": 786,
+          "precision": 0.1745,
+          "recall": 0.0852,
+          "f1": 0.1145
+        },
+        {
+          "label": "Problem with a purchase shown on your statement",
+          "support": 564,
+          "precision": 0.6657,
+          "recall": 0.4238,
+          "f1": 0.5179
+        },
+        {
+          "label": "Other transaction problem",
+          "support": 350,
+          "precision": 0.6364,
+          "recall": 0.4,
+          "f1": 0.4912
+        },
+        {
+          "label": "Trouble during payment process",
+          "support": 338,
+          "precision": 0.7276,
+          "recall": 0.5296,
+          "f1": 0.613
+        },
+        {
+          "label": "Dealing with your lender or servicer",
+          "support": 260,
+          "precision": 0.592,
+          "recall": 0.7423,
+          "f1": 0.6587
+        },
+        {
+          "label": "Fraud or scam",
+          "support": 231,
+          "precision": 0.2925,
+          "recall": 0.4026,
+          "f1": 0.3388
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "support": 231,
+          "precision": 0.0408,
+          "recall": 0.2641,
+          "f1": 0.0706
+        },
+        {
+          "label": "Communication tactics",
+          "support": 225,
+          "precision": 0.1259,
+          "recall": 0.2267,
+          "f1": 0.1619
+        },
+        {
+          "label": "Problem with a lender or other company charging your account",
+          "support": 215,
+          "precision": 0.227,
+          "recall": 0.3674,
+          "f1": 0.2806
+        },
+        {
+          "label": "Other features, terms, or problems",
+          "support": 212,
+          "precision": 0.1741,
+          "recall": 0.2028,
+          "f1": 0.1874
+        },
+        {
+          "label": "Closing an account",
+          "support": 204,
+          "precision": 0.2435,
+          "recall": 0.3676,
+          "f1": 0.293
+        },
+        {
+          "label": "Fees or interest",
+          "support": 196,
+          "precision": 0.3247,
+          "recall": 0.3214,
+          "f1": 0.3231
+        },
+        {
+          "label": "Getting a credit card",
+          "support": 186,
+          "precision": 0.2055,
+          "recall": 0.4409,
+          "f1": 0.2803
+        },
+        {
+          "label": "Unable to get your credit report or credit score",
+          "support": 158,
+          "precision": 0.0151,
+          "recall": 0.2342,
+          "f1": 0.0283
+        },
+        {
+          "label": "Struggling to pay mortgage",
+          "support": 152,
+          "precision": 0.3861,
+          "recall": 0.4013,
+          "f1": 0.3935
+        },
+        {
+          "label": "Closing your account",
+          "support": 149,
+          "precision": 0.2233,
+          "recall": 0.3087,
+          "f1": 0.2592
+        },
+        {
+          "label": "Opening an account",
+          "support": 148,
+          "precision": 0.209,
+          "recall": 0.3446,
+          "f1": 0.2602
+        },
+        {
+          "label": "Problem when making payments",
+          "support": 142,
+          "precision": 0.208,
+          "recall": 0.1831,
+          "f1": 0.1948
+        },
+        {
+          "label": "Managing the loan or lease",
+          "support": 140,
+          "precision": 0.2941,
+          "recall": 0.3214,
+          "f1": 0.3072
+        },
+        {
+          "label": "Problem caused by your funds being low",
+          "support": 131,
+          "precision": 0.237,
+          "recall": 0.313,
+          "f1": 0.2697
+        },
+        {
+          "label": "Repossession",
+          "support": 122,
+          "precision": 0.2941,
+          "recall": 0.123,
+          "f1": 0.1734
+        },
+        {
+          "label": "Unauthorized transactions or other transaction problem",
+          "support": 120,
+          "precision": 0.3356,
+          "recall": 0.4167,
+          "f1": 0.3717
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "support": 110,
+          "precision": 0.0058,
+          "recall": 0.1273,
+          "f1": 0.011
+        },
+        {
+          "label": "Electronic communications",
+          "support": 93,
+          "precision": 0.037,
+          "recall": 0.0753,
+          "f1": 0.0496
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "support": 84,
+          "precision": 0.3529,
+          "recall": 0.3571,
+          "f1": 0.355
+        },
+        {
+          "label": "Struggling to repay your loan",
+          "support": 82,
+          "precision": 0.2717,
+          "recall": 0.3049,
+          "f1": 0.2874
+        },
+        {
+          "label": "Problems at the end of the loan or lease",
+          "support": 80,
+          "precision": 0.2955,
+          "recall": 0.325,
+          "f1": 0.3095
+        },
+        {
+          "label": "Trouble using your card",
+          "support": 80,
+          "precision": 0.1228,
+          "recall": 0.175,
+          "f1": 0.1443
+        },
+        {
+          "label": "Getting a loan or lease",
+          "support": 76,
+          "precision": 0.2441,
+          "recall": 0.4079,
+          "f1": 0.3054
+        },
+        {
+          "label": "Trouble accessing funds in your mobile or digital wallet",
+          "support": 76,
+          "precision": 0.0909,
+          "recall": 0.0132,
+          "f1": 0.023
+        },
+        {
+          "label": "Trouble using the card",
+          "support": 65,
+          "precision": 0.4483,
+          "recall": 0.4,
+          "f1": 0.4228
+        },
+        {
+          "label": "Applying for a mortgage or refinancing an existing mortgage",
+          "support": 64,
+          "precision": 0.1892,
+          "recall": 0.3281,
+          "f1": 0.24
+        },
+        {
+          "label": "Closing on a mortgage",
+          "support": 63,
+          "precision": 0.2329,
+          "recall": 0.2698,
+          "f1": 0.25
+        },
+        {
+          "label": "Advertising and marketing, including promotional offers",
+          "support": 62,
+          "precision": 0.1043,
+          "recall": 0.1935,
+          "f1": 0.1356
+        },
+        {
+          "label": "Money was not available when promised",
+          "support": 57,
+          "precision": 0.2,
+          "recall": 0.2281,
+          "f1": 0.2131
+        },
+        {
+          "label": "Struggling to pay your loan",
+          "support": 54,
+          "precision": 0.0172,
+          "recall": 0.037,
+          "f1": 0.0235
+        },
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "support": 50,
+          "precision": 0.1982,
+          "recall": 0.9,
+          "f1": 0.3249
+        },
+        {
+          "label": "Confusing or missing disclosures",
+          "support": 47,
+          "precision": 0.2727,
+          "recall": 0.1915,
+          "f1": 0.225
+        },
+        {
+          "label": "Threatened to contact someone or share information improperly",
+          "support": 47,
+          "precision": 0.0048,
+          "recall": 0.0638,
+          "f1": 0.009
+        },
+        {
+          "label": "Problem with a purchase or transfer",
+          "support": 44,
+          "precision": 0.2,
+          "recall": 0.1591,
+          "f1": 0.1772
+        },
+        {
+          "label": "Managing, opening, or closing your mobile wallet account",
+          "support": 35,
+          "precision": 0.1429,
+          "recall": 0.4,
+          "f1": 0.2105
+        },
+        {
+          "label": "Getting the loan",
+          "support": 32,
+          "precision": 0.2821,
+          "recall": 0.3438,
+          "f1": 0.3099
+        },
+        {
+          "label": "Unexpected or other fees",
+          "support": 29,
+          "precision": 0.1,
+          "recall": 0.069,
+          "f1": 0.0816
+        },
+        {
+          "label": "Other service problem",
+          "support": 27,
+          "precision": 0.1,
+          "recall": 0.2222,
+          "f1": 0.1379
+        },
+        {
+          "label": "Problem getting a card or closing an account",
+          "support": 25,
+          "precision": 0.1739,
+          "recall": 0.16,
+          "f1": 0.1667
+        },
+        {
+          "label": "Problem with customer service",
+          "support": 25,
+          "precision": 0.4167,
+          "recall": 0.2,
+          "f1": 0.2703
+        },
+        {
+          "label": "Didn't provide services promised",
+          "support": 24,
+          "precision": 0.4483,
+          "recall": 0.5417,
+          "f1": 0.4906
+        },
+        {
+          "label": "Problem with the payoff process at the end of the loan",
+          "support": 23,
+          "precision": 0.1364,
+          "recall": 0.1304,
+          "f1": 0.1333
+        },
+        {
+          "label": "Struggling to pay your bill",
+          "support": 22,
+          "precision": 0.0083,
+          "recall": 0.0455,
+          "f1": 0.014
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "support": 20,
+          "precision": 0.1667,
+          "recall": 0.05,
+          "f1": 0.0769
+        },
+        {
+          "label": "Confusing or misleading advertising or marketing",
+          "support": 18,
+          "precision": 0.0625,
+          "recall": 0.0556,
+          "f1": 0.0588
+        },
+        {
+          "label": "Getting a line of credit",
+          "support": 10,
+          "precision": 0.25,
+          "recall": 0.7,
+          "f1": 0.3684
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "support": 10,
+          "precision": 0.1,
+          "recall": 0.4,
+          "f1": 0.16
+        },
+        {
+          "label": "Charged upfront or unexpected fees",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Unauthorized withdrawals or charges",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Wrong amount charged or received",
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Getting a loan",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Money was taken from your bank account on the wrong day or for the wrong amount",
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't contact lender or servicer",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issues with repayment",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Loan payment wasn't credited to your account",
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Issue where my lender is my school",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Lost or stolen money order",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem adding money",
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Received a loan you didn't apply for",
+          "support": 4,
+          "precision": 0.1429,
+          "recall": 0.5,
+          "f1": 0.2222
+        },
+        {
+          "label": "Issue with income share agreement",
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Can't stop withdrawals from your bank account",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "General",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Vehicle was repossessed or sold the vehicle",
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with cash advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problem with overdraft",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Problems receiving the advance",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label": "Was approved for a loan, but didn't receive the money",
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 6419
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Improper use of your report",
+          "count": 2785
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with a company's investigation into an existing problem",
+          "count": 2433
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 1443
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 1396
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Incorrect information on your report",
+          "count": 1068
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Improper use of your report",
+          "count": 878
+        },
+        {
+          "true": "Incorrect information on your report",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 826
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Incorrect information on your report",
+          "count": 789
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 556
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Written notification about debt",
+          "count": 544
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 538
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Credit monitoring or identity theft protection services",
+          "count": 430
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Unable to get your credit report or credit score",
+          "count": 399
+        },
+        {
+          "true": "Improper use of your report",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 343
+        },
+        {
+          "true": "Took or threatened to take negative or legal action",
+          "pred": "Attempts to collect debt not owed",
+          "count": 270
+        },
+        {
+          "true": "Attempts to collect debt not owed",
+          "pred": "Threatened to contact someone or share information improperly",
+          "count": 246
+        },
+        {
+          "true": "Problem with a company's investigation into an existing problem",
+          "pred": "Problem with fraud alerts or security freezes",
+          "count": 241
+        },
+        {
+          "true": "Written notification about debt",
+          "pred": "Attempts to collect debt not owed",
+          "count": 232
+        },
+        {
+          "true": "Managing an account",
+          "pred": "Problem with a lender or other company charging your account",
+          "count": 210
+        }
+      ],
+      "subgroups": [
+        {
+          "n": 11887,
+          "n_labels": 77,
+          "n_tail_labels": 57,
+          "accuracy": 0.3579,
+          "macro_f1": 0.2455,
+          "macro_f1_ci95": [
+            0.2316,
+            0.256
+          ],
+          "macro_f1_tail": 0.3105,
+          "weighted_f1": 0.3965,
+          "group": "有叙事"
+        },
+        {
+          "n": 32162,
+          "n_labels": 75,
+          "n_tail_labels": 56,
+          "accuracy": 0.2073,
+          "macro_f1": 0.1483,
+          "macro_f1_ci95": [
+            0.1376,
+            0.1585
+          ],
+          "macro_f1_tail": 0.1907,
+          "weighted_f1": 0.2368,
+          "group": "无叙事"
+        }
+      ]
+    }
+  ],
+  "paired_vs": "fusion_lr",
+  "comparisons": [
+    {
+      "model": "majority",
+      "vs": "fusion_lr",
+      "diff": -0.1783,
+      "ci95": [
+        -0.1876,
+        -0.1696
+      ],
+      "p_two_sided": 0.0,
+      "significant": true
+    },
+    {
+      "model": "product_rule",
+      "vs": "fusion_lr",
+      "diff": -0.1311,
+      "ci95": [
+        -0.1401,
+        -0.1223
+      ],
+      "p_two_sided": 0.0,
+      "significant": true
+    },
+    {
+      "model": "meta_lr",
+      "vs": "fusion_lr",
+      "diff": -0.0391,
+      "ci95": [
+        -0.0459,
+        -0.0328
+      ],
+      "p_two_sided": 0.0,
+      "significant": true
+    },
+    {
+      "model": "fusion_no_h_lr",
+      "vs": "fusion_lr",
+      "diff": -0.0023,
+      "ci95": [
+        -0.0084,
+        0.0036
+      ],
+      "p_two_sided": 0.452,
+      "significant": false
+    }
+  ],
+  "protocol": [
+    {
+      "ablation": "fusion_no_h_lr",
+      "base": "fusion_lr",
+      "same_params": true,
+      "ablation_not_self_tuned": true,
+      "same_eval_subset_full": true,
+      "same_test_n": true,
+      "same_test_labels": true,
+      "subgroups_reported": true
+    }
+  ]
+}
