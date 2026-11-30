@@ -45,7 +45,7 @@ python -m src.evaluate --data data/sample.csv --sample 4000 --seed 42
 ## 运行测试
 
 ```bash
-pytest tests/ -v        # 40 个测试（阶段 2 的 31 个 + 阶段 3 的 9 个）
+pytest tests/ -v        # 49 个测试（阶段 2 的 31 个 + 阶段 3 的 18 个）
 ```
 
 ## 一键验证（推荐）
@@ -89,7 +89,7 @@ python -m scripts.run_phase3 --data data/sample.csv --sample 5000 \
 
 # 全量对照（需要本地 complaints.csv）
 python -m scripts.run_phase3 --data /path/to/complaints.csv --sample 200000 \
-  --models majority,product_rule,meta_lr,text_lr,fusion_lr,fusion_lgbm \
+  --models majority,product_rule,meta_lr,text_lr,fusion_lr,fusion_no_h_lr,fusion_lgbm \
   --tune --n-boot 1000 --out results/phase3/results.json
 ```
 
@@ -116,7 +116,7 @@ src/eda.py          探索性分析（阶段 2）
 src/text_baseline.py TF-IDF + 逻辑回归文本基线（阶段 2）
 src/datadict.py     数据字典生成（阶段 2）
 src/features.py     阶段 3 特征：元数据/文本/融合，只在训练集 fit
-src/models.py       阶段 3 模型：规则、元数据 LR、文本 LR、融合 LR、LightGBM
+src/models.py       阶段 3 模型：规则、元数据 LR、文本 LR、融合 LR、消融 A3（fusion_no_h_lr）、LightGBM
 src/metrics.py      阶段 3 统一评估：固定标签宏 F1、bootstrap CI、配对检验
 src/experiment.py   阶段 3 实验流程：缓存 split、时间验证集、测试集只评估一次
 scripts/            阶段 3 一键实验入口

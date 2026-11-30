@@ -8,6 +8,7 @@ models.py — 阶段 3 的模型工厂。
   meta_lr       : 元数据 one-hot + 逻辑回归，可解释的元数据单线
   text_lr       : TF-IDF + 逻辑回归，阶段 2 文本基线
   fusion_lr     : 元数据 + 文本 + has_narrative，可解释的融合模型
+  fusion_no_h_lr: 元数据 + 文本，去掉 has_narrative，消融 A3 用
   fusion_lgbm   : 元数据 + 文本 SVD + has_narrative，非线性融合模型
 """
 from __future__ import annotations
@@ -23,7 +24,20 @@ MODEL_MODES: Dict[str, str] = {
     "meta_lr": "meta",
     "text_lr": "text",
     "fusion_lr": "fusion",
+    "fusion_no_h_lr": "fusion_no_indicator",
     "fusion_lgbm": "fusion_svd",
+}
+
+# 使用逻辑回归的模型名。experiment.py 的选参网格复用这一集合，
+# 保证 fusion_no_h_lr 与 fusion_lr 走完全相同的选参协议（A3 可比的前提）。
+LR_MODELS = frozenset({"meta_lr", "text_lr", "fusion_lr", "fusion_no_h_lr"})
+
+# 消融模型 -> 基准模型。
+# 消融模型**不单独选参**，直接继承基准模型在同一次运行里选出的超参：
+# 只有这样，A0 与 A3 的差值才只反映“特征少了指示变量”这一件事，
+# 而不会混入“两者各自调参调到了不同 C”的差异。
+ABLATION_OF: Dict[str, str] = {
+    "fusion_no_h_lr": "fusion_lr",
 }
 
 
@@ -65,7 +79,7 @@ def make_model(name: str, seed: int = 42, **kwargs):
     if name == "product_rule":
         return ProductRuleModel()
 
-    if name in {"meta_lr", "text_lr", "fusion_lr"}:
+    if name in LR_MODELS:
         params = dict(
             C=1.0,
             max_iter=300,

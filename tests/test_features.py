@@ -58,6 +58,44 @@ def test_svd_modes_run():
     assert builder.transform(df, "fusion_svd").shape[0] == len(df)
 
 
+def test_fusion_no_indicator_drops_only_the_indicator():
+    """A3 成立的前提：去指示变量的融合矩阵 = 融合矩阵去掉最后一列。
+
+    两者只要有任何别的差异，A3 的 Δ 就不能归因于指示变量。
+    """
+    df = _frame()
+    builder = FeatureBuilder(min_frequency=1, min_company_count=1).fit(df)
+    full = builder.transform(df, "fusion")
+    no_ind = builder.transform(df, "fusion_no_indicator")
+
+    assert no_ind.shape[0] == full.shape[0]
+    assert no_ind.shape[1] + 1 == full.shape[1]
+
+    # 列数 = 元数据块 + 文本块，没有多余列
+    expected_cols = (
+        builder.transform(df, "meta").shape[1] + builder.transform(df, "text").shape[1]
+    )
+    assert no_ind.shape[1] == expected_cols
+
+    # 前 no_ind.shape[1] 列与融合矩阵逐元素相同
+    assert (full.tocsc()[:, : no_ind.shape[1]] != no_ind.tocsc()).nnz == 0
+
+    # 被去掉的那一列正是 has_narrative
+    indicator = np.asarray(full.tocsc()[:, -1].todense()).ravel()
+    assert np.array_equal(indicator, df["has_narrative"].to_numpy(dtype=float))
+
+
+def test_fusion_no_h_lr_is_registered_as_lr_model():
+    """消融 A3 的模型必须与 fusion_lr 同族（同一选参协议），否则不可比。"""
+    from sklearn.linear_model import LogisticRegression
+
+    from src.models import LR_MODELS, MODEL_MODES, make_model
+
+    assert MODEL_MODES["fusion_no_h_lr"] == "fusion_no_indicator"
+    assert "fusion_no_h_lr" in LR_MODELS
+    assert isinstance(make_model("fusion_no_h_lr"), LogisticRegression)
+
+
 def test_unknown_category_is_ignored():
     train = _frame()
     builder = FeatureBuilder(min_frequency=1, min_company_count=1).fit(train)

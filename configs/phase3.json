@@ -12,6 +12,7 @@
     "meta_lr",
     "text_lr",
     "fusion_lr",
+    "fusion_no_h_lr",
     "fusion_lgbm"
   ],
   "tfidf": {

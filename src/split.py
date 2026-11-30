@@ -33,12 +33,24 @@ def temporal_sort(complaints: List[Complaint]) -> List[Complaint]:
     return sorted(complaints, key=lambda c: (c.date_received, c.complaint_id))
 
 
-def temporal_split(complaints: List[Complaint], test_ratio: float = 0.2
+def temporal_split(complaints: List[Complaint], test_ratio: float = 0.2,
+                   cut_date: str = None
                    ) -> Tuple[List[Complaint], List[Complaint]]:
     """
     时间外划分：前 (1-test_ratio) 作训练，后 test_ratio 作测试。
-    不洗牌——顺序本身就是要保证"训练时间早于测试时间"。
+    不洗牌——顺序本身就是要保证"训练时间早于测试集"。
+
+    cut_date 给定时改用固定日期切分（"2024-07-01" 这种），此时忽略 test_ratio。
+    固定日期切点是用来做稳健性检验的：如果结论只在某一个切点上成立，
+    说明它依赖那个时间点的类别构成，而不是稳定的规律。
     """
+    if cut_date:
+        ordered = temporal_sort(complaints)
+        head = [c for c in ordered if (c.date_received or "") < cut_date]
+        tail = [c for c in ordered if (c.date_received or "") >= cut_date]
+        if not head or not tail:
+            raise ValueError(f"切分日期 {cut_date} 把数据切空了")
+        return head, tail
     if not 0 < test_ratio < 1:
         raise ValueError("test_ratio 必须在 (0,1) 区间")
     ordered = temporal_sort(complaints)

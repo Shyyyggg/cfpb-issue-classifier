@@ -1,0 +1,43 @@
+{
+  "model": "fusion_lr",
+  "params": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "split": {
+    "n_train": 57563,
+    "n_val": 10159,
+    "n_test": 16931,
+    "n_labels": 75
+  },
+  "rows": [
+    {
+      "max_iter": 300,
+      "n_iter_used": 90,
+      "converged": true,
+      "fit_seconds": 132.0,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868,
+      "macro_f1_ci95": [
+        0.1701,
+        0.2023
+      ],
+      "macro_f1_tail": 0.2372,
+      "weighted_f1": 0.2817
+    },
+    {
+      "max_iter": 2000,
+      "n_iter_used": 90,
+      "converged": true,
+      "fit_seconds": 113.3,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868,
+      "macro_f1_ci95": [
+        0.1701,
+        0.2023
+      ],
+      "macro_f1_tail": 0.2372,
+      "weighted_f1": 0.2817
+    }
+  ]
+}

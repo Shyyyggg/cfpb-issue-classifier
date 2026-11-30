@@ -10,3 +10,14 @@ venv/
 complaints.csv
 data/cache/
 *.bak
+
+# 运行日志可重现且体积大（lgbm_pair.log 有 6 MB），不入库
+results/**/*.log
+
+# 冒烟/快速验证跑出来的中间结果，不是提交口径
+results/phase3/smoke*.json
+results/phase3/a3_quickcheck.json
+
+# 逐条预测矩阵可由 run_deep_dive 重建，体积大不入库
+results/phase3/preds_*.npz
+

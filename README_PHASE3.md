@@ -6,7 +6,7 @@
 
 ```text
 src/features.py     元数据 / 文本 / 融合特征；只在训练集 fit
-src/models.py       6 个模型：majority、product_rule、meta_lr、text_lr、fusion_lr、fusion_lgbm
+src/models.py       7 个模型：majority、product_rule、meta_lr、text_lr、fusion_lr、fusion_no_h_lr（消融 A3）、fusion_lgbm
 src/metrics.py      固定标签宏 F1、分层 bootstrap CI、配对检验、子组、混淆对
 src/experiment.py   统一实验流程：缓存 split -> 时间验证集 -> 选参 -> 测试集只评估一次
 scripts/run_phase3.py  一键入口
@@ -28,7 +28,7 @@ pip install -r requirements.txt
 python -m scripts.run_phase3 ^
   --data data/sample.csv ^
   --sample 5000 ^
-  --models majority,product_rule,meta_lr,text_lr,fusion_lr ^
+  --models majority,product_rule,meta_lr,text_lr,fusion_lr,fusion_no_h_lr ^
   --n-boot 200 ^
   --out results/phase3/smoke.json
 ```
@@ -39,7 +39,7 @@ python -m scripts.run_phase3 ^
 python -m scripts.run_phase3 ^
   --data /path/to/complaints.csv ^
   --sample 200000 ^
-  --models majority,product_rule,meta_lr,text_lr,fusion_lr,fusion_lgbm ^
+  --models majority,product_rule,meta_lr,text_lr,fusion_lr,fusion_no_h_lr,fusion_lgbm ^
   --tune ^
   --n-boot 1000 ^
   --out results/phase3/results.json
@@ -55,10 +55,10 @@ pytest tests/ -v
 
 ## 验证状态
 
-- 仓库完整测试 `pytest tests/ -v`：**40 个测试通过**（含阶段 2 回归）。
-- `tests/test_features.py`、`tests/test_metrics.py` 共 9 个阶段 3 单元测试通过。
-- 5 个模型（majority / product_rule / meta_lr / text_lr / fusion_lr）已在
-  `data/sample.csv` 上完成冒烟实验。
+- 仓库完整测试 `pytest tests/ -v`：**49 个测试通过**（含阶段 2 回归）。
+- 阶段 3 单元测试 18 个：`test_features.py` 6、`test_metrics.py` 5、`test_ablation_protocol.py` 7。
+- 6 个模型（majority / product_rule / meta_lr / text_lr / fusion_lr / fusion_no_h_lr）已在
+  `data/sample.csv` 上完成冒烟实验（`results/phase3/smoke_a3.json`）。
 - 注意：sample.csv 太小，冒烟分数没有参考意义，只用于验证代码路径。
 
 全量 `complaints.csv` 的正式结果需要本地运行，不能把 sample 的数字写进报告。
@@ -79,6 +79,31 @@ pytest tests/ -v
 - 超参数只在训练集内部的时间验证集上选；测试集只评估一次。
 - 公司名只保留训练集出现 ≥50 次的取值，其余归 `OTHER`，避免高基数过拟合。
 
+### 消融 A3（去掉 has_narrative 指示变量）
+
+`FeatureBuilder.transform` 的 `mode="fusion_no_indicator"` 输出 `[M; T]`，
+与 `mode="fusion"` 的 `[M; T; h]` **只差最后一列**，列顺序与数值完全一致
+（`tests/test_features.py::test_fusion_no_indicator_drops_only_the_indicator` 守住这一点）。
+
+用途：A0（fusion_lr）与 A3（fusion_no_h_lr）的差值，才是“告诉模型有没有叙事”
+这件事本身的贡献；A0 与 A1（meta_lr）的差值则混合了文本内容与指示变量两种效应。
+
+### 消融对比的五条硬约束（`check_ablation_protocol` 自动校验，不满足直接抛错）
+
+| 约束 | 落实方式 |
+|---|---|
+| 同名模型 | A3 与 A0 同为 `LogisticRegression`，只是 `mode` 不同；结果里 `ablation_of="fusion_lr"` |
+| 同一超参 | A3 **不选参**，`run_one(fixed_params=...)` 直接继承 A0 本轮的 `params`，`params_from="fusion_lr"` |
+| 全量测试 | 两者 `eval_subset="full"`，测试 `n` 与 `n_labels` 相同 |
+| 同一次运行 | `order_models()` 保证 A0 先跑、A3 后跑，同一 split 缓存、同一 seed、同一份 `results.json`；只请求 A3 时会自动补上 A0 |
+| 分整体和子组 | `results[].test` 给整体指标，`results[].subgroups` 给“有叙事 / 无叙事”两组（各自用自己的标签集） |
+
+`run_phase3.py` 结束时会打印一行校验结论，例如：
+`fusion_no_h_lr vs fusion_lr：同名模型=✓，同一超参=✓，全量测试=✓，同一标签集=✓，子组报告=✓`
+
+`results.json` 的 `protocol` 字段记录同一份校验结果，`comparisons` 里已有
+`fusion_no_h_lr vs fusion_lr` 的配对 bootstrap 差值、95% CI 与 p 值。
+
 ### 缺失文本
 
 约 77% 的记录没有叙事。空叙事得到全零 TF-IDF，另加 `has_narrative` 指示变量；融合模型可以自己学“有没有文本”的差异。
@@ -89,19 +114,23 @@ pytest tests/ -v
 
 ## 结果文件
 
-`results/phase3/results.json` 包含：
+本阶段的结果按用途分三批保存（没有合并成单个 `results.json`，因为三次运行的时间与内存条件不同）：
 
-- `split`：训练/验证/测试样本数、有叙事测试数、去重统计；
-- `results[]`：每个模型的 accuracy、macro F1、95% CI、尾部宏 F1、weighted F1、耗时、每类指标、Top 混淆对、有/无叙事子组；
-- `comparisons[]`：各模型相对 `fusion_lr` 的配对 bootstrap 差值、CI、p 值。
+- `results/phase3/a3_200k.json`：A0（`fusion_lr`）与 A3（`fusion_no_h_lr`）的同一次运行，含消融协议自检；
+- `results/phase3/core_5.json`：五个模型（含 `text_lr`）的第二批，A0 数值与上一批逐位一致；
+- `results/phase3/lgbm_pair.json`：A0 与 M4（`fusion_lgbm`）的配对运行；
+- `results/phase3/convergence_200k.json`：`max_iter=300` vs `2000` 的收敛检验。
 
-报告里的核心表可以直接由 `format_table(payload)` 生成。
+每个文件都包含 `split`、`results[]`（accuracy / macro F1 / 95% CI / 尾部宏 F1 / 每类指标 / Top 混淆对 / 子组）、`comparisons[]`（相对 `fusion_lr` 的配对 bootstrap）。报告里的核心表由 `format_table(payload)` 生成。
 
-## 下一步要补的
+## 提交状态
 
-1. 在 `configs/phase3.json` 里把 `models` 和超参数固定下来，跑 3 个种子，报告均值±标准差。
-2. 补 `notebooks/03_error_analysis.ipynb`：混淆矩阵、每类 F1 vs support、模型不一致案例、50 条人工错误归类。
-3. 用 `fusion_lr` vs `text_lr` vs `meta_lr` 的配对 CI 写“模型选择决策”，不要只选宏 F1 最高。
-4. 生成图表：核心比较（带 CI）、子组对比、消融、混淆矩阵。
-5. 报告按指导 6–8 页，结构：建模假设 → 方法 → 实验方案 → 结果 → 错误分析 → 模型选择 → 局限 → 下一阶段 → 贡献 → 参考。
-6. 打 tag：`phase-3-submission`。
+已完成：三批主结果、消融协议校验、收敛检验、两图、报告 PDF、双人标注表（`annotation_sheet.csv`）。
+
+下一步（详见报告 §9）：
+
+1. 逐条预测落盘 → 补 §6.5 的不一致计数与 §6.4 的 48.2% 内部细分（`scripts/run_deep_dive.py` 已实现）；
+2. 子组内配对 bootstrap，为表 3 的三处差值补区间；
+3. 第二时间切点（`--cut-date 2024-07-01`）；
+4. 三种子 42／43／44，报均值±标准差；
+5. 两人各标 200 条，用 `scripts/compute_kappa.py` 算 Cohen's κ。

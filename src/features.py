@@ -78,11 +78,17 @@ class FeatureBuilder:
     """在训练集上 fit，在任意 split 上 transform。
 
     mode:
-      meta        -> 仅元数据 one-hot
-      text        -> 仅 TF-IDF
-      fusion      -> 元数据 + TF-IDF + has_narrative
-      text_svd    -> TF-IDF 的 SVD 稠密表示（给 LightGBM 用）
-      fusion_svd  -> 元数据 + SVD + has_narrative
+      meta                 -> 仅元数据 one-hot（= 消融 A1 的特征面）
+      text                 -> 仅 TF-IDF（= 消融 A2 的特征面）
+      fusion               -> 元数据 + TF-IDF + has_narrative（= 完整模型 A0）
+      fusion_no_indicator  -> 元数据 + TF-IDF，去掉 has_narrative（= 消融 A3）
+      text_svd             -> TF-IDF 的 SVD 稠密表示（给 LightGBM 用）
+      fusion_svd           -> 元数据 + SVD + has_narrative
+
+    消融关系：fusion_no_indicator 与 fusion 的差别**只有最后一列指示变量**，
+    其余列顺序与数值完全一致，因此两者指标之差可直接归因于“是否告诉模型
+    这条投诉有没有叙事”。这是 A3 能成立的前提，由
+    tests/test_features.py::test_fusion_no_indicator_drops_only_the_indicator 守住。
     """
 
     def __init__(
@@ -168,6 +174,11 @@ class FeatureBuilder:
 
         if mode == "text":
             return text
+
+        # 消融 A3：融合但去掉 has_narrative 指示变量。
+        # 必须在构造 indicator 之前返回——这条分支的本意就是“不碰指示变量”。
+        if mode == "fusion_no_indicator":
+            return hstack([meta, text], format="csr")
 
         indicator = csr_matrix(
             df[["has_narrative"]].to_numpy(dtype=np.float32)
