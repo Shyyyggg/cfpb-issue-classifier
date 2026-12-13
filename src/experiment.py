@@ -99,6 +99,19 @@ def load_split(
     return payload
 
 
+def load_cached_split(cache_path: str | Path) -> Dict:
+    """直接从缓存 pkl 载入固定 split。
+
+    原始 8.9GB CSV 不随仓库分发（体积与许可），复现时只要有缓存就能跑；
+    缓存由 `load_split()` 首次运行时生成，键里带数据指纹，不会被别的样本覆盖。
+    """
+    cache_path = Path(cache_path)
+    if not cache_path.exists():
+        raise FileNotFoundError(f"找不到 split 缓存：{cache_path}，请先跑 load_split() 生成")
+    with open(cache_path, "rb") as f:
+        return pickle.load(f)
+
+
 def temporal_validation_split(
     train: Sequence[Complaint], val_ratio: float = 0.15
 ) -> tuple:

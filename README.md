@@ -6,8 +6,10 @@
 - **阶段 1**（tag `phase-1-submission`）：问题定义 + 规则基线原型。
 - **阶段 2**（tag `phase-2-submission`）：数据与实验设计——数据字典、
   探索性分析、防泄漏时间外划分、TF-IDF + 逻辑回归文本基线。
-- **阶段 3**（进行中）：比较建模研究——统一评估口径、元数据/文本/融合
+- **阶段 3**（tag `phase-3-submission`）：比较建模研究——统一评估口径、元数据/文本/融合
   多方法对照、bootstrap 置信区间、消融与错误分析。见 `README_PHASE3.md`。
+- **阶段 4**（tag `phase-4-submission.1`）：集成系统与评估——把 A0 固化成可加载产物，
+  提供 HTTP（FastAPI）与 CLI 两个入口，含输入校验、置信度弃权、结构化日志与系统级评估。
 
 ## 环境设置
 
@@ -97,11 +99,33 @@ python -m scripts.run_phase3 --data /path/to/complaints.csv --sample 200000 \
 文本与融合模型，并用 bootstrap CI 和配对检验判断差异是否显著。
 详细说明见 `README_PHASE3.md`。
 
+## 阶段 4 集成系统（HTTP + CLI）
+
+```bash
+# 1) 固化模型产物（读 data/cache 里的固定 split，不重扫 CSV）
+python -m scripts.train_final
+
+# 2) 启动接口，OpenAPI 文档在 /docs
+python -m scripts.serve_api --host 127.0.0.1 --port 8000
+
+# 3) 命令行等价用法
+python -m scripts.predict_cli --product "Credit card" --narrative "I disputed a charge ..."
+
+# 4) 系统级评估 + 演示场景
+python -m scripts.system_eval
+python -m scripts.run_demo
+```
+
+系统在置信度低于 τ（验证集选出，默认目标覆盖率 0.88）或产品线不在训练词表内时**弃权**，
+返回 `abstained=true` 与原因，而不是硬给一个类别。接口契约见 `docs/PHASE4_API.md`。
+
 ## 重新生成报告图表
 
 ```bash
 python tools/figures.py          # 阶段 1 图表
 python tools/figures_phase2.py   # 阶段 2 图表
+python -m scripts.make_figures   # 阶段 3 图表（support 分箱补充图）
+python -m scripts.make_figures_phase4   # 阶段 4 架构图与系统评估图
 ```
 
 ## 仓库结构
@@ -119,6 +143,12 @@ src/features.py     阶段 3 特征：元数据/文本/融合，只在训练集 
 src/models.py       阶段 3 模型：规则、元数据 LR、文本 LR、融合 LR、消融 A3（fusion_no_h_lr）、LightGBM
 src/metrics.py      阶段 3 统一评估：固定标签宏 F1、bootstrap CI、配对检验
 src/experiment.py   阶段 3 实验流程：缓存 split、时间验证集、测试集只评估一次
+src/service.py      阶段 4 推理服务：输入校验、弃权策略、结构化输出与日志
+scripts/train_final.py    阶段 4 固化模型产物 + 模型卡（sha256、git commit、τ）
+scripts/serve_api.py      阶段 4 FastAPI 接口（/health /model /labels /predict）
+scripts/predict_cli.py    阶段 4 命令行入口（与 HTTP 共用同一套校验）
+scripts/system_eval.py    阶段 4 系统级评估：覆盖率、延迟、异常输入、规则基线对照
+scripts/run_demo.py       阶段 4 四个端到端演示场景（含域外输入 3b）
 scripts/            阶段 3 一键实验入口
 configs/            阶段 3 实验配置
 tools/              样本提取与图表生成脚本

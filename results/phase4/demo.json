@@ -1,0 +1,151 @@
+{
+  "model_version": "fusion_lr-v1",
+  "tau": 0.21,
+  "cases": [
+    {
+      "name": "1 正常成功",
+      "note": "叙事完整、置信度高于 τ 且判对，系统直接给出类别。",
+      "request": {
+        "narrative": "Account VANCE & HUFFMAN LLC XXXX I'm unaware of this debt and did not have the opportunity to dispute this account. If you believe you sent proper notification, pleasse provide Certified Malil '' with receipt displaying my signature. If not, please delete account # XXXX as soon as possible from my report or i will have to take legal actio",
+        "product": "Debt collection",
+        "sub_product": "I do not know",
+        "company": "V and H Portfolio",
+        "state": "TX"
+      },
+      "response": {
+        "label": "Written notification about debt",
+        "confidence": 0.7519,
+        "abstained": false,
+        "abstain_reason": null,
+        "top_k": [
+          {
+            "label": "Written notification about debt",
+            "probability": 0.7519
+          },
+          {
+            "label": "Disclosure verification of debt",
+            "probability": 0.058
+          },
+          {
+            "label": "False statements or representation",
+            "probability": 0.0345
+          }
+        ],
+        "warnings": [],
+        "model_version": "fusion_lr-v1",
+        "latency_ms": 5.2
+      },
+      "ground_truth": "Written notification about debt",
+      "complaint_id": ""
+    },
+    {
+      "name": "2 困难但有效",
+      "note": "置信度只略高于 τ，属于边界样本；系统仍给出答案且判对，说明阈值没有过度保守。",
+      "request": {
+        "narrative": "I opened Discover card over 10 years ago. Recently when I log in to my account online, found 3 phone numbers which except one cell phone number I am currently using and the land line number ( no longer the phone number is registered with me ) and other phone number I never used. \n\nI asked Discover customer service to remove but it has bee",
+        "product": "Credit card",
+        "sub_product": "General-purpose credit card or charge card",
+        "company": "DISCOVER BANK",
+        "state": "NY"
+      },
+      "response": {
+        "label": "Other features, terms, or problems",
+        "confidence": 0.2558,
+        "abstained": false,
+        "abstain_reason": null,
+        "top_k": [
+          {
+            "label": "Other features, terms, or problems",
+            "probability": 0.2558
+          },
+          {
+            "label": "Closing your account",
+            "probability": 0.2011
+          },
+          {
+            "label": "Getting a credit card",
+            "probability": 0.1644
+          }
+        ],
+        "warnings": [],
+        "model_version": "fusion_lr-v1",
+        "latency_ms": 5.1
+      },
+      "ground_truth": "Other features, terms, or problems",
+      "complaint_id": ""
+    },
+    {
+      "name": "3 失败／弃权（低置信）",
+      "note": "系统按 τ 弃权；若强行给出答案会是错的，弃权在这里挡住了错误。",
+      "request": {
+        "narrative": "I am submitting this complaint because the credit bureaus Experian, Equifax, andXX/XX/XXXX have failed to comply with their legal obligations under the Fair Credit Reporting Act ( FCRA ) 605B and 611.\n\nNearly one month ago, I submitted a formal identity theft dispute and demand for the deletion and blocking of several fraudulent accounts.",
+        "product": "Credit reporting or other personal consumer reports",
+        "sub_product": "Credit reporting",
+        "company": "EQUIFAX, INC.",
+        "state": "IL"
+      },
+      "response": {
+        "label": null,
+        "confidence": 0.2051,
+        "abstained": true,
+        "abstain_reason": "low_confidence",
+        "top_k": [
+          {
+            "label": "Problem with a credit reporting company's investigation into an existing problem",
+            "probability": 0.2051
+          },
+          {
+            "label": "Unable to get your credit report or credit score",
+            "probability": 0.179
+          },
+          {
+            "label": "Incorrect information on your report",
+            "probability": 0.1648
+          }
+        ],
+        "warnings": [],
+        "model_version": "fusion_lr-v1",
+        "latency_ms": 4.8
+      },
+      "ground_truth": "Problem with a company's investigation into an existing problem",
+      "complaint_id": ""
+    },
+    {
+      "name": "3b 域外输入（构造）",
+      "note": "产品线不在训练词表内，即使文本像投诉也直接弃权——这是规则而非阈值。",
+      "request": {
+        "narrative": "I transferred funds to a crypto wallet and the balance never arrived. Support has not answered for three weeks.",
+        "product": "Crypto wallet",
+        "company": "Example Exchange LLC",
+        "state": "NY"
+      },
+      "response": {
+        "label": null,
+        "confidence": 0.2601,
+        "abstained": true,
+        "abstain_reason": "out_of_domain_product",
+        "top_k": [
+          {
+            "label": "Can't contact lender",
+            "probability": 0.2601
+          },
+          {
+            "label": "Other",
+            "probability": 0.1054
+          },
+          {
+            "label": "Charged fees or interest I didn't expect",
+            "probability": 0.0671
+          }
+        ],
+        "warnings": [
+          "product_not_in_training_vocabulary"
+        ],
+        "model_version": "fusion_lr-v1",
+        "latency_ms": 4.6
+      },
+      "ground_truth": null,
+      "complaint_id": null
+    }
+  ]
+}

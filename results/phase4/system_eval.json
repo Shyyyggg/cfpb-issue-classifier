@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-12-13T22:54:39+08:00",
+  "model_version": "fusion_lr-v1",
+  "tau": 0.21,
+  "test_set": {
+    "n": 16931,
+    "n_labels": 75,
+    "sampled_for_latency": 2000
+  },
+  "task": {
+    "coverage": 0.8665,
+    "accuracy_when_answered": 0.2593,
+    "macro_f1_when_answered": 0.1869,
+    "accuracy_all_including_abstain": 0.2247,
+    "end_to_end_success": 0.2247,
+    "abstain_rate": 0.1335,
+    "abstain_reasons": {
+      "out_of_domain_product": 2,
+      "low_confidence": 2260
+    },
+    "accuracy_if_forced_on_abstained": 0.2384,
+    "n_answered": 14670,
+    "n_abstained": 2261
+  },
+  "latency": {
+    "n": 2000,
+    "mean_ms": 4.93,
+    "p50_ms": 4.87,
+    "p95_ms": 5.61,
+    "p99_ms": 6.35,
+    "max_ms": 8.67,
+    "throughput_per_s": 202.7
+  },
+  "sweep": [
+    {
+      "tau": 0.0,
+      "coverage": 0.9999,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868
+    },
+    {
+      "tau": 0.025,
+      "coverage": 0.9999,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868
+    },
+    {
+      "tau": 0.05,
+      "coverage": 0.9999,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868
+    },
+    {
+      "tau": 0.075,
+      "coverage": 0.9999,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868
+    },
+    {
+      "tau": 0.1,
+      "coverage": 0.9999,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868
+    },
+    {
+      "tau": 0.125,
+      "coverage": 0.9999,
+      "accuracy": 0.2565,
+      "macro_f1": 0.1868
+    },
+    {
+      "tau": 0.15,
+      "coverage": 0.9985,
+      "accuracy": 0.2565,
+      "macro_f1": 0.187
+    },
+    {
+      "tau": 0.175,
+      "coverage": 0.9865,
+      "accuracy": 0.258,
+      "macro_f1": 0.1837
+    },
+    {
+      "tau": 0.2,
+      "coverage": 0.92,
+      "accuracy": 0.2599,
+      "macro_f1": 0.186
+    },
+    {
+      "tau": 0.225,
+      "coverage": 0.7616,
+      "accuracy": 0.258,
+      "macro_f1": 0.189
+    },
+    {
+      "tau": 0.25,
+      "coverage": 0.5645,
+      "accuracy": 0.2508,
+      "macro_f1": 0.1926
+    },
+    {
+      "tau": 0.275,
+      "coverage": 0.3785,
+      "accuracy": 0.2439,
+      "macro_f1": 0.1977
+    },
+    {
+      "tau": 0.3,
+      "coverage": 0.2616,
+      "accuracy": 0.2429,
+      "macro_f1": 0.1997
+    },
+    {
+      "tau": 0.325,
+      "coverage": 0.1987,
+      "accuracy": 0.2544,
+      "macro_f1": 0.2088
+    },
+    {
+      "tau": 0.35,
+      "coverage": 0.1575,
+      "accuracy": 0.2716,
+      "macro_f1": 0.2153
+    },
+    {
+      "tau": 0.375,
+      "coverage": 0.1295,
+      "accuracy": 0.2856,
+      "macro_f1": 0.2126
+    },
+    {
+      "tau": 0.4,
+      "coverage": 0.1053,
+      "accuracy": 0.2967,
+      "macro_f1": 0.2194
+    },
+    {
+      "tau": 0.425,
+      "coverage": 0.0888,
+      "accuracy": 0.2981,
+      "macro_f1": 0.2284
+    },
+    {
+      "tau": 0.45,
+      "coverage": 0.0735,
+      "accuracy": 0.3111,
+      "macro_f1": 0.2421
+    },
+    {
+      "tau": 0.475,
+      "coverage": 0.0636,
+      "accuracy": 0.3113,
+      "macro_f1": 0.2324
+    },
+    {
+      "tau": 0.5,
+      "coverage": 0.0537,
+      "accuracy": 0.3165,
+      "macro_f1": 0.2347
+    },
+    {
+      "tau": 0.525,
+      "coverage": 0.0452,
+      "accuracy": 0.3225,
+      "macro_f1": 0.2301
+    }
+  ],
+  "robustness": {
+    "cases": [
+      {
+        "name": "空对象",
+        "status": 400,
+        "detail": "no_signal",
+        "expect": "400/no_signal",
+        "pass": true
+      },
+      {
+        "name": "只有空白叙事",
+        "status": 400,
+        "detail": "no_signal",
+        "expect": "400/no_signal",
+        "pass": true
+      },
+      {
+        "name": "叙事类型错误",
+        "status": 422,
+        "detail": "ok",
+        "expect": "422 or 400",
+        "pass": true
+      },
+      {
+        "name": "state 写成全名",
+        "status": 400,
+        "detail": "invalid_field",
+        "expect": "400/invalid_field",
+        "pass": true
+      },
+      {
+        "name": "叙事超长",
+        "status": 400,
+        "detail": "too_long",
+        "expect": "400/too_long",
+        "pass": true
+      },
+      {
+        "name": "请求体不是对象",
+        "status": 422,
+        "detail": "not_dict",
+        "expect": "422 or 400",
+        "pass": true
+      },
+      {
+        "name": "域外产品线",
+        "status": 200,
+        "detail": "abstain:out_of_domain_product",
+        "expect": "200/abstain:out_of_domain_product",
+        "pass": true
+      },
+      {
+        "name": "只有产品无叙事",
+        "status": 200,
+        "detail": "ok",
+        "expect": "200/(预测或弃权)",
+        "pass": true
+      },
+      {
+        "name": "含未知字段",
+        "status": 200,
+        "detail": "ok",
+        "expect": "200/warning",
+        "pass": true
+      },
+      {
+        "name": "tags 传数组",
+        "status": 422,
+        "detail": "ok",
+        "expect": "422 or 400 或 200/tags 拼接",
+        "pass": true
+      },
+      {
+        "name": "请求体过大",
+        "status": 413,
+        "detail": "payload_too_large",
+        "expect": "413",
+        "pass": true
+      }
+    ],
+    "passed": 11,
+    "total": 11
+  },
+  "baseline_product_rule": {
+    "accuracy": 0.5329,
+    "macro_f1": 0.0653
+  },
+  "comparison": {
+    "system_minus_rule_accuracy": -0.2736,
+    "system_minus_rule_macro_f1": 0.1216,
+    "note": "规则基线不可弃权、无置信度；比较的是保留集指标"
+  }
+}
