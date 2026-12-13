@@ -40,7 +40,8 @@ th { background: #f0f0f0; font-weight: bold; }
 code, .mono { font-family: "Consolas", "Courier New", monospace; font-size: 9pt; background: #f4f4f4; padding: 0 2pt; }
 pre { font-family: "Consolas", monospace; font-size: 8.5pt; background: #f7f7f7; border: 0.6pt solid #ccc; padding: 6pt 8pt; margin: 6pt 0; line-height: 1.4; white-space: pre-wrap; }
 pre code { background: none; font-size: 8.5pt; padding: 0; }
-.nw { white-space: nowrap; }
+.nw, .nb { white-space: nowrap; }
+.pb { page-break-before: always; height: 0; margin: 0; }
 .fig { text-align: center; margin: 9pt 0; page-break-inside: avoid; }
 .fig img { max-width: 82%; }
 .figcap { font-size: 9pt; color: #444; margin-top: 3pt; text-align: center; }
@@ -95,6 +96,9 @@ def build(md_path: Path, out_path: Path) -> None:
     body_md = "\n".join(rest)
 
     html_body = markdown.markdown(body_md, extensions=["tables", "fenced_code", "sane_lists"])
+
+    # 手工断页：markdown 里写一行 [[break]]，渲染成强制换页的空块（避免标题落在页底成孤行）
+    html_body = re.sub(r"<p>\[\[break\]\]</p>", '<div class="pb"></div>', html_body)
 
     # 图片：<p><img …></p> → .fig 容器
     html_body = re.sub(r"<p><img ([^>]*?)></p>", r'<div class="fig"><img \1></div>', html_body)
