@@ -230,7 +230,7 @@ def build(md_path: Path, out_path: Path, body_pt=10.0, lh=1.30,
             else:
                 sizes = {2: body_pt + 3, 3: body_pt + 1.5, 4: body_pt + 0.5}
                 p = doc.add_paragraph()
-                p.paragraph_format.space_before = Pt(8 if level == 2 else 5)
+                p.paragraph_format.space_before = Pt(7 if level == 2 else 4)
                 p.paragraph_format.space_after = Pt(4)
                 p.paragraph_format.keep_with_next = True
                 r = p.add_run(title)
@@ -239,7 +239,7 @@ def build(md_path: Path, out_path: Path, body_pt=10.0, lh=1.30,
             p = doc.add_paragraph()
             pf = p.paragraph_format
             pf.space_before = Pt(0)
-            pf.space_after = Pt(2.2)
+            pf.space_after = Pt(3)
             pf.line_spacing_rule = WD_LINE_SPACING.MULTIPLE
             pf.line_spacing = lh
             pf.first_line_indent = Cm(0.0)
@@ -295,9 +295,9 @@ def build(md_path: Path, out_path: Path, body_pt=10.0, lh=1.30,
                         cand = p2
                         break
             if cand is not None:
-                # 单栏图（混淆条形图）8.7 cm、双面板图 1 10.4 cm：
-                # 这是 8 页版面上限，再宽会把 §12.3 挤到第 9 页。
-                w = Cm(8.7) if "fig2" in str(cand) else Cm(10.4)
+                # 单栏图（混淆条形图）9.3 cm、双面板图 1 11 cm；
+                # 页数靠正文与标题间距压，图宽保持不变。
+                w = Cm(9.3) if "fig2" in str(cand) else Cm(11.0)
                 doc.add_picture(str(cand), width=w)
                 picpar = doc.paragraphs[-1]
                 picpar.alignment = WD_ALIGN_PARAGRAPH.CENTER
