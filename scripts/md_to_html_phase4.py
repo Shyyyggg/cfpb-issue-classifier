@@ -58,7 +58,7 @@ META = [
     ("团队成员", "邵飞翔、沈勇"),
     ("仓库地址", '<a href="https://github.com/Shyyyggg/cfpb-issue-classifier">'
                  "https://github.com/Shyyyggg/cfpb-issue-classifier</a>"),
-    ("提交版本", '代码 <code>6e17e86</code>；仓库标签 <code>phase-4-submission.1</code>'
+    ("提交版本", '代码 <code>c640484</code>；仓库标签 <code>phase-4-submission.1</code>'
                  "（评分请使用该标签所指的不可变版本）"),
 ]
 
