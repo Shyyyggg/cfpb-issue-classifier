@@ -21,3 +21,6 @@ results/phase3/a3_quickcheck.json
 # 逐条预测矩阵可由 run_deep_dive 重建，体积大不入库
 results/phase3/preds_*.npz
 
+# Word 是 PDF 的中间产物（md2docx 可重建），交付口径只留 PDF
+shaofeixiang_shenyong_*_report.docx
+
