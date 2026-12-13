@@ -136,3 +136,53 @@ plt.tight_layout()
 plt.savefig(OUT / "fig2.png", bbox_inches="tight")
 plt.close(fig)
 print("saved", OUT / "fig1.png", OUT / "fig2.png")
+
+# ---- 图 3（附录）：support 规模与单类 F1 ----
+# 直接由逐条预测复算，与正文 §5.2 的分箱口径一致
+import collections
+
+_z = np.load(ROOT / "results/phase3/preds_200k.npz", allow_pickle=True)
+_y, _pred = _z["y"], _z["pred_fusion_lr"]
+_cnt = collections.Counter(_y)
+
+
+def _f1(lab):
+    tp = int(((_pred == lab) & (_y == lab)).sum())
+    fp = int(((_pred == lab) & (_y != lab)).sum())
+    fn = int(((_pred != lab) & (_y == lab)).sum())
+    p_ = tp / (tp + fp) if tp + fp else 0.0
+    r_ = tp / (tp + fn) if tp + fn else 0.0
+    return 0.0 if p_ + r_ == 0 else 2 * p_ * r_ / (p_ + r_)
+
+
+_bins = [("1–9 条", 1, 9), ("10–99 条", 10, 99), ("100–999 条", 100, 999),
+         ("≥1000 条", 1000, 10 ** 9)]
+_labs = sorted(set(_y))
+_names, _means, _ncls, _zero = [], [], [], []
+for name, lo, hi in _bins:
+    ls = [l for l in _labs if lo <= _cnt[l] <= hi]
+    fs = [_f1(l) for l in ls]
+    _names.append(f"{name}（{len(ls)} 类）")
+    _means.append(sum(fs) / len(fs))
+    _ncls.append(len(ls))
+    _zero.append(sum(1 for f in fs if f == 0))
+
+fig, ax = plt.subplots(figsize=(4.3, 1.55), dpi=300)
+_y3 = np.arange(len(_means))[::-1]
+ax.barh(_y3, _means, color="#4f81bd", height=0.58, alpha=0.9)
+for yi, v, z, n in zip(_y3, _means, _zero, _ncls):
+    tag = f"{v:.4f}" + (f"（{z} 类为 0）" if z else "")
+    ax.text(v + 0.006, yi, tag, va="center", fontsize=8.0, color="#222222")
+ax.set_yticks(_y3)
+ax.set_yticklabels(_names, fontsize=8.0)
+ax.set_xlim(0, 0.415)
+ax.set_xlabel("箱内各类 F1 的均值（fusion_lr）", fontsize=7.8)
+ax.tick_params(axis="x", labelsize=7.6)
+ax.grid(axis="x", linestyle=":", linewidth=0.5, alpha=0.5)
+ax.set_axisbelow(True)
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+plt.tight_layout()
+plt.savefig(OUT / "fig3.png", bbox_inches="tight")
+plt.close(fig)
+print("saved fig3", OUT / "fig3.png")
