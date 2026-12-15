@@ -1,0 +1,467 @@
+{
+ "generated_at": "2026-12-15T23:35:15+0800",
+ "data": {
+  "path": "C:\\Users\\Administrator\\WorkBuddy\\2026-10-12-16-46-37\\project\\data\\raw\\complaints_full.csv",
+  "total_rows": 17533939,
+  "parsed_rows": 17533918,
+  "parse_rejected_rows": 21,
+  "parse_reject_reasons": {
+   "column_count": 21
+  },
+  "valid_rows": 17533918
+ },
+ "duplicates": {
+  "id_rows_seen": 17533918,
+  "id_duplicate_rows": 0,
+  "id_duplicate_rate": 0.0,
+  "id_unique": 17533918,
+  "narrative_rows_seen": 3851415,
+  "narrative_duplicate_rows": 1254760,
+  "narrative_duplicate_rate": 0.325792
+ },
+ "missing": {
+  "counts": {
+   "tags": 16731296,
+   "sub_issue": 933490,
+   "narrative": 13682503,
+   "sub_product": 235275,
+   "state": 62658,
+   "zip_code": 2435,
+   "issue": 6
+  },
+  "rates": {
+   "tags": 0.9542,
+   "sub_issue": 0.0532,
+   "narrative": 0.7803,
+   "sub_product": 0.0134,
+   "state": 0.0036,
+   "zip_code": 0.0001,
+   "issue": 0.0
+  },
+  "narrative_present": 3851415,
+  "narrative_present_rate": 0.2197
+ },
+ "narrative_length": {
+  "present_rows": 3851415,
+  "mean": 1023.9,
+  "max": 35984,
+  "hist_bins": [
+   0,
+   20,
+   100,
+   500,
+   1000,
+   2000,
+   5000,
+   10000,
+   20000,
+   1000000000
+  ],
+  "hist_counts": [
+   841,
+   112876,
+   1311057,
+   1176906,
+   818737,
+   373809,
+   46809,
+   8831,
+   1549
+  ],
+  "gt_20000": 1549,
+  "gt_10000": 10380,
+  "gt_5000": 57189,
+  "lt_20": 841
+ },
+ "dates": {
+  "min": "2011-12-01",
+  "max": "2026-08-31",
+  "invalid_calendar_rows": 0,
+  "out_of_2011_2026_rows": 0,
+  "by_year": {
+   "2011": 2536,
+   "2012": 72368,
+   "2013": 108214,
+   "2014": 152909,
+   "2015": 168273,
+   "2016": 191292,
+   "2017": 242745,
+   "2018": 257131,
+   "2019": 277240,
+   "2020": 444213,
+   "2021": 495939,
+   "2022": 800245,
+   "2023": 1292049,
+   "2024": 2734269,
+   "2025": 5442964,
+   "2026": 4851531
+  },
+  "by_month_top": [
+   [
+    "2026-07",
+    672036
+   ],
+   [
+    "2026-08",
+    667140
+   ],
+   [
+    "2026-06",
+    620794
+   ],
+   [
+    "2026-05",
+    619940
+   ],
+   [
+    "2026-04",
+    618293
+   ],
+   [
+    "2026-03",
+    614945
+   ],
+   [
+    "2026-01",
+    541263
+   ],
+   [
+    "2025-10",
+    519786
+   ],
+   [
+    "2025-12",
+    512474
+   ],
+   [
+    "2025-09",
+    503850
+   ],
+   [
+    "2026-02",
+    497120
+   ],
+   [
+    "2025-11",
+    496658
+   ]
+  ]
+ },
+ "products": {
+  "distinct": 11,
+  "unknown_product_rows": 0,
+  "unknown_product_rate": 0.0,
+  "ood_rows": 0,
+  "ood_rate": 0.0,
+  "top": [
+   [
+    "Credit reporting or other personal consumer reports",
+    14287743
+   ],
+   [
+    "Debt collection",
+    1186841
+   ],
+   [
+    "Credit card",
+    571254
+   ],
+   [
+    "Checking or savings account",
+    480521
+   ],
+   [
+    "Mortgage",
+    459836
+   ],
+   [
+    "Money transfer, virtual currency, or money service",
+    195920
+   ],
+   [
+    "Student loan",
+    133125
+   ],
+   [
+    "Payday loan, title loan, personal loan, or advance loan",
+    105030
+   ],
+   [
+    "Vehicle loan or lease",
+    102439
+   ],
+   [
+    "Debt or credit management",
+    10153
+   ],
+   [
+    "Other financial service",
+    1056
+   ]
+  ],
+  "ood_top": [],
+  "known_products": [
+   "Checking or savings account",
+   "Credit card",
+   "Credit reporting or other personal consumer reports",
+   "Debt collection",
+   "Debt or credit management",
+   "Money transfer, virtual currency, or money service",
+   "Mortgage",
+   "Other financial service",
+   "Payday loan, title loan, personal loan, or advance loan",
+   "Student loan",
+   "Vehicle loan or lease"
+  ]
+ },
+ "issues": {
+  "distinct": 179,
+  "n_model_classes": 166,
+  "unseen_issue_rows": 731,
+  "unseen_issue_rate": 0.0,
+  "unseen_issue_distinct": 13,
+  "unseen_issue_top": [
+   [
+    "Fees",
+    232
+   ],
+   [
+    "Vehicle was damaged or destroyed the vehicle",
+    194
+   ],
+   [
+    "Was approved for a loan, but didn't receive money",
+    117
+   ],
+   [
+    "Overdraft, savings or rewards features",
+    53
+   ],
+   [
+    "Disclosures",
+    49
+   ],
+   [
+    "Property was sold",
+    27
+   ],
+   [
+    "Property was damaged or destroyed property",
+    13
+   ],
+   [
+    "Lost or stolen refund",
+    13
+   ],
+   [
+    "Problem with an overdraft",
+    9
+   ],
+   [
+    "Lender damaged or destroyed vehicle",
+    8
+   ],
+   [
+    "Lender sold the property",
+    7
+   ],
+   [
+    "UNKNOWN",
+    6
+   ],
+   [
+    "Lender damaged or destroyed property",
+    3
+   ]
+  ],
+  "top": [
+   [
+    "Incorrect information on your report",
+    7884550
+   ],
+   [
+    "Improper use of your report",
+    3352894
+   ],
+   [
+    "Problem with a company's investigation into an existing problem",
+    2267391
+   ],
+   [
+    "Problem with a credit reporting company's investigation into an existing problem",
+    589318
+   ],
+   [
+    "Attempts to collect debt not owed",
+    478799
+   ],
+   [
+    "Managing an account",
+    230517
+   ],
+   [
+    "Written notification about debt",
+    229772
+   ],
+   [
+    "Took or threatened to take negative or legal action",
+    146318
+   ],
+   [
+    "False statements or representation",
+    120575
+   ],
+   [
+    "Trouble during payment process",
+    112788
+   ],
+   [
+    "Loan modification,collection,foreclosure",
+    112294
+   ],
+   [
+    "Problem with a purchase shown on your statement",
+    111887
+   ],
+   [
+    "Incorrect information on credit report",
+    102681
+   ],
+   [
+    "Communication tactics",
+    77733
+   ],
+   [
+    "Loan servicing, payments, escrow account",
+    77309
+   ],
+   [
+    "Other transaction problem",
+    71495
+   ],
+   [
+    "Dealing with your lender or servicer",
+    65591
+   ],
+   [
+    "Unable to get your credit report or credit score",
+    64436
+   ],
+   [
+    "Struggling to pay mortgage",
+    63158
+   ],
+   [
+    "Cont'd attempts collect debt not owed",
+    60520
+   ],
+   [
+    "Problem with fraud alerts or security freezes",
+    55671
+   ],
+   [
+    "Getting a credit card",
+    54316
+   ],
+   [
+    "Fraud or scam",
+    52095
+   ],
+   [
+    "Closing an account",
+    50701
+   ],
+   [
+    "Other features, terms, or problems",
+    47872
+   ]
+  ],
+  "in_model_classes": [],
+  "model_class_rows": 17533187
+ },
+ "other_fields": {
+  "top_tags": [
+   [
+    "UNKNOWN",
+    16731296
+   ],
+   [
+    "Servicemember",
+    510144
+   ],
+   [
+    "Older American",
+    233752
+   ],
+   [
+    "Older American, Servicemember",
+    58726
+   ]
+  ],
+  "top_submitted_via": [
+   [
+    "Web",
+    16898300
+   ],
+   [
+    "Referral",
+    278486
+   ],
+   [
+    "Phone",
+    220604
+   ],
+   [
+    "Postal mail",
+    110461
+   ],
+   [
+    "Fax",
+    25644
+   ],
+   [
+    "Email",
+    423
+   ]
+  ],
+  "top_company_response": [
+   [
+    "Closed with explanation",
+    10820382
+   ],
+   [
+    "Closed with non-monetary relief",
+    5944694
+   ],
+   [
+    "In progress",
+    476377
+   ],
+   [
+    "Closed with monetary relief",
+    218197
+   ],
+   [
+    "Untimely response",
+    33465
+   ],
+   [
+    "Closed without relief",
+    17867
+   ],
+   [
+    "Closed",
+    17611
+   ],
+   [
+    "Closed with relief",
+    5304
+   ],
+   [
+    "UNKNOWN",
+    21
+   ]
+  ]
+ },
+ "elapsed_seconds": 193.0
+}

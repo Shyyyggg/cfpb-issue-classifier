@@ -1,0 +1,280 @@
+{
+  "n_rows": 17530898,
+  "tau": 0.21,
+  "tau_rule": {
+    "coverage": 0.9044,
+    "accuracy": 0.3061,
+    "accuracy_forced_on_abstained": 0.2797
+  },
+  "gap_rule": {
+    "best_at_matched_coverage": {
+      "gap_threshold": 0.0066,
+      "coverage": 0.9,
+      "accuracy": 0.2999
+    },
+    "curve_every4": [
+      {
+        "gap_threshold": 0.0,
+        "coverage": 1.0,
+        "accuracy": 0.3035
+      },
+      {
+        "gap_threshold": 0.0066,
+        "coverage": 0.9,
+        "accuracy": 0.2999
+      },
+      {
+        "gap_threshold": 0.0129,
+        "coverage": 0.8009,
+        "accuracy": 0.3036
+      },
+      {
+        "gap_threshold": 0.0201,
+        "coverage": 0.7006,
+        "accuracy": 0.3034
+      },
+      {
+        "gap_threshold": 0.0309,
+        "coverage": 0.6,
+        "accuracy": 0.3033
+      },
+      {
+        "gap_threshold": 0.0427,
+        "coverage": 0.5024,
+        "accuracy": 0.3068
+      },
+      {
+        "gap_threshold": 0.0572,
+        "coverage": 0.4004,
+        "accuracy": 0.3106
+      },
+      {
+        "gap_threshold": 0.0811,
+        "coverage": 0.3,
+        "accuracy": 0.3373
+      },
+      {
+        "gap_threshold": 0.1265,
+        "coverage": 0.2004,
+        "accuracy": 0.378
+      },
+      {
+        "gap_threshold": 0.2372,
+        "coverage": 0.1,
+        "accuracy": 0.4635
+      },
+      {
+        "gap_threshold": 0.9979,
+        "coverage": 0.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "support_rule": {
+    "best_at_matched_coverage": {
+      "support_threshold": 351.0,
+      "coverage": 0.8751,
+      "accuracy": 0.3307
+    },
+    "curve_every3": [
+      {
+        "support_threshold": 1.0,
+        "coverage": 1.0,
+        "accuracy": 0.3035
+      },
+      {
+        "support_threshold": 351.0,
+        "coverage": 0.8751,
+        "accuracy": 0.3307
+      },
+      {
+        "support_threshold": 1750.0,
+        "coverage": 0.7506,
+        "accuracy": 0.3343
+      },
+      {
+        "support_threshold": 9299.0,
+        "coverage": 0.3222,
+        "accuracy": 0.4919
+      }
+    ]
+  },
+  "narrative_split": {
+    "with_narrative": {
+      "share": 0.2196,
+      "accuracy_all": 0.3976,
+      "coverage": 0.9648,
+      "accuracy_when_answered": 0.4034,
+      "top3_hit_rate": 0.7945
+    },
+    "no_narrative": {
+      "share": 0.7804,
+      "accuracy_all": 0.2771,
+      "coverage": 0.8875,
+      "accuracy_when_answered": 0.2763,
+      "top3_hit_rate": 0.8614
+    }
+  },
+  "calibration": [
+    {
+      "bin": "0.0-0.1",
+      "n": 53,
+      "share": 0.0,
+      "mean_conf": 0.0945,
+      "accuracy": 0.0755
+    },
+    {
+      "bin": "0.1-0.2",
+      "n": 864659,
+      "share": 0.0493,
+      "mean_conf": 0.189,
+      "accuracy": 0.2437
+    },
+    {
+      "bin": "0.2-0.3",
+      "n": 11785587,
+      "share": 0.6723,
+      "mean_conf": 0.2467,
+      "accuracy": 0.2876
+    },
+    {
+      "bin": "0.3-0.4",
+      "n": 2659433,
+      "share": 0.1517,
+      "mean_conf": 0.3395,
+      "accuracy": 0.2756
+    },
+    {
+      "bin": "0.4-0.5",
+      "n": 968511,
+      "share": 0.0552,
+      "mean_conf": 0.4443,
+      "accuracy": 0.3522
+    },
+    {
+      "bin": "0.5-0.6",
+      "n": 535096,
+      "share": 0.0305,
+      "mean_conf": 0.546,
+      "accuracy": 0.4369
+    },
+    {
+      "bin": "0.6-0.7",
+      "n": 342636,
+      "share": 0.0195,
+      "mean_conf": 0.6462,
+      "accuracy": 0.5295
+    },
+    {
+      "bin": "0.7-0.8",
+      "n": 197065,
+      "share": 0.0112,
+      "mean_conf": 0.7451,
+      "accuracy": 0.6017
+    },
+    {
+      "bin": "0.8-0.9",
+      "n": 110740,
+      "share": 0.0063,
+      "mean_conf": 0.8439,
+      "accuracy": 0.6153
+    },
+    {
+      "bin": "0.9-1.0",
+      "n": 67118,
+      "share": 0.0038,
+      "mean_conf": 0.9404,
+      "accuracy": 0.6726
+    }
+  ],
+  "support_strata": [
+    {
+      "stratum": "unseen_in_train",
+      "rows": 731,
+      "share": 0.0,
+      "accuracy_all": 0.0,
+      "top3_hit_rate": 0.0,
+      "coverage": 0.922
+    },
+    {
+      "stratum": "1-50",
+      "rows": 129541,
+      "share": 0.0074,
+      "accuracy_all": 0.1644,
+      "top3_hit_rate": 0.3947,
+      "coverage": 0.9425
+    },
+    {
+      "stratum": "51-500",
+      "rows": 1212861,
+      "share": 0.0692,
+      "accuracy_all": 0.3331,
+      "top3_hit_rate": 0.6366,
+      "coverage": 0.9328
+    },
+    {
+      "stratum": "500+",
+      "rows": 16187765,
+      "share": 0.9234,
+      "accuracy_all": 0.3025,
+      "top3_hit_rate": 0.8661,
+      "coverage": 0.902
+    }
+  ],
+  "matched_coverage": [
+    {
+      "target_coverage": 0.9044,
+      "tau_conf": {
+        "threshold": 0.21,
+        "coverage": 0.9044,
+        "accuracy": 0.3061
+      },
+      "gap": {
+        "threshold": 0.0065,
+        "coverage": 0.9075,
+        "accuracy": 0.2991
+      },
+      "support": {
+        "threshold": 265.0,
+        "coverage": 0.9064,
+        "accuracy": 0.3232
+      }
+    },
+    {
+      "target_coverage": 0.875,
+      "tau_conf": {
+        "threshold": 0.2142,
+        "coverage": 0.8779,
+        "accuracy": 0.3074
+      },
+      "gap": {
+        "threshold": 0.0077,
+        "coverage": 0.8759,
+        "accuracy": 0.2983
+      },
+      "support": {
+        "threshold": 351.0,
+        "coverage": 0.8751,
+        "accuracy": 0.3307
+      }
+    },
+    {
+      "target_coverage": 0.75,
+      "tau_conf": {
+        "threshold": 0.2309,
+        "coverage": 0.7512,
+        "accuracy": 0.3111
+      },
+      "gap": {
+        "threshold": 0.0163,
+        "coverage": 0.75,
+        "accuracy": 0.3025
+      },
+      "support": {
+        "threshold": 1750.0,
+        "coverage": 0.7506,
+        "accuracy": 0.3343
+      }
+    }
+  ]
+}

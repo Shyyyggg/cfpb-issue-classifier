@@ -6,8 +6,11 @@ venv/
 .ipynb_checkpoints/
 .DS_Store
 
-# 全量原始数据（8.9 GB）不入库；仅保留样本 data/sample.csv
+# 全量原始数据（9.3 GB）与下载分片不入库；仅保留样本 data/sample.csv
+data/raw/
 complaints.csv
+results/phase4/full_probe.npz
+results/phase4/_*.json
 data/cache/
 *.bak
 

@@ -1,0 +1,24 @@
+{
+  "n_rows": 200000,
+  "parse_only_s": 1.01,
+  "parse_normalize_s": 1.63,
+  "chunks": {
+    "10000": {
+      "seconds": 4.97,
+      "rows_per_second": 40224.8
+    },
+    "50000": {
+      "seconds": 4.76,
+      "rows_per_second": 42016.4
+    },
+    "200000": {
+      "seconds": 4.76,
+      "rows_per_second": 42038.5
+    }
+  },
+  "infer_only_rows_per_second": 25100.8,
+  "infer_only_seconds_per_50k": 1.992,
+  "pandas_read_s": 0.3,
+  "pandas_rows": 200000,
+  "pandas_narr_chars": 15808134
+}

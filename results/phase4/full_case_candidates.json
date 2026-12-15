@@ -1,0 +1,5212 @@
+{
+ "hard_ambiguous_correct": [
+  {
+   "complaint_id": "4030364",
+   "product": "Credit card",
+   "state": "OH",
+   "has_narrative": true,
+   "narrative_chars": 1316,
+   "narrative_head": "My US Bank Kroger rewards credit is scheduled to auto pay on the XXXX of every month. On the XXXX of this month, I made an early payment and not waited for the ",
+   "true": "Problem when making payments",
+   "pred": "Problem when making payments",
+   "confidence": 0.2341,
+   "top3": [
+    {
+     "label": "Problem when making payments",
+     "p": 0.2341
+    },
+    {
+     "label": "Fees or interest",
+     "p": 0.2203
+    },
+    {
+     "label": "Trouble using your card",
+     "p": 0.2146
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7785702",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 1656,
+   "narrative_head": "In addition to the following information Experian is in violation of 15 U.S. Code 1692g - Validation of debts ; I sent a dispute more than 30 days ago and accor",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2199,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2199
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1901
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1626
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6474286",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 520,
+   "narrative_head": "I'm sending this complaint to inform AGAIN the credit bureau that I was a victim of Identity Theft. It seems the credit bureau doesn't care at all that I want t",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2286,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2286
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2256
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1575
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "11571503",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 981,
+   "narrative_head": "I pulled a copy of my consumer report and noticed some items I would like to dispute. I have suffered emotional distress as a result of this matter as a result ",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2704,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2704
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "p": 0.2438
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1411
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "5487353",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 1065,
+   "narrative_head": "15 USC 1681 section 602 A I have a right to privacy 15 USC 1681 Section 604 A Section 2 Consumer reporting agency can not furnish an account without my written ",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2498,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2498
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2438
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1884
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12012831",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "SC",
+   "has_narrative": true,
+   "narrative_chars": 251,
+   "narrative_head": "I need your assistance in reviewing accounts from companies that have incorrectly reported late payments. After checking my credit report, I found that some acc",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2625,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2625
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2484
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1699
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "15230438",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 533,
+   "narrative_head": "You have reported inaccurate and unauthorized accounts on my credit report, which is a violation of the Fair Credit Reporting Act ( 15 U.S. Code 1681i ) requiri",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2966,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2966
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.284
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1774
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "4304811",
+   "product": "Checking or savings account",
+   "state": "NY",
+   "has_narrative": true,
+   "narrative_chars": 732,
+   "narrative_head": "I was sent a XXXX  payment which is linked to my TD bank account. The funds were posted as available balance. I used some of the funds and was hit with a few ov",
+   "true": "Managing an account",
+   "pred": "Managing an account",
+   "confidence": 0.2422,
+   "top3": [
+    {
+     "label": "Managing an account",
+     "p": 0.2422
+    },
+    {
+     "label": "Problems caused by my funds being low",
+     "p": 0.2415
+    },
+    {
+     "label": "Problem caused by your funds being low",
+     "p": 0.1585
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12843980",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 1037,
+   "narrative_head": "I am the victim of identity theft. I submitted a valid FTC Identity Theft Report ( # XXXX ), a signed Affidavit of Dispute, and proof of my identity to Experian",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2791,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2791
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.25
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1285
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "4245678",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 263,
+   "narrative_head": "this company is falsely reporting information on my credit file. When I disputed this information it was removed then put back on to my credit report. They did ",
+   "true": "Problem with a credit reporting company's investigation into an existing problem",
+   "pred": "Problem with a credit reporting company's investigation into an existing problem",
+   "confidence": 0.2525,
+   "top3": [
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2525
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2256
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1268
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6753543",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "PA",
+   "has_narrative": true,
+   "narrative_chars": 623,
+   "narrative_head": "My name is XXXX XXXX this complaint is not made in error neither is it being made by a third party.I declare under penalty of perjury I am alleging that a perso",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2392,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2392
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2186
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "p": 0.2086
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14714207",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 641,
+   "narrative_head": "Finding unauthorized accounts, credit inquiries, and false personal information made or reported without my knowledge or agreement completely stunned and grieve",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2442,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2442
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2253
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2076
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "11153622",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "AL",
+   "has_narrative": true,
+   "narrative_chars": 287,
+   "narrative_head": "To Whom It May Concern : According to FCRA Section 605B, its illegal to report anything on my credit report without my permission. \n\nPlease remove the following",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2276,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2276
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2234
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1774
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14244653",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "KY",
+   "has_narrative": true,
+   "narrative_chars": 999,
+   "narrative_head": "I was utterly shocked and devastated upon discovering unauthorized accounts, credit inquiries and inaccurate personal information made or reported without my kn",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2294,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2294
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2117
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.177
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6051131",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 802,
+   "narrative_head": "The original Creditor has reported to the credit bureau by 2 different names : XXXX XXXX XXXX and XXXX XXXX. the date I voluntarily surrendered the vehicle due ",
+   "true": "Problem with a credit reporting company's investigation into an existing problem",
+   "pred": "Problem with a credit reporting company's investigation into an existing problem",
+   "confidence": 0.3089,
+   "top3": [
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.3089
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.2956
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "p": 0.1272
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "4938046",
+   "product": "Debt collection",
+   "state": "NJ",
+   "has_narrative": true,
+   "narrative_chars": 1136,
+   "narrative_head": "I discontinued insurance with XXXX XXXX and ended my policy. I was told by XXXX XXXX that the policy amount was prorated due to the XXXX and circumstances invol",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.2984,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.2984
+    },
+    {
+     "label": "Written notification about debt",
+     "p": 0.2777
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.2252
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7536473",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 639,
+   "narrative_head": "This is my numerous attempt to inform you that I am a victim of identity theft and that I am complaining about certain entries in my documents that have arisen ",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.233,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.233
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.2306
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.2118
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "9420131",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 208,
+   "narrative_head": "My credit is important to me. I have a genuine concern regarding the inaccurate information on my credit report. These inaccuracies are creating constant stress",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2365,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2365
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2171
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1855
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2557766",
+   "product": "Vehicle loan or lease",
+   "state": "AZ",
+   "has_narrative": true,
+   "narrative_chars": 1226,
+   "narrative_head": "In XXXX of 2017 I spoke to a representative about how payments were applied. She stated that any money received would be applied to the monthly payments and not",
+   "true": "Managing the loan or lease",
+   "pred": "Managing the loan or lease",
+   "confidence": 0.327,
+   "top3": [
+    {
+     "label": "Managing the loan or lease",
+     "p": 0.327
+    },
+    {
+     "label": "Struggling to pay your loan",
+     "p": 0.3238
+    },
+    {
+     "label": "Problems at the end of the loan or lease",
+     "p": 0.1628
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3049379",
+   "product": "Mortgage",
+   "state": "IL",
+   "has_narrative": true,
+   "narrative_chars": 310,
+   "narrative_head": "Loan Depot was my possible new lender. They have my FHA file and will not transfer it to a lender that I decided to go with. I have sent several e-mails and mad",
+   "true": "Applying for a mortgage or refinancing an existing mortgage",
+   "pred": "Applying for a mortgage or refinancing an existing mortgage",
+   "confidence": 0.2615,
+   "top3": [
+    {
+     "label": "Applying for a mortgage or refinancing an existing mortgage",
+     "p": 0.2615
+    },
+    {
+     "label": "Closing on a mortgage",
+     "p": 0.2366
+    },
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.1278
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7224308",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "IL",
+   "has_narrative": true,
+   "narrative_chars": 2216,
+   "narrative_head": "I am a victim of Identity Theft, a account and these fraudulent inquiries were made without my consent. I already filed a Identity theft FTC report reference XX",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2864,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2864
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.272
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1284
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "16989933",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 1630,
+   "narrative_head": "My account with EQUIFAX EXPERIAN TRANSUNION was never late! I have had exceptional payment history all payments were placed on Autopay. This late payment that i",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2474,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2474
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2211
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1657
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "15958509",
+   "product": "Debt collection",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 418,
+   "narrative_head": "This correspondence is to formally challenge the fraudulent accounts reported on my credit profile. These accounts are not mine and were never authorized or ini",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.3225,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.3225
+    },
+    {
+     "label": "Written notification about debt",
+     "p": 0.3067
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.1591
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1419020",
+   "product": "Debt collection",
+   "state": "HI",
+   "has_narrative": true,
+   "narrative_chars": 684,
+   "narrative_head": "I have put in XXXX disbute requests with Midland Credit Management a number of times and have not heard anything from them. The credit card they are trying to c",
+   "true": "Cont'd attempts collect debt not owed",
+   "pred": "Cont'd attempts collect debt not owed",
+   "confidence": 0.306,
+   "top3": [
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.306
+    },
+    {
+     "label": "Taking/threatening an illegal action",
+     "p": 0.279
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.2535
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "8162362",
+   "product": "Credit card",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 465,
+   "narrative_head": "My payments are being applied to the balance transfer that has a 0 % interest before putting it to my standard purchases which has a 29.24 % interest. This is c",
+   "true": "Other features, terms, or problems",
+   "pred": "Other features, terms, or problems",
+   "confidence": 0.2383,
+   "top3": [
+    {
+     "label": "Other features, terms, or problems",
+     "p": 0.2383
+    },
+    {
+     "label": "Problem when making payments",
+     "p": 0.2367
+    },
+    {
+     "label": "Advertising and marketing, including promotional offers",
+     "p": 0.116
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "4336751",
+   "product": "Money transfer, virtual currency, or money service",
+   "state": "WA",
+   "has_narrative": true,
+   "narrative_chars": 201,
+   "narrative_head": "My account is permanently limited. I have no negative balance in my account either. I have money available in my PayPal but not allowing my to transfer money fr",
+   "true": "Money was not available when promised",
+   "pred": "Money was not available when promised",
+   "confidence": 0.3527,
+   "top3": [
+    {
+     "label": "Money was not available when promised",
+     "p": 0.3527
+    },
+    {
+     "label": "Other transaction problem",
+     "p": 0.3261
+    },
+    {
+     "label": "Fraud or scam",
+     "p": 0.0877
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7317151",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "SC",
+   "has_narrative": true,
+   "narrative_chars": 616,
+   "narrative_head": "It appears that my credit file has been compromised. Again, I was going through my records & noticed many items which do not belong to me. Since Im a stickler f",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2732,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2732
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2705
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1358
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14529520",
+   "product": "Debt collection",
+   "state": "OK",
+   "has_narrative": true,
+   "narrative_chars": 2978,
+   "narrative_head": "In late XXXX of XXXX I had received a call from a debt collector company known as Nationwide Capital, LLC who is also known as Structured Settlement on an accou",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.2297,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.2297
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.2133
+    },
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.1151
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "9367376",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "IL",
+   "has_narrative": true,
+   "narrative_chars": 251,
+   "narrative_head": "PLEASE BLOCKED AND REMOVED. \nI sincerely urge you to expunge this entry from my credit report as it is not linked to me and is clearly fraudulent. I kindly requ",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2859,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2859
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2627
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1424
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14714945",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 1121,
+   "narrative_head": "This CFPB complaint has been filed to request pursuant to FCRA 605B ( 15 U.S.C.\n\n1681c-2 ) that you, the Experian Credit Services , block information appearing ",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2646,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2646
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.26
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1558
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14823312",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 1480,
+   "narrative_head": "Good day, I am submitting a complaint to inform you that I have fallen victim to identity theft. Following the guidelines outlined in the Fair Credit Reporting ",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2411,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2411
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2162
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1885
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "13917074",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 641,
+   "narrative_head": "Finding unauthorized accounts, credit inquiries, and false personal information made or reported without my knowledge or agreement completely stunned and grieve",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2416,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2416
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2169
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1802
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "8772694",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MO",
+   "has_narrative": true,
+   "narrative_chars": 218,
+   "narrative_head": "I have consistently maintained on-time payments, so I find it perplexing to discover an error in my credit report. I am seeking precise and updated records that",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2634,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2634
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2364
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.165
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7423751",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 271,
+   "narrative_head": "Previously, I made an investigation about this account with incorrect information and after checking your responses, I recognized that this account is still inc",
+   "true": "Problem with a credit reporting company's investigation into an existing problem",
+   "pred": "Problem with a credit reporting company's investigation into an existing problem",
+   "confidence": 0.2562,
+   "top3": [
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2562
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2458
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.1794
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "11118381",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NJ",
+   "has_narrative": true,
+   "narrative_chars": 1088,
+   "narrative_head": "However, they stated everything was complete and accurate. But how is that possible if the open date, date of last activity and much more is incorrect. Accordin",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2701,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2701
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2499
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1923
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "17005756",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 244,
+   "narrative_head": "I did not authorize the inclusion of these unauthorized accounts on my credit report, and I kindly request their removal. Immediate action is required to remove",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2309,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2309
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2092
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.192
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "10923716",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "UT",
+   "has_narrative": true,
+   "narrative_chars": 365,
+   "narrative_head": "My credit means a lot to me, and Im really worried about the mistakes on my credit report. These inaccuracies super stressful to my mind and theyre affecting my",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2124,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2124
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.2015
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.1435
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "15461122",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NJ",
+   "has_narrative": true,
+   "narrative_chars": 2012,
+   "narrative_head": "I submitted disputes to all three credit bureaus regarding inaccurate account information. One bureau properly conducted an investigation, determined the accoun",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.335,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.335
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.3185
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1487
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "15215029",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "AZ",
+   "has_narrative": true,
+   "narrative_chars": 1902,
+   "narrative_head": "This CFPB complaint has been filed to request pursuant to FCRA 605B ( 15 U.S.C. 1681c-2 ) that you, the Equifax credit reporting agency , block information appe",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2314,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2314
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.2293
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.1496
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3691965",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "AR",
+   "has_narrative": true,
+   "narrative_chars": 380,
+   "narrative_head": "I decided to get my credit pulled due to a bill XXXX collections in the mail. I have never heard from the place before, I immediately suspected identity theft. ",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2758,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2758
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.2575
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1592
+    }
+   ],
+   "abstained": false
+  }
+ ],
+ "meta_only_correct": [
+  {
+   "complaint_id": "3142915",
+   "product": "Mortgage",
+   "state": "MA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Closing on a mortgage",
+   "pred": "Closing on a mortgage",
+   "confidence": 0.3645,
+   "top3": [
+    {
+     "label": "Closing on a mortgage",
+     "p": 0.3645
+    },
+    {
+     "label": "Trouble during payment process",
+     "p": 0.2311
+    },
+    {
+     "label": "Struggling to pay mortgage",
+     "p": 0.1895
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3899108",
+   "product": "Credit card",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Trouble using your card",
+   "pred": "Trouble using your card",
+   "confidence": 0.3721,
+   "top3": [
+    {
+     "label": "Trouble using your card",
+     "p": 0.3721
+    },
+    {
+     "label": "Problem with a purchase shown on your statement",
+     "p": 0.1675
+    },
+    {
+     "label": "Problem when making payments",
+     "p": 0.1181
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "21933060",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8049,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.8049
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.1049
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.0343
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14038100",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MD",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.7419,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.7419
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.1732
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0236
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3499968",
+   "product": "Debt collection",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Written notification about debt",
+   "pred": "Written notification about debt",
+   "confidence": 0.6306,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "p": 0.6306
+    },
+    {
+     "label": "Communication tactics",
+     "p": 0.138
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1172
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "962943",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.7061,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.7061
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.1341
+    },
+    {
+     "label": "Unable to get credit report/credit score",
+     "p": 0.0504
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "11872278",
+   "product": "Credit card",
+   "state": "ID",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Getting a credit card",
+   "pred": "Getting a credit card",
+   "confidence": 0.4263,
+   "top3": [
+    {
+     "label": "Getting a credit card",
+     "p": 0.4263
+    },
+    {
+     "label": "Advertising and marketing, including promotional offers",
+     "p": 0.1925
+    },
+    {
+     "label": "Closing your account",
+     "p": 0.1508
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "19973123",
+   "product": "Debt collection",
+   "state": "MS",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Took or threatened to take negative or legal action",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.3602,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.3602
+    },
+    {
+     "label": "Improper contact or sharing of info",
+     "p": 0.1692
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1383
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "13855052",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "OH",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3502,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.3502
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2234
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1904
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12498705",
+   "product": "Student loan",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Dealing with your lender or servicer",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.7052,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.7052
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.2377
+    },
+    {
+     "label": "Dealing with my lender or servicer",
+     "p": 0.0296
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1579109",
+   "product": "Debt collection",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Cont'd attempts collect debt not owed",
+   "pred": "Cont'd attempts collect debt not owed",
+   "confidence": 0.4863,
+   "top3": [
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.4863
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.348
+    },
+    {
+     "label": "Communication tactics",
+     "p": 0.08
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1858538",
+   "product": "Debt collection",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Disclosure verification of debt",
+   "pred": "Disclosure verification of debt",
+   "confidence": 0.6654,
+   "top3": [
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.6654
+    },
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.2833
+    },
+    {
+     "label": "Communication tactics",
+     "p": 0.0161
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "21009921",
+   "product": "Debt collection",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Took or threatened to take negative or legal action",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.3555,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.3555
+    },
+    {
+     "label": "False statements or representation",
+     "p": 0.1667
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1611
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7687974",
+   "product": "Student loan",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Dealing with your lender or servicer",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.6343,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.6343
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.2819
+    },
+    {
+     "label": "Dealing with my lender or servicer",
+     "p": 0.0228
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "9437296",
+   "product": "Debt collection",
+   "state": "CT",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Written notification about debt",
+   "pred": "Written notification about debt",
+   "confidence": 0.4743,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "p": 0.4743
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.3046
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "p": 0.0802
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3115013",
+   "product": "Vehicle loan or lease",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Managing the loan or lease",
+   "pred": "Managing the loan or lease",
+   "confidence": 0.6883,
+   "top3": [
+    {
+     "label": "Managing the loan or lease",
+     "p": 0.6883
+    },
+    {
+     "label": "Getting a loan or lease",
+     "p": 0.0976
+    },
+    {
+     "label": "Problems at the end of the loan or lease",
+     "p": 0.0867
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14773564",
+   "product": "Debt collection",
+   "state": "TN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.4224,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.4224
+    },
+    {
+     "label": "Written notification about debt",
+     "p": 0.3734
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.091
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1737078",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.729,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.729
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.1287
+    },
+    {
+     "label": "Unable to get credit report/credit score",
+     "p": 0.0511
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "4582144",
+   "product": "Student loan",
+   "state": "SC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Struggling to repay your loan",
+   "pred": "Struggling to repay your loan",
+   "confidence": 0.4649,
+   "top3": [
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.4649
+    },
+    {
+     "label": "Getting a loan",
+     "p": 0.3252
+    },
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.1441
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "945255",
+   "product": "Mortgage",
+   "state": "WV",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Loan servicing, payments, escrow account",
+   "pred": "Loan servicing, payments, escrow account",
+   "confidence": 0.4196,
+   "top3": [
+    {
+     "label": "Loan servicing, payments, escrow account",
+     "p": 0.4196
+    },
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.3221
+    },
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.1112
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6538413",
+   "product": "Checking or savings account",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Opening an account",
+   "pred": "Opening an account",
+   "confidence": 0.753,
+   "top3": [
+    {
+     "label": "Opening an account",
+     "p": 0.753
+    },
+    {
+     "label": "Closing an account",
+     "p": 0.0643
+    },
+    {
+     "label": "Problem with a lender or other company charging your account",
+     "p": 0.0522
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1031981",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.6599,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.6599
+    },
+    {
+     "label": "Unable to get credit report/credit score",
+     "p": 0.2114
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.0686
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "966109",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.4872,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.4872
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.2726
+    },
+    {
+     "label": "Improper use of my credit report",
+     "p": 0.1024
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "13766521",
+   "product": "Debt collection",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Written notification about debt",
+   "pred": "Written notification about debt",
+   "confidence": 0.429,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "p": 0.429
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.2368
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.1405
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "161401",
+   "product": "Mortgage",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Application, originator, mortgage broker",
+   "pred": "Application, originator, mortgage broker",
+   "confidence": 0.4048,
+   "top3": [
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.4048
+    },
+    {
+     "label": "Loan servicing, payments, escrow account",
+     "p": 0.2497
+    },
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.228
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "150632",
+   "product": "Mortgage",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Loan modification,collection,foreclosure",
+   "pred": "Loan modification,collection,foreclosure",
+   "confidence": 0.6327,
+   "top3": [
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.6327
+    },
+    {
+     "label": "Loan servicing, payments, escrow account",
+     "p": 0.1799
+    },
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.0651
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "11575918",
+   "product": "Money transfer, virtual currency, or money service",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Other transaction problem",
+   "pred": "Other transaction problem",
+   "confidence": 0.6747,
+   "top3": [
+    {
+     "label": "Other transaction problem",
+     "p": 0.6747
+    },
+    {
+     "label": "Money was not available when promised",
+     "p": 0.1729
+    },
+    {
+     "label": "Confusing or missing disclosures",
+     "p": 0.0594
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "409603",
+   "product": "Mortgage",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Loan modification,collection,foreclosure",
+   "pred": "Loan modification,collection,foreclosure",
+   "confidence": 0.4103,
+   "top3": [
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.4103
+    },
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.1938
+    },
+    {
+     "label": "Credit decision / Underwriting",
+     "p": 0.1348
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12377277",
+   "product": "Debt collection",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Written notification about debt",
+   "pred": "Written notification about debt",
+   "confidence": 0.3646,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "p": 0.3646
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.265
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.174
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2361289",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.4058,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.4058
+    },
+    {
+     "label": "Credit monitoring or identity protection",
+     "p": 0.335
+    },
+    {
+     "label": "Unable to get credit report/credit score",
+     "p": 0.1109
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14236545",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3635,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.3635
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1846
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1562
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3306168",
+   "product": "Debt collection",
+   "state": "OH",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.3847,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.3847
+    },
+    {
+     "label": "Written notification about debt",
+     "p": 0.2854
+    },
+    {
+     "label": "Communication tactics",
+     "p": 0.138
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "16728514",
+   "product": "Checking or savings account",
+   "state": "IN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Opening an account",
+   "pred": "Opening an account",
+   "confidence": 0.5358,
+   "top3": [
+    {
+     "label": "Opening an account",
+     "p": 0.5358
+    },
+    {
+     "label": "Problems caused by my funds being low",
+     "p": 0.0951
+    },
+    {
+     "label": "Problem caused by your funds being low",
+     "p": 0.0897
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2191781",
+   "product": "Checking or savings account",
+   "state": "OH",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problems caused by my funds being low",
+   "pred": "Problems caused by my funds being low",
+   "confidence": 0.579,
+   "top3": [
+    {
+     "label": "Problems caused by my funds being low",
+     "p": 0.579
+    },
+    {
+     "label": "Managing an account",
+     "p": 0.08
+    },
+    {
+     "label": "Opening an account",
+     "p": 0.079
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "5372936",
+   "product": "Student loan",
+   "state": "MO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Dealing with your lender or servicer",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.4063,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.4063
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.2887
+    },
+    {
+     "label": "Dealing with my lender or servicer",
+     "p": 0.1568
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1267081",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.6945,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.6945
+    },
+    {
+     "label": "Improper use of my credit report",
+     "p": 0.1202
+    },
+    {
+     "label": "Unable to get credit report/credit score",
+     "p": 0.092
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14517390",
+   "product": "Debt collection",
+   "state": "MI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Written notification about debt",
+   "pred": "Written notification about debt",
+   "confidence": 0.3701,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "p": 0.3701
+    },
+    {
+     "label": "Privacy",
+     "p": 0.1335
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1036
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "838407",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.687,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.687
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.1196
+    },
+    {
+     "label": "Improper use of my credit report",
+     "p": 0.0859
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "25882622",
+   "product": "Debt collection",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Electronic communications",
+   "pred": "Electronic communications",
+   "confidence": 0.3526,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "p": 0.3526
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1368
+    },
+    {
+     "label": "Written notification about debt",
+     "p": 0.1349
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "22919070",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "IN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3828,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.3828
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1856
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1761
+    }
+   ],
+   "abstained": false
+  }
+ ],
+ "tail_top3_hit": [
+  {
+   "complaint_id": "8667154",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": true,
+   "narrative_chars": 322,
+   "narrative_head": "Please take a look at the attached letters and ID docs for verification that it is I XXXX XXXX filing this complaint. The stuff on my credit report is wrong and",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.3382,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.3382
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.2208
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1611
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3076119",
+   "product": "Vehicle loan or lease",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Struggling to pay your loan",
+   "pred": "Repossession",
+   "confidence": 0.3162,
+   "top3": [
+    {
+     "label": "Repossession",
+     "p": 0.3162
+    },
+    {
+     "label": "Struggling to pay your loan",
+     "p": 0.2424
+    },
+    {
+     "label": "Problems at the end of the loan or lease",
+     "p": 0.2029
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "17257626",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 533,
+   "narrative_head": "You have reported inaccurate and unauthorized accounts on my credit report, which is a violation of the Fair Credit Reporting Act ( 15 U.S. Code 1681i ) requiri",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3055,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.3055
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1882
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1844
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "10241653",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2734,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2734
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2016
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1736
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "10976510",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.248,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.248
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.245
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2059
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3630000",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2329,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2329
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2046
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1755
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "20405914",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "RI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.252,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.252
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.245
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2107
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "22490321",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2608,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2608
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2509
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2209
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "16967770",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2152,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2152
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1991
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.179
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "19029352",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2252,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2252
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1893
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1703
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "5993575",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2297,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2297
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1606
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1427
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3687401",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2674,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2674
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2092
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1748
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "21897310",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2933,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2933
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2037
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1919
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "20824128",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2202,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2202
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2013
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1883
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "18487689",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8334,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.8334
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.0535
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0389
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "17504840",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "SC",
+   "has_narrative": true,
+   "narrative_chars": 1961,
+   "narrative_head": "I am sending to formally dispute multiple inaccuracies, incomplete information, and unauthorized inquiries that currently appear on my Experian, Equifax, and Tr",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.3034,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.3034
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2737
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1739
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "5209601",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MS",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3177,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.3177
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2473
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1869
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "13148956",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2315,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2315
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2083
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1653
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "9563978",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2301,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2301
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2269
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2029
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12363173",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 983,
+   "narrative_head": "The Fair Credit Reporting Act ( 15 U.S. Code 1681 ) says ( 1 ) The banking system is dependent upon fair and accurate credit reporting. Inaccurate credit report",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2378,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2378
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1926
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1509
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "23050393",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3037,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.3037
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2126
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1994
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12802911",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2674,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2674
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2092
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1748
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "20265604",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2611,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2611
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2162
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1703
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12150927",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2609,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2609
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2291
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2151
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6156845",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "OK",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2843,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2843
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2234
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2223
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "15073557",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.248,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.248
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.245
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2059
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "19792959",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2758,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2758
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2207
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2144
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "17018132",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2354,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2354
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1809
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1643
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12709576",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2606,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2606
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1952
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1896
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "127285",
+   "product": "Mortgage",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Loan servicing, payments, escrow account",
+   "pred": "Loan modification,collection,foreclosure",
+   "confidence": 0.5806,
+   "top3": [
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.5806
+    },
+    {
+     "label": "Loan servicing, payments, escrow account",
+     "p": 0.1453
+    },
+    {
+     "label": "Credit decision / Underwriting",
+     "p": 0.0997
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6057641",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "WA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2375,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2375
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1968
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1952
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "5207347",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "ME",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2219,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2219
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2126
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.181
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "18514587",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2873,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2873
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2052
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1752
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "5630703",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NH",
+   "has_narrative": true,
+   "narrative_chars": 355,
+   "narrative_head": "XXXX XXXX XXXX XXXX XXXX XXXX XXXX, PA XXXX In accordance with the Fair Credit Reporting act, XXXX XXXX, Account # XXXX, has violated my rights. \n\n15 U.S.C 1681",
+   "true": "Problem with a credit reporting company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.7976,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.7976
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.0723
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.039
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "6749018",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 213,
+   "narrative_head": "PURSUANT TO 18 USC 8, I OWE NO DEBT, THIS COMPANY IS VIOLATING MY CONSUMER RIGHT TO PRIVACY PURSUANT TO 15 USC 1681 XXXX XXXX XXXX HAS ALSO NO PERMISSION TO REP",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.3278,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.3278
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1884
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1542
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12638669",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.276,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.276
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2471
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1748
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "22573966",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2332,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2332
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2315
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2102
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1543544",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "state": "SC",
+   "has_narrative": true,
+   "narrative_chars": 1536,
+   "narrative_head": "I recently sold my car in a private sale. The seller issued a certified check to Capital One which was overnighted and received by Capital One the day after the",
+   "true": "Managing the loan or lease",
+   "pred": "Problems when you are unable to pay",
+   "confidence": 0.7901,
+   "top3": [
+    {
+     "label": "Problems when you are unable to pay",
+     "p": 0.7901
+    },
+    {
+     "label": "Managing the loan or lease",
+     "p": 0.0833
+    },
+    {
+     "label": "Taking out the loan or lease",
+     "p": 0.0651
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "19319093",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2676,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2676
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2499
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1764
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "8526826",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "AL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2558,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2558
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1986
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.187
+    }
+   ],
+   "abstained": false
+  }
+ ],
+ "high_conf_wrong": [
+  {
+   "complaint_id": "3108651",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "KS",
+   "has_narrative": true,
+   "narrative_chars": 191,
+   "narrative_head": "Nine months ago on XX/XX/2018 I opened an XXXX XXXX Credit Card account and it is not showing up and my Equifax Credit Score report. I asked XXXX XXXX XXXX to f",
+   "true": "Incorrect information on your report",
+   "pred": "Unable to get your credit report or credit score",
+   "confidence": 0.6242,
+   "top3": [
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.6242
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.2144
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.0712
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "4674279",
+   "product": "Money transfer, virtual currency, or money service",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Other transaction problem",
+   "pred": "Other transaction issues",
+   "confidence": 0.7451,
+   "top3": [
+    {
+     "label": "Other transaction issues",
+     "p": 0.7451
+    },
+    {
+     "label": "Fraud or scam",
+     "p": 0.1203
+    },
+    {
+     "label": "Other service problem",
+     "p": 0.0487
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2268172",
+   "product": "Debt collection",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Communication tactics",
+   "pred": "Taking/threatening an illegal action",
+   "confidence": 0.5712,
+   "top3": [
+    {
+     "label": "Taking/threatening an illegal action",
+     "p": 0.5712
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.0968
+    },
+    {
+     "label": "Improper contact or sharing of info",
+     "p": 0.095
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "20097728",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 2011,
+   "narrative_head": "write better i bought a XXXX XXXX XXXX XXXX XXXX from the company. The printer was shipped in separate parts. I received first the film and ink then 2 weeks aft",
+   "true": "Problem when making payments",
+   "pred": "Getting the loan",
+   "confidence": 0.907,
+   "top3": [
+    {
+     "label": "Getting the loan",
+     "p": 0.907
+    },
+    {
+     "label": "Problem with additional add-on products or services",
+     "p": 0.0386
+    },
+    {
+     "label": "Problem when making payments",
+     "p": 0.0213
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "21278901",
+   "product": "Student loan",
+   "state": "IL",
+   "has_narrative": true,
+   "narrative_chars": 1778,
+   "narrative_head": "I am requesting assistance regarding a PSLF buyback request that has been pending for an excessive amount of time with no resolution. I have worked in qualifyin",
+   "true": "Struggling to repay your loan",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.8916,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.8916
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.1009
+    },
+    {
+     "label": "Dealing with my lender or servicer",
+     "p": 0.0042
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "11047540",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.9363,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.9363
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.022
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0109
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2342451",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Managing the loan or lease",
+   "pred": "Problems when you are unable to pay",
+   "confidence": 0.9783,
+   "top3": [
+    {
+     "label": "Problems when you are unable to pay",
+     "p": 0.9783
+    },
+    {
+     "label": "Managing the loan or lease",
+     "p": 0.0133
+    },
+    {
+     "label": "Taking out the loan or lease",
+     "p": 0.0058
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1154491",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Can't contact lender",
+   "pred": "Charged fees or interest I didn't expect",
+   "confidence": 0.6978,
+   "top3": [
+    {
+     "label": "Charged fees or interest I didn't expect",
+     "p": 0.6978
+    },
+    {
+     "label": "Applied for loan/did not receive money",
+     "p": 0.147
+    },
+    {
+     "label": "Can't contact lender",
+     "p": 0.0959
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "957497",
+   "product": "Debt collection",
+   "state": "OK",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Cont'd attempts collect debt not owed",
+   "pred": "Improper contact or sharing of info",
+   "confidence": 0.5911,
+   "top3": [
+    {
+     "label": "Improper contact or sharing of info",
+     "p": 0.5911
+    },
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.1612
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.1318
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "875878",
+   "product": "Credit card",
+   "state": "OK",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Billing statement",
+   "pred": "Closing/Cancelling account",
+   "confidence": 0.6219,
+   "top3": [
+    {
+     "label": "Closing/Cancelling account",
+     "p": 0.6219
+    },
+    {
+     "label": "Billing disputes",
+     "p": 0.132
+    },
+    {
+     "label": "Identity theft / Fraud / Embezzlement",
+     "p": 0.0795
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1190845",
+   "product": "Mortgage",
+   "state": "OH",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Loan modification,collection,foreclosure",
+   "pred": "Credit decision / Underwriting",
+   "confidence": 0.7043,
+   "top3": [
+    {
+     "label": "Credit decision / Underwriting",
+     "p": 0.7043
+    },
+    {
+     "label": "Settlement process and costs",
+     "p": 0.1737
+    },
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.049
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14167067",
+   "product": "Money transfer, virtual currency, or money service",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Fraud or scam",
+   "pred": "Confusing or missing disclosures",
+   "confidence": 0.5935,
+   "top3": [
+    {
+     "label": "Confusing or missing disclosures",
+     "p": 0.5935
+    },
+    {
+     "label": "Problem with customer service",
+     "p": 0.1257
+    },
+    {
+     "label": "Lost or stolen money order",
+     "p": 0.0992
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1908122",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of my credit report",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.576,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.576
+    },
+    {
+     "label": "Improper use of my credit report",
+     "p": 0.1386
+    },
+    {
+     "label": "Unable to get credit report/credit score",
+     "p": 0.1138
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "21375",
+   "product": "Mortgage",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Loan modification,collection,foreclosure",
+   "pred": "Application, originator, mortgage broker",
+   "confidence": 0.6874,
+   "top3": [
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.6874
+    },
+    {
+     "label": "Loan servicing, payments, escrow account",
+     "p": 0.1235
+    },
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.0911
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "24725463",
+   "product": "Debt collection",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Electronic communications",
+   "confidence": 0.6643,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "p": 0.6643
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "p": 0.083
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.0592
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "8990854",
+   "product": "Money transfer, virtual currency, or money service",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 197,
+   "narrative_head": "I made a purchase of a money order for an amount {$1700.00}, from the company, which turned out to be without funds, the company does not respond to anything no",
+   "true": "Fraud or scam",
+   "pred": "Problem with customer service",
+   "confidence": 0.6857,
+   "top3": [
+    {
+     "label": "Problem with customer service",
+     "p": 0.6857
+    },
+    {
+     "label": "Fraud or scam",
+     "p": 0.0887
+    },
+    {
+     "label": "Unexpected or other fees",
+     "p": 0.0488
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "1643492",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 1171,
+   "narrative_head": "I was added to a certain credit card as an \" authorized user ''. The main reason is the primary did n't want the husband to know she opened another card. She 's",
+   "true": "Incorrect information on credit report",
+   "pred": "Credit reporting company's investigation",
+   "confidence": 0.6729,
+   "top3": [
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.6729
+    },
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.1968
+    },
+    {
+     "label": "Improper use of my credit report",
+     "p": 0.0456
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "19232553",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.9437,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.9437
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.0129
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.012
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3264104",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 300,
+   "narrative_head": "My Background Check through First Advantage shows 3 eviction notices from XXXX XXXX. \r\nI was never evicted. I had two slow pays but paid in full and was never e",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.7212,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.7212
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.2282
+    },
+    {
+     "label": "Confusing or missing disclosures",
+     "p": 0.0098
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7256388",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 301,
+   "narrative_head": "I sent letters to each credit bureau ( XXXX, XXXX and TransUnion ) on XX/XX/2023 regarding some inaccurate information reporting on my credit report. They are a",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a credit reporting company's investigation into an existing problem",
+   "confidence": 0.6301,
+   "top3": [
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.6301
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0934
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.0909
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12192731",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.7918,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.7918
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.1199
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0231
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "10201369",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8895,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.8895
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.0364
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0223
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "12943202",
+   "product": "Student loan",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.756,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.756
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.1865
+    },
+    {
+     "label": "Dealing with my lender or servicer",
+     "p": 0.0189
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2336466",
+   "product": "Debt collection",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Disclosure verification of debt",
+   "pred": "Improper contact or sharing of info",
+   "confidence": 0.6227,
+   "top3": [
+    {
+     "label": "Improper contact or sharing of info",
+     "p": 0.6227
+    },
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.1889
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.1228
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2057844",
+   "product": "Checking or savings account",
+   "state": "MO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Account opening, closing, or management",
+   "pred": "Problems caused by my funds being low",
+   "confidence": 0.6342,
+   "top3": [
+    {
+     "label": "Problems caused by my funds being low",
+     "p": 0.6342
+    },
+    {
+     "label": "Using a debit or ATM card",
+     "p": 0.1528
+    },
+    {
+     "label": "Deposits and withdrawals",
+     "p": 0.1121
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2185938",
+   "product": "Student loan",
+   "state": "DC",
+   "has_narrative": true,
+   "narrative_chars": 917,
+   "narrative_head": "I am currently paying back federal student loans held by AES ( aessuccess.org ). I have been enrolled in their auto repayment program for years, where my monthl",
+   "true": "Dealing with my lender or servicer",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.6263,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.6263
+    },
+    {
+     "label": "Dealing with my lender or servicer",
+     "p": 0.3
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.0482
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "19221666",
+   "product": "Mortgage",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 524,
+   "narrative_head": "I currently have loan with XXXX XXXXXXXX ( Lakeview ). This loan was transferred to Lakeview. The team approached for refinance since the interest rate was came",
+   "true": "Closing on a mortgage",
+   "pred": "Applying for a mortgage or refinancing an existing mortgage",
+   "confidence": 0.5872,
+   "top3": [
+    {
+     "label": "Applying for a mortgage or refinancing an existing mortgage",
+     "p": 0.5872
+    },
+    {
+     "label": "Closing on a mortgage",
+     "p": 0.2848
+    },
+    {
+     "label": "Trouble during payment process",
+     "p": 0.0805
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "7844414",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 462,
+   "narrative_head": "in accordance with the Fair Credit Reporting act this creditor ( XXXX, XXXX, and XXXX ) has violated my rights under 15 USC 1681 section 602 states I have the r",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.6863,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.6863
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.0838
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0688
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3703536",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "state": "PA",
+   "has_narrative": true,
+   "narrative_chars": 71,
+   "narrative_head": "The bank won't let the loan company connect to my pnc checking account.",
+   "true": "Was approved for a loan, but didn't receive the money",
+   "pred": "Can't contact lender or servicer",
+   "confidence": 0.5752,
+   "top3": [
+    {
+     "label": "Can't contact lender or servicer",
+     "p": 0.5752
+    },
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "p": 0.1089
+    },
+    {
+     "label": "Received a loan you didn't apply for",
+     "p": 0.0912
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "8602982",
+   "product": "Mortgage",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Trouble during payment process",
+   "pred": "Struggling to pay mortgage",
+   "confidence": 0.6157,
+   "top3": [
+    {
+     "label": "Struggling to pay mortgage",
+     "p": 0.6157
+    },
+    {
+     "label": "Trouble during payment process",
+     "p": 0.1976
+    },
+    {
+     "label": "Applying for a mortgage or refinancing an existing mortgage",
+     "p": 0.0815
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "27619",
+   "product": "Mortgage",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Other",
+   "pred": "Loan servicing, payments, escrow account",
+   "confidence": 0.6384,
+   "top3": [
+    {
+     "label": "Loan servicing, payments, escrow account",
+     "p": 0.6384
+    },
+    {
+     "label": "Loan modification,collection,foreclosure",
+     "p": 0.1891
+    },
+    {
+     "label": "Application, originator, mortgage broker",
+     "p": 0.0785
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "699359",
+   "product": "Debt collection",
+   "state": "TN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Communication tactics",
+   "pred": "Cont'd attempts collect debt not owed",
+   "confidence": 0.5576,
+   "top3": [
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.5576
+    },
+    {
+     "label": "Improper contact or sharing of info",
+     "p": 0.1562
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "p": 0.135
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "414077",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Credit reporting company's investigation",
+   "pred": "Incorrect information on credit report",
+   "confidence": 0.5553,
+   "top3": [
+    {
+     "label": "Incorrect information on credit report",
+     "p": 0.5553
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "p": 0.2697
+    },
+    {
+     "label": "Improper use of my credit report",
+     "p": 0.0727
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14794065",
+   "product": "Debt collection",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Electronic communications",
+   "confidence": 0.6935,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "p": 0.6935
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "p": 0.0683
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.0618
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "2675740",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "OH",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with fraud alerts or security freezes",
+   "confidence": 0.612,
+   "top3": [
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "p": 0.612
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.093
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.08
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "14068586",
+   "product": "Student loan",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 475,
+   "narrative_head": "I keep getting multiple hits against my credit score and every hit drops my credit multiple scores like 10 plus score down. I have tried to dispute them everyti",
+   "true": "Improper use of your report",
+   "pred": "Dealing with your lender or servicer",
+   "confidence": 0.5501,
+   "top3": [
+    {
+     "label": "Dealing with your lender or servicer",
+     "p": 0.5501
+    },
+    {
+     "label": "Struggling to repay your loan",
+     "p": 0.2946
+    },
+    {
+     "label": "Getting a loan",
+     "p": 0.1267
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "24436148",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8697,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "p": 0.8697
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "p": 0.0485
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.0245
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3817749",
+   "product": "Money transfer, virtual currency, or money service",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 719,
+   "narrative_head": "On XX/XX/XXXX, I received a text that my Coinbase password had been changed and if I did not do this to call. I called and froze my account. A couple days later",
+   "true": "Other transaction problem",
+   "pred": "Other service problem",
+   "confidence": 0.5607,
+   "top3": [
+    {
+     "label": "Other service problem",
+     "p": 0.5607
+    },
+    {
+     "label": "Money was not available when promised",
+     "p": 0.2405
+    },
+    {
+     "label": "Other transaction problem",
+     "p": 0.1041
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "3501886",
+   "product": "Debt collection",
+   "state": "WA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "False statements or representation",
+   "pred": "Threatened to contact someone or share information improperly",
+   "confidence": 0.5532,
+   "top3": [
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "p": 0.5532
+    },
+    {
+     "label": "Written notification about debt",
+     "p": 0.1024
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.0826
+    }
+   ],
+   "abstained": false
+  },
+  {
+   "complaint_id": "192752",
+   "product": "Credit card",
+   "state": "NE",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Closing/Cancelling account",
+   "pred": "Late fee",
+   "confidence": 0.7603,
+   "top3": [
+    {
+     "label": "Late fee",
+     "p": 0.7603
+    },
+    {
+     "label": "Collection practices",
+     "p": 0.0463
+    },
+    {
+     "label": "Other fee",
+     "p": 0.0461
+    }
+   ],
+   "abstained": false
+  }
+ ],
+ "abstained_would_be_wrong": [
+  {
+   "complaint_id": "20844997",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.1985,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1985
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1958
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.187
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "7355211",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2016,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2016
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1961
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1932
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "23049015",
+   "product": "Debt collection",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Communication tactics",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.1919,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.1919
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1377
+    },
+    {
+     "label": "False statements or representation",
+     "p": 0.1216
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "14999268",
+   "product": "Debt collection",
+   "state": "IN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Communication tactics",
+   "confidence": 0.1728,
+   "top3": [
+    {
+     "label": "Communication tactics",
+     "p": 0.1728
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.1395
+    },
+    {
+     "label": "False statements or representation",
+     "p": 0.1146
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "8805385",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.1944,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1944
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.1725
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1725
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "23546694",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2025,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2025
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1845
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.172
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "18010460",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2015,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2015
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1894
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1798
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "16462220",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2098,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2098
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2053
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.2039
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "14716434",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MD",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2075,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2075
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2009
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.176
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "16555628",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2025,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2025
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1845
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.172
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "10884206",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Credit monitoring or identity theft protection services",
+   "confidence": 0.2039,
+   "top3": [
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.2039
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1666
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1528
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "878147",
+   "product": "Debt collection",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Communication tactics",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.1775,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.1775
+    },
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "p": 0.1701
+    },
+    {
+     "label": "Communication tactics",
+     "p": 0.1365
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "2226024",
+   "product": "Credit card",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Other",
+   "pred": "Identity theft / Fraud / Embezzlement",
+   "confidence": 0.1933,
+   "top3": [
+    {
+     "label": "Identity theft / Fraud / Embezzlement",
+     "p": 0.1933
+    },
+    {
+     "label": "Closing/Cancelling account",
+     "p": 0.1781
+    },
+    {
+     "label": "Billing statement",
+     "p": 0.1433
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "13809817",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.1938,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1938
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1906
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1888
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "13174803",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.1885,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1885
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1859
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1844
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "7073900",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2015,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2015
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1894
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1798
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "4048905",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2073,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2073
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2047
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1949
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "9160963",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MD",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.1958,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1958
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1861
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1728
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "14297631",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.207,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.207
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2054
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2035
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "21198295",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2086,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2086
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1984
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.182
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "14435912",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.1986,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.1986
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1929
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1916
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "22818162",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.199,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.199
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.1838
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.1737
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "13004121",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 710,
+   "narrative_head": "I am listing accounts below that have been reported inaccurately on my credit report. In compliance with the Fair Credit Reporting Act and as a gesture of respe",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Unable to get your credit report or credit score",
+   "confidence": 0.2063,
+   "top3": [
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.2063
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1861
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "p": 0.1685
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "6627212",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2071,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2071
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1937
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1736
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "22877919",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2098,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2098
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2053
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.2039
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "10219369",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2086,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2086
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1984
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.182
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "3826696",
+   "product": "Debt collection",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "False statements or representation",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.1468,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "p": 0.1468
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.1262
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "p": 0.1129
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "10954723",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2046,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2046
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.173
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.169
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "25003267",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "MO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2042,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2042
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1739
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.161
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "14010719",
+   "product": "Debt collection",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Written notification about debt",
+   "pred": "False statements or representation",
+   "confidence": 0.2048,
+   "top3": [
+    {
+     "label": "False statements or representation",
+     "p": 0.2048
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "p": 0.1419
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "p": 0.133
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "11997307",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Unable to get your credit report or credit score",
+   "confidence": 0.1892,
+   "top3": [
+    {
+     "label": "Unable to get your credit report or credit score",
+     "p": 0.1892
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1799
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.178
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "10157985",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2086,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2086
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1984
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.182
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "6574236",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2071,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2071
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1937
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1736
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "9369818",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.2073,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2073
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2047
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1949
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "17628090",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2017,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.2017
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1984
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "p": 0.1921
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "9156199",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.207,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.207
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.2047
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1874
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "22039750",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.1921,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "p": 0.1921
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "p": 0.177
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1733
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "4297382",
+   "product": "Checking or savings account",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Managing an account",
+   "pred": "Using a debit or ATM card",
+   "confidence": 0.199,
+   "top3": [
+    {
+     "label": "Using a debit or ATM card",
+     "p": 0.199
+    },
+    {
+     "label": "Account opening, closing, or management",
+     "p": 0.1848
+    },
+    {
+     "label": "Problem caused by your funds being low",
+     "p": 0.1224
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "22751722",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Improper use of your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2057,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.2057
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.1992
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1953
+    }
+   ],
+   "abstained": true
+  },
+  {
+   "complaint_id": "21918479",
+   "product": "Credit reporting or other personal consumer reports",
+   "state": "WY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative_head": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "p": 0.2
+    },
+    {
+     "label": "Incorrect information on your report",
+     "p": 0.1918
+    },
+    {
+     "label": "Improper use of your report",
+     "p": 0.1876
+    }
+   ],
+   "abstained": true
+  }
+ ]
+}

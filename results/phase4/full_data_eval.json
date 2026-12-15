@@ -1,0 +1,501 @@
+{
+  "generated_at": "2026-12-15T23:31:16+0800",
+  "model_version": "fusion_lr-v1",
+  "model_classes": 166,
+  "tau": 0.21,
+  "data": {
+    "path": "C:\\Users\\Administrator\\WorkBuddy\\2026-10-12-16-46-37\\project\\data\\raw\\complaints_full.csv",
+    "limit": null,
+    "full": true,
+    "chunk_size": 50000,
+    "total_rows": 17533939,
+    "valid_rows": 17530898,
+    "bad_rows": 3041,
+    "bad_reasons": {
+      "column_count": 21,
+      "too_long": 1546,
+      "invalid_field": 1474
+    }
+  },
+  "timing": {
+    "load_seconds": 0.16,
+    "elapsed_seconds": 903.44,
+    "rows_per_second": 19404.5,
+    "total_rows_per_second": 19407.9,
+    "peak_memory_mb": 411.1,
+    "baseline_memory_mb": 151.1,
+    "chunks": [
+      {
+        "chunk": 1,
+        "rows": 50000,
+        "seconds": 2.37,
+        "rows_per_second": 21109.0,
+        "rss_mb": 340.0
+      },
+      {
+        "chunk": 2,
+        "rows": 50000,
+        "seconds": 0.52,
+        "rows_per_second": 95473.0,
+        "rss_mb": 315.0
+      },
+      {
+        "chunk": 3,
+        "rows": 50000,
+        "seconds": 0.54,
+        "rows_per_second": 92739.0,
+        "rss_mb": 315.0
+      },
+      {
+        "chunk": 4,
+        "rows": 50000,
+        "seconds": 0.53,
+        "rows_per_second": 95013.0,
+        "rss_mb": 315.0
+      },
+      {
+        "chunk": 5,
+        "rows": 50000,
+        "seconds": 0.52,
+        "rows_per_second": 95687.0,
+        "rss_mb": 315.0
+      }
+    ]
+  },
+  "metrics": {
+    "accuracy": 0.3035,
+    "macro_f1_model_classes": 0.181,
+    "n_model_classes": 166,
+    "macro_f1_test75": 0.2547,
+    "label_space_note": "模型输出 166 类；macro_f1_test75 用阶段 3 测试集出现的 75 类计分，预测落在 75 类之外一律计错"
+  },
+  "abstention": {
+    "abstention_rate": 0.0956,
+    "out_of_domain_product_rate": 0.0,
+    "low_confidence_rate": 0.0956,
+    "accuracy_when_answered": 0.3061,
+    "n_answered": 15855631,
+    "n_abstained": 1675267
+  },
+  "outside_75": {
+    "prediction_outside_75_rate": 0.1002,
+    "true_issue_outside_75_rate": 0.0745,
+    "n_pred_labels": 166,
+    "n_true_labels": 179
+  },
+  "distribution": {
+    "pred_top": [
+      [
+        "Problem with a company's investigation into an existing problem",
+        6109127
+      ],
+      [
+        "Incorrect information on your report",
+        3180397
+      ],
+      [
+        "Improper use of your report",
+        2468906
+      ],
+      [
+        "Problem with a credit reporting company's investigation into an existing problem",
+        873906
+      ],
+      [
+        "Unable to get your credit report or credit score",
+        605497
+      ],
+      [
+        "Credit monitoring or identity theft protection services",
+        469507
+      ],
+      [
+        "Problem with fraud alerts or security freezes",
+        370987
+      ],
+      [
+        "Written notification about debt",
+        255264
+      ],
+      [
+        "Took or threatened to take negative or legal action",
+        221187
+      ],
+      [
+        "Attempts to collect debt not owed",
+        197187
+      ],
+      [
+        "False statements or representation",
+        140506
+      ],
+      [
+        "Getting a credit card",
+        107069
+      ],
+      [
+        "Incorrect information on credit report",
+        87518
+      ],
+      [
+        "Trouble during payment process",
+        82553
+      ],
+      [
+        "Loan modification,collection,foreclosure",
+        80801
+      ],
+      [
+        "Threatened to contact someone or share information improperly",
+        77912
+      ],
+      [
+        "Problem with a purchase shown on your statement",
+        75788
+      ],
+      [
+        "Communication tactics",
+        74723
+      ],
+      [
+        "Managing an account",
+        74415
+      ],
+      [
+        "Struggling to pay mortgage",
+        72330
+      ],
+      [
+        "Other transaction problem",
+        69901
+      ],
+      [
+        "Dealing with your lender or servicer",
+        68775
+      ],
+      [
+        "Closing an account",
+        64808
+      ],
+      [
+        "Problem with a lender or other company charging your account",
+        62899
+      ],
+      [
+        "Electronic communications",
+        61247
+      ],
+      [
+        "Problem with a company's investigation into an existing issue",
+        53076
+      ],
+      [
+        "Cont'd attempts collect debt not owed",
+        52485
+      ],
+      [
+        "Loan servicing, payments, escrow account",
+        51774
+      ],
+      [
+        "Other features, terms, or problems",
+        49180
+      ],
+      [
+        "Applying for a mortgage or refinancing an existing mortgage",
+        47832
+      ]
+    ],
+    "true_top": [
+      [
+        "Incorrect information on your report",
+        7883505
+      ],
+      [
+        "Improper use of your report",
+        3352213
+      ],
+      [
+        "Problem with a company's investigation into an existing problem",
+        2267072
+      ],
+      [
+        "Problem with a credit reporting company's investigation into an existing problem",
+        589206
+      ],
+      [
+        "Attempts to collect debt not owed",
+        478644
+      ],
+      [
+        "Managing an account",
+        230468
+      ],
+      [
+        "Written notification about debt",
+        229663
+      ],
+      [
+        "Took or threatened to take negative or legal action",
+        146285
+      ],
+      [
+        "False statements or representation",
+        120553
+      ],
+      [
+        "Trouble during payment process",
+        112723
+      ],
+      [
+        "Loan modification,collection,foreclosure",
+        112294
+      ],
+      [
+        "Problem with a purchase shown on your statement",
+        111860
+      ],
+      [
+        "Incorrect information on credit report",
+        102681
+      ],
+      [
+        "Communication tactics",
+        77721
+      ],
+      [
+        "Loan servicing, payments, escrow account",
+        77309
+      ],
+      [
+        "Other transaction problem",
+        71481
+      ],
+      [
+        "Dealing with your lender or servicer",
+        65576
+      ],
+      [
+        "Unable to get your credit report or credit score",
+        64429
+      ],
+      [
+        "Struggling to pay mortgage",
+        63103
+      ],
+      [
+        "Cont'd attempts collect debt not owed",
+        60520
+      ],
+      [
+        "Problem with fraud alerts or security freezes",
+        55668
+      ],
+      [
+        "Getting a credit card",
+        54309
+      ],
+      [
+        "Fraud or scam",
+        52060
+      ],
+      [
+        "Closing an account",
+        50689
+      ],
+      [
+        "Other features, terms, or problems",
+        47865
+      ],
+      [
+        "Managing the loan or lease",
+        47251
+      ],
+      [
+        "Problem with a lender or other company charging your account",
+        44045
+      ],
+      [
+        "Fees or interest",
+        43038
+      ],
+      [
+        "Credit monitoring or identity theft protection services",
+        40151
+      ],
+      [
+        "Problem when making payments",
+        40138
+      ]
+    ],
+    "train_top": [
+      [
+        "Incorrect information on your report",
+        19558
+      ],
+      [
+        "Improper use of your report",
+        9299
+      ],
+      [
+        "Problem with a company's investigation into an existing problem",
+        4759
+      ],
+      [
+        "Attempts to collect debt not owed",
+        3734
+      ],
+      [
+        "Problem with a credit reporting company's investigation into an existing problem",
+        3264
+      ],
+      [
+        "Managing an account",
+        2125
+      ],
+      [
+        "Written notification about debt",
+        1750
+      ],
+      [
+        "Loan modification,collection,foreclosure",
+        1302
+      ],
+      [
+        "Trouble during payment process",
+        1208
+      ],
+      [
+        "False statements or representation",
+        1039
+      ],
+      [
+        "Problem with a purchase shown on your statement",
+        1022
+      ],
+      [
+        "Took or threatened to take negative or legal action",
+        909
+      ],
+      [
+        "Loan servicing, payments, escrow account",
+        869
+      ],
+      [
+        "Communication tactics",
+        855
+      ],
+      [
+        "Dealing with your lender or servicer",
+        688
+      ],
+      [
+        "Struggling to pay mortgage",
+        677
+      ],
+      [
+        "Cont'd attempts collect debt not owed",
+        667
+      ],
+      [
+        "Incorrect information on credit report",
+        661
+      ],
+      [
+        "Fraud or scam",
+        524
+      ],
+      [
+        "Getting a credit card",
+        514
+      ],
+      [
+        "Managing the loan or lease",
+        480
+      ],
+      [
+        "Closing an account",
+        456
+      ],
+      [
+        "Other transaction problem",
+        442
+      ],
+      [
+        "Other features, terms, or problems",
+        434
+      ],
+      [
+        "Account opening, closing, or management",
+        399
+      ],
+      [
+        "Fees or interest",
+        397
+      ],
+      [
+        "Problem when making payments",
+        388
+      ],
+      [
+        "Disclosure verification of debt",
+        386
+      ],
+      [
+        "Problem with a lender or other company charging your account",
+        353
+      ],
+      [
+        "Unable to get your credit report or credit score",
+        351
+      ]
+    ],
+    "products": [
+      [
+        "Credit reporting or other personal consumer reports",
+        14285574
+      ],
+      [
+        "Debt collection",
+        1186508
+      ],
+      [
+        "Credit card",
+        571150
+      ],
+      [
+        "Checking or savings account",
+        480430
+      ],
+      [
+        "Mortgage",
+        459668
+      ],
+      [
+        "Money transfer, virtual currency, or money service",
+        195854
+      ],
+      [
+        "Student loan",
+        133103
+      ],
+      [
+        "Payday loan, title loan, personal loan, or advance loan",
+        105015
+      ],
+      [
+        "Vehicle loan or lease",
+        102392
+      ],
+      [
+        "Debt or credit management",
+        10148
+      ],
+      [
+        "Other financial service",
+        1056
+      ]
+    ],
+    "unseen_products": []
+  }
+}
