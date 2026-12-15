@@ -22,18 +22,20 @@ CSS = """
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   font-family: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif;
-  font-size: 10.5pt; line-height: 1.5; color: #1a1a1a;
+  font-size: 10.5pt; line-height: 1.46; color: #1a1a1a;
 }
 h1 { font-size: 16pt; margin-bottom: 4pt; line-height: 1.35; }
-h2 { font-size: 12.5pt; margin: 16pt 0 6pt; border-bottom: 1px solid #999; padding-bottom: 3pt;
+h2 { font-size: 12.5pt; margin: 11pt 0 4pt; border-bottom: 1px solid #999; padding-bottom: 3pt;
      page-break-after: avoid; }
-h3 { font-size: 11pt; margin: 10pt 0 4pt; page-break-after: avoid; }
-p { margin: 4pt 0; text-align: justify; page-break-inside: avoid; }
+h3 { font-size: 11pt; margin: 8pt 0 3pt; page-break-after: avoid; }
+p { margin: 2.5pt 0; text-align: justify; page-break-inside: avoid; }
 ul, ol { margin: 4pt 0 4pt 20pt; }
 li { margin: 2pt 0; }
-table { border-collapse: collapse; width: 100%; margin: 8pt 0; font-size: 9.5pt; }
+table { border-collapse: collapse; width: 100%; margin: 5pt 0; font-size: 9.5pt;
+        page-break-inside: avoid; }
+tr { page-break-inside: avoid; }
 table.brk { page-break-before: always; }
-th, td { border: 0.6pt solid #888; padding: 3pt 6pt; text-align: left; vertical-align: top; }
+th, td { border: 0.6pt solid #888; padding: 1.6pt 5pt; text-align: left; vertical-align: top; }
 th { background: #f0f0f0; font-weight: bold; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .meta td { border: 0.6pt solid #999; }
@@ -43,11 +45,12 @@ pre { font-family: "Consolas", monospace; font-size: 8.5pt; background: #f7f7f7;
 pre code { background: none; font-size: 8.5pt; padding: 0; }
 .nw, .nb { white-space: nowrap; }
 .pb { page-break-before: always; height: 0; margin: 0; }
-.fig { text-align: center; margin: 9pt 0; page-break-inside: avoid; }
-.fig img { max-width: 82%; }
+.fig { text-align: center; margin: 7pt 0; page-break-inside: avoid; }
+.fig img { max-width: 78%; }
 .figcap { font-size: 9pt; color: #444; margin-top: 3pt; text-align: center; }
 .cap { font-size: 9pt; color: #444; text-align: center; margin-top: 1pt; page-break-after: avoid; }
 .small { font-size: 9pt; color: #333; }
+p.note { font-size: 9pt; color: #333; margin: -2pt 0 4pt; }
 .abstract { border: 0.8pt solid #666; padding: 7pt 10pt; margin: 8pt 0; background: #fafafa; }
 a { color: #1a4fa0; text-decoration: none; }
 """
@@ -107,6 +110,8 @@ def build(md_path: Path, out_path: Path) -> None:
     html_body = re.sub(r'(</div>)\s*<p>(图\s*\d[^<]*)</p>', r'\1\n<div class="figcap">\2</div>', html_body)
     # 表题：<p><strong>表 N …</strong></p> → .cap
     html_body = re.sub(r"<p><strong>(表\s*\d[^<]*)</strong></p>", r'<div class="cap">\1</div>', html_body)
+    # 表注：以“注：”开头的段落排成小字
+    html_body = re.sub(r"<p>(注：)", r'<p class="note">\1', html_body)
     # 短单元格不换行（“有叙事”“排名”“16,931”这类被挤成两行很难看；"1 正常成功" 这种
     # 带空格的短标签也会被窄列逐字竖排，所以按去掉空格后的字数判断）
     def nowrap(m):
@@ -140,7 +145,7 @@ def build(md_path: Path, out_path: Path) -> None:
 <body>
 
 <h1>%s</h1>
-<p class="small">CFPB Consumer Complaint Issue Classification: Comparative Modeling, Error Analysis and Conclusions</p>
+<p class="small">CFPB Consumer Complaint Issue Classification: Integrated System and Evaluation</p>
 
 <table class="meta">
 %s
