@@ -213,7 +213,7 @@
 | 6 全量·难但有效（#8667154） | Credit reporting，Experian，称未给书面同意、报告有欺诈（322 字） | Incorrect information on your report → Improper use of your report（0.338） | top-1 判错；真类在 top-3 第 3 位（0.161），靠 top-3 候选表兜住，自动预填会错 |
 | 7 全量·失败（#4674279） | Money transfer（Domestic），Bank of America，**无叙事** | Other transaction problem → Other transaction issues（0.745） | 新旧同义双类并存、无叙事无可区分信号；0.745 高置信判错，τ 挡不住 |
 
-注：叙事中的 `XXXX` 为 CFPB 原有脱敏；案例 4–7 的 `complaint_id` 可在全量 CSV 与 `case_records.json` 中核对。
+注：叙事中的 `XXXX` 为 CFPB 原有脱敏。案例 4–7 的 complaint_id 与来源行（合并 CSV 物理行，1 起）：#4304811 第 3,530,142–3,530,144 行（CCDB_Export_2）、#3899108 第 3,053,415 行（CCDB_Export_2）、#8667154 第 9,456,500 行（CCDB_Export_6）、#4674279 第 3,889,788 行（CCDB_Export_3）；原文在 `case_records.json`，行号索引在 `case_source_lines.json`。
 
 **三个成功案例为什么算"困难但有效"。** 案例 4 的 top-1 与 top-2 相差 0.0007、top-3 三个候选语义几乎相同，模型仍命中真类——这类样本全量有 15.27% 的输入 gap <0.01（其准确率 0.3258，高于均值）。案例 5 无叙事，属于 78.03% 的多数派，仅凭产品、子产品、公司、州判对，说明元数据本身有真实信号（F2）。案例 6 的 top-1 错了，但真类留在 top-3 第 3 位：全量 top-3 命中率 84.67%，而 top-1 只有 30.35%，**有效的是"候选列表 + 人工拍板"这套流程，而不是自动预填**——系统边界恰在这里。**失败案例 7** 的原因有三层：标签空间存在 `Other transaction problem`/`Other transaction issues` 这对同义类（前者全量 71,481 条真值、后者仅 1,491 条），纯元数据输入没有任何可区分的词汇证据，而模型把概率 0.745 压在错的那个上，τ=0.21 远拦不住；校准数据表明置信度 ≥0.7 的 374,923 行中仍有 38.16% 判错。这不是阈值能修的，需要合并同义标签后重训；在此之前，这类高置信错误只能靠人工抽检兜底（§6 FM1）。
 

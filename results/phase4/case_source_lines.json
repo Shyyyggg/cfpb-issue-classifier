@@ -1,0 +1,54 @@
+{
+ "3899108": {
+  "start_line": 3053415,
+  "end_line": 3053415,
+  "record_no": 1800296,
+  "issue": "Trouble using your card",
+  "product": "Credit card or prepaid card",
+  "date": "2020-10-13",
+  "zip": "CCDB_Export_2_May_2018_through_April_2021.zip",
+  "member": "CCDB_Export_2_May_2018_through_April_2021.csv",
+  "zip_url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_2_May_2018_through_April_2021.zip",
+  "zip_member_line_end": 1555214,
+  "zip_member_lines": 2065788
+ },
+ "4304811": {
+  "start_line": 3530142,
+  "end_line": 3530144,
+  "record_no": 2055472,
+  "issue": "Managing an account",
+  "product": "Checking or savings account",
+  "date": "2021-04-16",
+  "zip": "CCDB_Export_2_May_2018_through_April_2021.zip",
+  "member": "CCDB_Export_2_May_2018_through_April_2021.csv",
+  "zip_url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_2_May_2018_through_April_2021.zip",
+  "zip_member_line_end": 2031942,
+  "zip_member_lines": 2065788
+ },
+ "4674279": {
+  "start_line": 3889788,
+  "end_line": 3889788,
+  "record_no": 2245197,
+  "issue": "Other transaction problem",
+  "product": "Money transfer, virtual currency, or money service",
+  "date": "2021-08-30",
+  "zip": "CCDB_Export_3_May_2021_through_October_2022.zip",
+  "member": "CCDB_Export_3_May_2021_through_October_2022.csv",
+  "zip_url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_3_May_2021_through_October_2022.zip",
+  "zip_member_line_end": 325799,
+  "zip_member_lines": 1946812
+ },
+ "8667154": {
+  "start_line": 9456500,
+  "end_line": 9456500,
+  "record_no": 4985861,
+  "issue": "Incorrect information on your report",
+  "product": "Credit reporting or other personal consumer reports",
+  "date": "2024-04-01",
+  "zip": "CCDB_Export_6_April_2024_through_July_2024.zip",
+  "member": "CCDB_Export_6_April_2024_through_July_2024.csv",
+  "zip_url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_6_April_2024_through_July_2024.zip",
+  "zip_member_line_end": 3403,
+  "zip_member_lines": 1583699
+ }
+}
