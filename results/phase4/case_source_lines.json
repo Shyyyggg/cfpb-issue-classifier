@@ -50,5 +50,18 @@
   "zip_url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_6_April_2024_through_July_2024.zip",
   "zip_member_line_end": 3403,
   "zip_member_lines": 1583699
+ },
+ "1711756": {
+  "start_line": 642200,
+  "end_line": 642200,
+  "record_no": 621806,
+  "issue": "Forbearance / Workout plans",
+  "product": "Credit card",
+  "date": "2015-12-21",
+  "zip": "CCDB_Export_1_December_2011_through_April_2018.zip",
+  "member": "CCDB_Export_1_December_2011_through_April_2018.csv",
+  "zip_url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_1_December_2011_through_April_2018.zip",
+  "zip_member_line_end": 642200,
+  "zip_member_lines": 1498189
  }
 }

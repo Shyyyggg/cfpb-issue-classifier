@@ -142,5 +142,20 @@
   "company_response": "Closed with explanation",
   "timely_response": "Yes",
   "complaint_id": "20097728"
+ },
+ "1711756": {
+  "complaint_id": "1711756",
+  "date_received": "2015-12-21",
+  "product": "Credit card",
+  "sub_product": "UNKNOWN",
+  "company": "Colony Brands, Inc.",
+  "state": "GA",
+  "zip_code": "30117",
+  "tags": "UNKNOWN",
+  "submitted_via": "Web",
+  "issue": "Forbearance / Workout plans",
+  "sub_issue": "UNKNOWN",
+  "narrative": "I received a credit offer from Seventh Avenue. I got behind on my payments and I faxed them a letter and mailed them a letter on the XXXX/XXXX/2015 requesting a repayment plan. As of today I have not received a letter from them.",
+  "narrative_chars": 228
  }
 }
