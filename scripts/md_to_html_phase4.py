@@ -18,38 +18,38 @@ from pathlib import Path
 import markdown
 
 CSS = """
-@page { size: A4; margin: 2cm; }
+@page { size: A4; margin: 1.65cm 1.7cm; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   font-family: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif;
-  font-size: 10.5pt; line-height: 1.46; color: #1a1a1a;
+  font-size: 10pt; line-height: 1.36; color: #1a1a1a;
 }
-h1 { font-size: 16pt; margin-bottom: 4pt; line-height: 1.35; }
-h2 { font-size: 12.5pt; margin: 11pt 0 4pt; border-bottom: 1px solid #999; padding-bottom: 3pt;
+h1 { font-size: 15pt; margin-bottom: 3pt; line-height: 1.3; }
+h2 { font-size: 12pt; margin: 8pt 0 3pt; border-bottom: 1px solid #999; padding-bottom: 2pt;
      page-break-after: avoid; }
-h3 { font-size: 11pt; margin: 8pt 0 3pt; page-break-after: avoid; }
-p { margin: 2.5pt 0; text-align: justify; page-break-inside: avoid; }
+h3 { font-size: 10.5pt; margin: 6pt 0 2pt; page-break-after: avoid; }
+p { margin: 2pt 0; text-align: justify; page-break-inside: avoid; }
 ul, ol { margin: 4pt 0 4pt 20pt; }
 li { margin: 2pt 0; }
-table { border-collapse: collapse; width: 100%; margin: 5pt 0; font-size: 9.5pt;
+table { border-collapse: collapse; width: 100%; margin: 4pt 0; font-size: 9pt;
         page-break-inside: avoid; }
 tr { page-break-inside: avoid; }
 table.brk { page-break-before: always; }
-th, td { border: 0.6pt solid #888; padding: 1.6pt 5pt; text-align: left; vertical-align: top; }
+th, td { border: 0.6pt solid #888; padding: 1.1pt 4pt; text-align: left; vertical-align: top; }
 th { background: #f0f0f0; font-weight: bold; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .meta td { border: 0.6pt solid #999; }
 .meta td:first-child { background: #f6f6f6; width: 20%; font-weight: bold; }
-code, .mono { font-family: "Consolas", "Courier New", monospace; font-size: 9pt; background: #f4f4f4; padding: 0 2pt; }
+code, .mono { font-family: "Consolas", "Courier New", monospace; font-size: 8.6pt; background: #f4f4f4; padding: 0 2pt; }
 pre { font-family: "Consolas", monospace; font-size: 8.5pt; background: #f7f7f7; border: 0.6pt solid #ccc; padding: 6pt 8pt; margin: 6pt 0; line-height: 1.4; white-space: pre-wrap; }
 pre code { background: none; font-size: 8.5pt; padding: 0; }
 .nw, .nb { white-space: nowrap; }
 .pb { page-break-before: always; height: 0; margin: 0; }
-.fig { text-align: center; margin: 7pt 0; page-break-inside: avoid; }
-.fig img { max-width: 78%; }
+.fig { text-align: center; margin: 5pt 0; page-break-inside: avoid; }
+.fig img { max-width: 66%; }
 .figcap { font-size: 9pt; color: #444; margin-top: 3pt; text-align: center; }
 .cap { font-size: 9pt; color: #444; text-align: center; margin-top: 1pt; page-break-after: avoid; }
-.small { font-size: 9pt; color: #333; }
+.small { font-size: 8.8pt; color: #333; }
 p.note { font-size: 9pt; color: #333; margin: -2pt 0 4pt; }
 .abstract { border: 0.8pt solid #666; padding: 7pt 10pt; margin: 8pt 0; background: #fafafa; }
 a { color: #1a4fa0; text-decoration: none; }
@@ -57,11 +57,11 @@ a { color: #1a4fa0; text-decoration: none; }
 
 META = [
     ("项目阶段", "阶段 4：集成系统与评估"),
-    ("日期", "2026-12-13"),
+    ("日期", "2026-12-15"),
     ("团队成员", "邵飞翔、沈勇"),
     ("仓库地址", '<a href="https://github.com/Shyyyggg/cfpb-issue-classifier">'
                  "https://github.com/Shyyyggg/cfpb-issue-classifier</a>"),
-    ("提交版本", '代码 <code>c640484</code>；仓库标签 <code>phase-4-submission.1</code>'
+    ("提交版本", '代码 <code>d48e5f5</code>；仓库标签 <code>phase-4-submission.1</code>'
                  "（评分请使用该标签所指的不可变版本）"),
 ]
 
