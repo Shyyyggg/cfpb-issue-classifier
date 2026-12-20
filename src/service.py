@@ -148,6 +148,7 @@ class Predictor:
         self.labels: List[str] = list(bundle["labels"])
         self.tau = float(bundle["tau"] if tau is None else tau)
         self.version = bundle.get("version", "unknown")
+        self.feature_mode = bundle.get("feature_mode", "fusion")
         self.policy = bundle.get("policy", {})
         # 训练集见过的产品线：用于"域外输入"判断
         self.known_products = set(self.builder.encoder_.categories_[0])
@@ -173,7 +174,7 @@ class Predictor:
         warnings = list(row.pop("warnings", []))
 
         df = self._frame(row)
-        proba = self.model.predict_proba(self.builder.transform(df, "fusion"))[0]
+        proba = self.model.predict_proba(self.builder.transform(df, self.feature_mode))[0]
         classes = list(self.model.classes_)
         order = np.argsort(proba)[::-1]
         top_k = [{"label": classes[i], "probability": float(proba[i])} for i in order[:3]]
@@ -204,9 +205,10 @@ class Predictor:
             "model_version": self.version,
             "tau": self.tau,
             "policy": self.policy,
+            "feature_mode": self.feature_mode,
             "n_labels": len(self.labels),
             "n_products": len(self.known_products),
-            "features": int(self.builder.transform(self._empty_frame(), "fusion").shape[1]),
+            "features": int(self.builder.transform(self._empty_frame(), self.feature_mode).shape[1]),
         }
 
     def _empty_frame(self) -> pd.DataFrame:

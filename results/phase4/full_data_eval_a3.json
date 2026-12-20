@@ -1,0 +1,635 @@
+{
+  "generated_at": "2026-12-20T21:03:32+0800",
+  "data_scope": "full",
+  "model_version": "fusion_no_h_lr-v1",
+  "feature_mode": "fusion_no_indicator",
+  "tau": 0.2,
+  "n_model_classes": 166,
+  "model_artifact": {
+    "artifact": "models/phase4/fusion_no_h_lr-v1.joblib",
+    "artifact_sha256": "7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b",
+    "artifact_bytes": 13138494,
+    "load_seconds": 0.151
+  },
+  "config_stability_hash": "1321fbfd9c52",
+  "data": {
+    "path": "D:\\QQ\\complaints.csv\\complaints.csv",
+    "limit": null,
+    "chunk_size": 50000,
+    "total_rows": 16545376,
+    "valid_rows": 16542390,
+    "bad_rows": 2986,
+    "bad_reasons": {
+      "invalid_field": 1331,
+      "too_long": 1534,
+      "no_signal": 121
+    },
+    "file_bytes": 8925381287,
+    "file_gb": 8.925
+  },
+  "total_rows": 16545376,
+  "valid_rows": 16542390,
+  "bad_rows": 2986,
+  "bad_reasons": {
+    "invalid_field": 1331,
+    "too_long": 1534,
+    "no_signal": 121
+  },
+  "elapsed_seconds": 848.5,
+  "rows_per_second": 19496.0,
+  "peak_memory_mb": 638.0,
+  "accuracy": 0.3127,
+  "macro_f1_75": 0.2545,
+  "macro_f1_166": 0.1807,
+  "coverage": 0.9149,
+  "abstention_rate": 0.0851,
+  "by_narrative": {
+    "with_narrative": {
+      "n": 3812618,
+      "share": 0.2305,
+      "n_answered": 3727914,
+      "n_abstained": 84704,
+      "n_low_confidence": 84704,
+      "n_out_of_domain": 0,
+      "coverage": 0.9778,
+      "abstention_rate": 0.0222,
+      "accuracy": 0.4121,
+      "accuracy_when_answered": 0.4163,
+      "top3_hit_rate": 0.8088,
+      "macro_f1_75": 0.3126,
+      "macro_f1_166": 0.209,
+      "mean_confidence": 0.3825
+    },
+    "without_narrative": {
+      "n": 12729772,
+      "share": 0.7695,
+      "n_answered": 11406343,
+      "n_abstained": 1323429,
+      "n_low_confidence": 1323417,
+      "n_out_of_domain": 58,
+      "coverage": 0.896,
+      "abstention_rate": 0.104,
+      "accuracy": 0.2829,
+      "accuracy_when_answered": 0.2816,
+      "top3_hit_rate": 0.8323,
+      "macro_f1_75": 0.1951,
+      "macro_f1_166": 0.1495,
+      "mean_confidence": 0.2659
+    }
+  },
+  "out_of_domain": {
+    "n": 58,
+    "rate": 4e-06,
+    "low_confidence_n": 1408121,
+    "both_n": 46,
+    "note": "product 不在训练词表内则直接弃权；域外规则优先于阈值"
+  },
+  "outside_75": {
+    "n_predictions_outside_75": 1683767,
+    "prediction_outside_75_rate": 0.1018,
+    "n_true_labels_outside_75": 1305962,
+    "true_issue_outside_75_rate": 0.0789,
+    "n_pred_labels": 166,
+    "n_true_labels": 181,
+    "test75_labels": 75
+  },
+  "top20_predictions": [
+    {
+      "label": "Problem with a company's investigation into an existing problem",
+      "n": 5276851,
+      "share": 0.319
+    },
+    {
+      "label": "Incorrect information on your report",
+      "n": 3443745,
+      "share": 0.2082
+    },
+    {
+      "label": "Improper use of your report",
+      "n": 1946854,
+      "share": 0.1177
+    },
+    {
+      "label": "Problem with a credit reporting company's investigation into an existing problem",
+      "n": 810756,
+      "share": 0.049
+    },
+    {
+      "label": "Unable to get your credit report or credit score",
+      "n": 743513,
+      "share": 0.0449
+    },
+    {
+      "label": "Credit monitoring or identity theft protection services",
+      "n": 549211,
+      "share": 0.0332
+    },
+    {
+      "label": "Problem with fraud alerts or security freezes",
+      "n": 391307,
+      "share": 0.0237
+    },
+    {
+      "label": "Written notification about debt",
+      "n": 249928,
+      "share": 0.0151
+    },
+    {
+      "label": "Took or threatened to take negative or legal action",
+      "n": 213624,
+      "share": 0.0129
+    },
+    {
+      "label": "Attempts to collect debt not owed",
+      "n": 194867,
+      "share": 0.0118
+    },
+    {
+      "label": "False statements or representation",
+      "n": 136066,
+      "share": 0.0082
+    },
+    {
+      "label": "Getting a credit card",
+      "n": 103811,
+      "share": 0.0063
+    },
+    {
+      "label": "Incorrect information on credit report",
+      "n": 86802,
+      "share": 0.0052
+    },
+    {
+      "label": "Trouble during payment process",
+      "n": 81094,
+      "share": 0.0049
+    },
+    {
+      "label": "Loan modification,collection,foreclosure",
+      "n": 80637,
+      "share": 0.0049
+    },
+    {
+      "label": "Threatened to contact someone or share information improperly",
+      "n": 78229,
+      "share": 0.0047
+    },
+    {
+      "label": "Communication tactics",
+      "n": 74124,
+      "share": 0.0045
+    },
+    {
+      "label": "Problem with a purchase shown on your statement",
+      "n": 73681,
+      "share": 0.0045
+    },
+    {
+      "label": "Managing an account",
+      "n": 70086,
+      "share": 0.0042
+    },
+    {
+      "label": "Struggling to pay mortgage",
+      "n": 69641,
+      "share": 0.0042
+    }
+  ],
+  "first5_chunks": [
+    {
+      "chunk": 1,
+      "rows": 50000,
+      "seconds": 1.0,
+      "rows_per_second": 50202.3,
+      "rss_mb": 542.3
+    },
+    {
+      "chunk": 2,
+      "rows": 50000,
+      "seconds": 0.79,
+      "rows_per_second": 63594.1,
+      "rss_mb": 541.2
+    },
+    {
+      "chunk": 3,
+      "rows": 50000,
+      "seconds": 0.89,
+      "rows_per_second": 56245.3,
+      "rss_mb": 542.0
+    },
+    {
+      "chunk": 4,
+      "rows": 50000,
+      "seconds": 0.67,
+      "rows_per_second": 75013.8,
+      "rss_mb": 540.3
+    },
+    {
+      "chunk": 5,
+      "rows": 50000,
+      "seconds": 0.73,
+      "rows_per_second": 68053.9,
+      "rss_mb": 541.3
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.3127,
+    "accuracy_when_answered": 0.3148,
+    "top3_hit_rate": 0.8269,
+    "macro_f1_75": 0.2545,
+    "macro_f1_166": 0.1807,
+    "coverage": 0.9149,
+    "abstention_rate": 0.0851,
+    "n_answered": 15134257,
+    "n_abstained": 1408133,
+    "n_low_confidence": 1408121,
+    "n_out_of_domain": 58,
+    "mean_confidence": 0.2927
+  },
+  "timing": {
+    "load_seconds": 0.151,
+    "elapsed_seconds": 848.5,
+    "rows_per_second": 19496.0,
+    "total_rows_per_second": 19499.5,
+    "peak_memory_mb": 638.0,
+    "first5_chunks": [
+      {
+        "chunk": 1,
+        "rows": 50000,
+        "seconds": 1.0,
+        "rows_per_second": 50202.3,
+        "rss_mb": 542.3
+      },
+      {
+        "chunk": 2,
+        "rows": 50000,
+        "seconds": 0.79,
+        "rows_per_second": 63594.1,
+        "rss_mb": 541.2
+      },
+      {
+        "chunk": 3,
+        "rows": 50000,
+        "seconds": 0.89,
+        "rows_per_second": 56245.3,
+        "rss_mb": 542.0
+      },
+      {
+        "chunk": 4,
+        "rows": 50000,
+        "seconds": 0.67,
+        "rows_per_second": 75013.8,
+        "rss_mb": 540.3
+      },
+      {
+        "chunk": 5,
+        "rows": 50000,
+        "seconds": 0.73,
+        "rows_per_second": 68053.9,
+        "rss_mb": 541.3
+      }
+    ]
+  },
+  "true_top20": [
+    {
+      "label": "Incorrect information on your report",
+      "n": 7328499,
+      "share": 0.443
+    },
+    {
+      "label": "Improper use of your report",
+      "n": 3190128,
+      "share": 0.1928
+    },
+    {
+      "label": "Problem with a company's investigation into an existing problem",
+      "n": 2070466,
+      "share": 0.1252
+    },
+    {
+      "label": "Problem with a credit reporting company's investigation into an existing problem",
+      "n": 589206,
+      "share": 0.0356
+    },
+    {
+      "label": "Attempts to collect debt not owed",
+      "n": 464875,
+      "share": 0.0281
+    },
+    {
+      "label": "Written notification about debt",
+      "n": 224493,
+      "share": 0.0136
+    },
+    {
+      "label": "Managing an account",
+      "n": 223017,
+      "share": 0.0135
+    },
+    {
+      "label": "Took or threatened to take negative or legal action",
+      "n": 145113,
+      "share": 0.0088
+    },
+    {
+      "label": "False statements or representation",
+      "n": 117746,
+      "share": 0.0071
+    },
+    {
+      "label": "Loan modification,collection,foreclosure",
+      "n": 112294,
+      "share": 0.0068
+    },
+    {
+      "label": "Trouble during payment process",
+      "n": 110492,
+      "share": 0.0067
+    },
+    {
+      "label": "Problem with a purchase shown on your statement",
+      "n": 107322,
+      "share": 0.0065
+    },
+    {
+      "label": "Incorrect information on credit report",
+      "n": 102681,
+      "share": 0.0062
+    },
+    {
+      "label": "Loan servicing, payments, escrow account",
+      "n": 77309,
+      "share": 0.0047
+    },
+    {
+      "label": "Communication tactics",
+      "n": 77042,
+      "share": 0.0047
+    },
+    {
+      "label": "Other transaction problem",
+      "n": 70691,
+      "share": 0.0043
+    },
+    {
+      "label": "Dealing with your lender or servicer",
+      "n": 63811,
+      "share": 0.0039
+    },
+    {
+      "label": "Struggling to pay mortgage",
+      "n": 61544,
+      "share": 0.0037
+    },
+    {
+      "label": "Unable to get your credit report or credit score",
+      "n": 61369,
+      "share": 0.0037
+    },
+    {
+      "label": "Cont'd attempts collect debt not owed",
+      "n": 60520,
+      "share": 0.0037
+    }
+  ],
+  "data_quality": {
+    "valid_rows": 16542390,
+    "bad_rows": 2986,
+    "bad_reasons": {
+      "invalid_field": 1331,
+      "too_long": 1534,
+      "no_signal": 121
+    },
+    "narrative": {
+      "nonempty_n": 3812618,
+      "share": 0.2305,
+      "empty_n": 12729772,
+      "empty_share": 0.7695,
+      "mean_chars": 1010.0,
+      "max_chars": 20000,
+      "exact_duplicate_excess_n": 1250799,
+      "exact_duplicate_excess_share_of_nonempty": 0.3281
+    },
+    "missing_counts": {
+      "narrative": 12729772,
+      "tags": 15762522,
+      "sub_issue": 922787,
+      "sub_product": 235294,
+      "state": 61975,
+      "zip_code": 1493
+    },
+    "missing_rates": {
+      "narrative": 0.7695,
+      "tags": 0.9529,
+      "sub_issue": 0.0558,
+      "sub_product": 0.0142,
+      "state": 0.0037,
+      "zip_code": 0.0001
+    },
+    "date_min": "2011-12-01",
+    "date_max": "2026-07-05",
+    "by_year": {
+      "2011": 2536,
+      "2012": 72368,
+      "2013": 108214,
+      "2014": 152909,
+      "2015": 168273,
+      "2016": 191294,
+      "2017": 242706,
+      "2018": 257074,
+      "2019": 277176,
+      "2020": 444109,
+      "2021": 495717,
+      "2022": 800098,
+      "2023": 1291611,
+      "2024": 2733508,
+      "2025": 5442757,
+      "2026": 3862040
+    },
+    "n_issues": 181,
+    "n_products": 13
+  },
+  "run_checks": {
+    "smoke_10k": {
+      "total_rows": 10000,
+      "valid_rows": 9999,
+      "bad_rows": 1,
+      "elapsed_seconds": 0.34,
+      "rows_per_second": 29687.8,
+      "peak_memory_mb": 422.5,
+      "accuracy": 0.2837,
+      "macro_f1_75": 0.1851,
+      "macro_f1_166": 0.0837,
+      "coverage": 0.9163,
+      "abstention_rate": 0.0837
+    },
+    "trial_1m": {
+      "total_rows": 1000000,
+      "valid_rows": 999721,
+      "bad_rows": 279,
+      "elapsed_seconds": 25.64,
+      "rows_per_second": 38986.0,
+      "peak_memory_mb": 545.5,
+      "accuracy": 0.2895,
+      "macro_f1_75": 0.2045,
+      "macro_f1_166": 0.0952,
+      "coverage": 0.8938,
+      "abstention_rate": 0.1062
+    }
+  },
+  "cases": [
+    {
+      "role": "success_low_confidence_near_tie",
+      "complaint_id": "18292033",
+      "source_start_line": 18312756,
+      "source_end_line": 18312756,
+      "source_file": "D:\\QQ\\complaints.csv\\complaints.csv",
+      "date_received": "2025-12-26",
+      "product": "Credit reporting or other personal consumer reports",
+      "sub_product": "Credit reporting",
+      "company": "Aargon Agency, Inc.",
+      "state": "GA",
+      "has_narrative": true,
+      "narrative_chars": 280,
+      "narrative": "Upon researching this topic and how I can get the company to correct their errors and inaccuracy with my information I found out the Fair Credit Reporting. AARGON AGENCY LLC have been violating my federally protected consumer rights to privacy and confidentiality under 15USC 1681",
+      "true": "Improper use of your report",
+      "pred": "Improper use of your report",
+      "confidence": 0.2208,
+      "gap": 0.0033,
+      "top3": [
+        {
+          "label": "Improper use of your report",
+          "probability": 0.2208
+        },
+        {
+          "label": "Problem with fraud alerts or security freezes",
+          "probability": 0.2175
+        },
+        {
+          "label": "Credit monitoring or identity theft protection services",
+          "probability": 0.1802
+        }
+      ],
+      "pred_support_in_train": 9299,
+      "true_support_in_train": 9299,
+      "abstained": false,
+      "correct_top1": true
+    },
+    {
+      "role": "success_tiny_support_tail",
+      "complaint_id": "17282839",
+      "source_start_line": 17290470,
+      "source_end_line": 17290474,
+      "source_file": "D:\\QQ\\complaints.csv\\complaints.csv",
+      "date_received": "2025-11-16",
+      "product": "Payday loan, title loan, personal loan, or advance loan",
+      "sub_product": "Personal line of credit",
+      "company": "Harpeth Financial Services, LLC",
+      "state": "AR",
+      "has_narrative": true,
+      "narrative_chars": 641,
+      "narrative": "I received a mailer from Advance Financial offering a XXXX XXXX of up to XXXX dollars. This arrived in mid XX/XX/year>. I never applied for a loan, never requested information, and I previously opted out of receiving these kinds of prescreened offers. Yet the company continues sending unsolicited loan advertisements. \n\nTheir marketing pushes high-interest credit as if its a gift, but I never invited it. Ive taken proper steps to stop these communications, but the mail persists. Their behavior feels intrusive and dismissive of my rights to opt out. \n\nI consent to having this description published after removal of personal information.",
+      "true": "Getting a line of credit",
+      "pred": "Getting a line of credit",
+      "confidence": 0.4855,
+      "gap": 0.3593,
+      "top3": [
+        {
+          "label": "Getting a line of credit",
+          "probability": 0.4855
+        },
+        {
+          "label": "Charged fees or interest you didn't expect",
+          "probability": 0.1262
+        },
+        {
+          "label": "Problem with additional add-on products or services",
+          "probability": 0.1066
+        }
+      ],
+      "pred_support_in_train": 42,
+      "true_support_in_train": 42,
+      "abstained": false,
+      "correct_top1": true
+    },
+    {
+      "role": "success_no_narrative_boundary",
+      "complaint_id": "20425106",
+      "source_start_line": 19953056,
+      "source_end_line": 19953056,
+      "source_file": "D:\\QQ\\complaints.csv\\complaints.csv",
+      "date_received": "2026-03-19",
+      "product": "Credit reporting or other personal consumer reports",
+      "sub_product": "Credit reporting",
+      "company": "EQUIFAX, INC.",
+      "state": "AL",
+      "has_narrative": false,
+      "narrative_chars": 0,
+      "narrative": "",
+      "true": "Incorrect information on your report",
+      "pred": "Incorrect information on your report",
+      "confidence": 0.2098,
+      "gap": 0.0158,
+      "top3": [
+        {
+          "label": "Incorrect information on your report",
+          "probability": 0.2098
+        },
+        {
+          "label": "Problem with a company's investigation into an existing problem",
+          "probability": 0.194
+        },
+        {
+          "label": "Improper use of your report",
+          "probability": 0.1846
+        }
+      ],
+      "pred_support_in_train": 19558,
+      "true_support_in_train": 19558,
+      "abstained": false,
+      "correct_top1": true
+    },
+    {
+      "role": "failure_high_confidence_wrong",
+      "complaint_id": "13179468",
+      "source_start_line": 11778570,
+      "source_end_line": 11778570,
+      "source_file": "D:\\QQ\\complaints.csv\\complaints.csv",
+      "date_received": "2025-04-25",
+      "product": "Credit reporting or other personal consumer reports",
+      "sub_product": "Other personal consumer report",
+      "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "state": "UNKNOWN",
+      "has_narrative": true,
+      "narrative_chars": 77,
+      "narrative": "Drivers license stolen and multitude of phone accounts created under my name.",
+      "true": "Identity theft protection or other monitoring services",
+      "pred": "Problem with a company's investigation into an existing issue",
+      "confidence": 0.9319,
+      "gap": 0.8874,
+      "top3": [
+        {
+          "label": "Problem with a company's investigation into an existing issue",
+          "probability": 0.9319
+        },
+        {
+          "label": "Identity theft protection or other monitoring services",
+          "probability": 0.0444
+        },
+        {
+          "label": "Incorrect information on your report",
+          "probability": 0.0067
+        }
+      ],
+      "pred_support_in_train": 71,
+      "true_support_in_train": 22,
+      "abstained": false,
+      "correct_top1": false
+    }
+  ],
+  "case_selection": {
+    "success_count": 3,
+    "failure_count": 1,
+    "rule": "3 个 top-1 正确但困难（低置信且近并列、训练 support 极小的长尾、无叙事且贴阈值各 1）；1 个高置信 top-1 判错（0.9319）。均由 A3 全量实测筛出并回查原始 CSV。"
+  }
+}

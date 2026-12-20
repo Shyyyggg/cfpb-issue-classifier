@@ -18,7 +18,7 @@ import argparse
 import json
 import time
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Union
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
@@ -33,7 +33,7 @@ if str(ROOT) not in sys.path:
 from src.service import InputError, Predictor  # noqa: E402
 
 MAX_BODY_BYTES = 1_000_000
-DEFAULT_BUNDLE = ROOT / "models/phase4/fusion_lr-v1.joblib"
+DEFAULT_BUNDLE = ROOT / "models/phase4/fusion_no_h_lr-v1.joblib"
 MODEL_CONFIG = ROOT / "models/phase4/model_config.json"
 
 
@@ -57,7 +57,7 @@ class ComplaintIn(BaseModel):
     company: Optional[str] = Field(default=None, description="被投诉公司")
     state: Optional[str] = Field(default=None, description="两位州缩写")
     submitted_via: Optional[str] = Field(default=None, description="提交渠道")
-    tags: Optional[str] = Field(default=None, description="受理时标签，多条用分号分隔")
+    tags: Optional[Union[str, List[str]]] = Field(default=None, description="受理时标签：字符串（分号分隔）或字符串数组")
     zip_code: Optional[str] = Field(default=None, description="邮编；只取前三位使用")
 
 
@@ -72,7 +72,7 @@ def create_app(bundle_path: str | Path = DEFAULT_BUNDLE, predictor: Predictor | 
     app = FastAPI(
         title="CFPB 投诉问题分类服务",
         version=predictor.version,
-        description="阶段 4 集成系统：输入校验 → 特征 → fusion_lr → 弃权 → 结构化输出",
+        description="阶段 4 集成系统：输入校验 → 特征 → A3（fusion_no_h_lr）→ 弃权 → 结构化输出",
     )
 
     @app.exception_handler(InputError)

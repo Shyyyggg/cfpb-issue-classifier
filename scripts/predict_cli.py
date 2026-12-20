@@ -22,7 +22,7 @@ if str(ROOT) not in sys.path:
 
 from src.service import InputError, Predictor  # noqa: E402
 
-DEFAULT_BUNDLE = ROOT / "models/phase4/fusion_lr-v1.joblib"
+DEFAULT_BUNDLE = ROOT / "models/phase4/fusion_no_h_lr-v1.joblib"
 
 
 def _payload(args) -> dict:
@@ -69,7 +69,10 @@ def main() -> int:
         return 0
 
     if result.abstained:
-        print(f"弃权（{result.abstain_reason}）  最高置信度 {result.confidence:.3f} < τ")
+        if result.abstain_reason == "out_of_domain_product":
+            print(f"弃权（out_of_domain_product）  产品线不在训练词表内（最高置信度 {result.confidence:.3f}）")
+        else:
+            print(f"弃权（low_confidence）  最高置信度 {result.confidence:.3f} < τ")
         print("建议：转人工复核，或补充叙事后再试。")
     else:
         print(f"预测类别：{result.label}")

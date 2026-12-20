@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""阶段 4：把阶段 3 选定的 A0（fusion_lr）固化成可部署的模型产物。
+"""阶段 4：把阶段 3 推荐的 A3（fusion_no_h_lr）固化成可部署的模型产物。
 
 为什么要单独一个脚本
 --------------------
@@ -40,6 +40,8 @@ from src.features import FeatureBuilder, complaints_to_frame  # noqa: E402
 
 CACHE = ROOT / "data/cache/split_200000_42_0.2_3fa4a185e4cc.pkl"
 DATA = ROOT / "data/complaints.csv"
+MODE = "fusion_no_indicator"
+VERSION = "fusion_no_h_lr-v1"
 
 
 def _git_commit() -> str:
@@ -52,9 +54,9 @@ def _git_commit() -> str:
         return "unknown"
 
 
-def _fit(train_df, seed: int, max_iter: int = 300):
+def _fit(train_df, seed: int, max_iter: int = 300, mode: str = MODE):
     builder = FeatureBuilder(svd_components=0, seed=seed).fit(train_df)
-    X = builder.transform(train_df, "fusion")
+    X = builder.transform(train_df, mode)
     clf = LogisticRegression(
         C=1.0, max_iter=max_iter, solver="lbfgs", class_weight="balanced", random_state=seed
     )
@@ -62,8 +64,8 @@ def _fit(train_df, seed: int, max_iter: int = 300):
     return builder, clf
 
 
-def _proba(builder, clf, df) -> np.ndarray:
-    return clf.predict_proba(builder.transform(df, "fusion"))
+def _proba(builder, clf, df, mode: str = MODE) -> np.ndarray:
+    return clf.predict_proba(builder.transform(df, mode))
 
 
 def _sweep_tau(proba: np.ndarray, y_true: np.ndarray, y_pred: np.ndarray,
@@ -76,7 +78,7 @@ def _sweep_tau(proba: np.ndarray, y_true: np.ndarray, y_pred: np.ndarray,
     best = None
     preds = y_pred
     top = proba.max(axis=1)
-    for tau in np.round(np.arange(0.00, 0.60, 0.005), 3):
+    for tau in np.round(np.arange(0.00, 0.55, 0.025), 3):
         keep = top >= tau
         cov = float(keep.mean())
         if keep.sum() == 0:
@@ -101,7 +103,8 @@ def main() -> None:
     ap.add_argument("--val-ratio", type=float, default=0.15)
     ap.add_argument("--target-coverage", type=float, default=0.88)
     ap.add_argument("--seed", type=int, default=42)
-    ap.add_argument("--version", default="fusion_lr-v1")
+    ap.add_argument("--mode", default=MODE, choices=[MODE])
+    ap.add_argument("--version", default=VERSION)
     args = ap.parse_args()
 
     payload = load_cached_split(args.cache)
@@ -115,8 +118,8 @@ def main() -> None:
     fit_df = complaints_to_frame(fit_part)
     val_df = complaints_to_frame(val_part)
     labels_val = sorted(set(val_df["issue"]))         # 验证集标签集（算宏 F1 用）
-    b_tmp, m_tmp = _fit(fit_df, args.seed)
-    proba_val = _proba(b_tmp, m_tmp, val_df)
+    b_tmp, m_tmp = _fit(fit_df, args.seed, mode=args.mode)
+    proba_val = _proba(b_tmp, m_tmp, val_df, args.mode)
     y_val = val_df["issue"].to_numpy()
     pred_val = m_tmp.classes_[proba_val.argmax(axis=1)]
     tau, cov, acc, n_keep = _sweep_tau(proba_val, y_val, pred_val, args.target_coverage)
@@ -127,11 +130,11 @@ def main() -> None:
           f"保留集准确率 {acc:.4f}／宏F1 {f1_val_kept:.4f}（全量宏F1 {f1_val_all:.4f}）")
 
     # ---- 2) 用全部训练集重训部署模型 ----
-    builder, clf = _fit(train_df, args.seed)
-    print(f"[拟合] 训练 {len(train_df):,} 条、特征 {builder.transform(train_df[:5], 'fusion').shape[1]:,} 维")
+    builder, clf = _fit(train_df, args.seed, mode=args.mode)
+    print(f"[拟合] 训练 {len(train_df):,} 条、特征 {builder.transform(train_df[:5], args.mode).shape[1]:,} 维")
 
     # ---- 3) 测试集一次性确认评估 ----
-    proba_test = _proba(builder, clf, test_df)
+    proba_test = _proba(builder, clf, test_df, args.mode)
     pred_test = clf.classes_[proba_test.argmax(axis=1)]
     y_test = test_df["issue"].to_numpy()
     acc_test = float(accuracy_score(y_test, pred_test))
@@ -152,6 +155,7 @@ def main() -> None:
         "labels": labels,
         "tau": tau,
         "version": args.version,
+        "feature_mode": args.mode,
         "policy": {
             "target_coverage": args.target_coverage,
             "val_coverage": round(cov, 4),
@@ -164,7 +168,7 @@ def main() -> None:
             "ngram_range": list(builder.ngram_range),
             "min_df": builder.min_df,
             "min_company_count": builder.min_company_count,
-            "mode": "fusion（元数据 one-hot + TF-IDF + has_narrative）",
+            "mode": args.mode,
         },
         "hyperparams": {"C": 1.0, "max_iter": 300, "solver": "lbfgs",
                         "class_weight": "balanced", "random_state": args.seed},
@@ -181,6 +185,7 @@ def main() -> None:
 
     config = {
         "model_version": args.version,
+        "feature_mode": args.mode,
         "artifact": str(art.relative_to(ROOT)).replace("\\", "/"),
         "artifact_sha256": sha,
         "artifact_bytes": art.stat().st_size,
@@ -211,6 +216,8 @@ def main() -> None:
                            "accuracy_when_answered": round(acc_ans, 4),
                            "macro_f1_when_answered": round(f1_ans, 4)},
     }
+    config["n_features"] = int(builder.transform(train_df[:5], args.mode).shape[1])
+    config["n_model_classes"] = len(labels)
     (out_dir / "model_config.json").write_text(
         json.dumps(config, ensure_ascii=False, indent=2), encoding="utf-8"
     )

@@ -65,13 +65,25 @@ def main():
         expect_files=["figures/fig4_class_imbalance.png", "figures/fig5_missing.png",
                       "figures/fig6_narrative_trend.png", "figures/fig7_baseline_phase2.png"])
 
-    run("4. 产物完整性检查", [PY, "-c", (
-        "import os,json;"
-        "json.load(open('results/verify_eval.json',encoding='utf-8'));"
-        "json.load(open('results/eda_report.json',encoding='utf-8'));"
-        "json.load(open('results/split_report.json',encoding='utf-8'));"
-        "json.load(open('results/text_baseline_eval.json',encoding='utf-8'));"
-        "print('评估/EDA/划分/文本基线 JSON 均可解析');"
+    run("5. 产物与服务冒烟", [PY, "-c", (
+        "import json; from src.service import Predictor; "
+        "p=Predictor.load('models/phase4/fusion_no_h_lr-v1.joblib'); "
+        "r=p.predict({'product':'Credit card','narrative':'I disputed a charge.'}).to_dict(); "
+        "cfg=json.load(open('models/phase4/model_config.json',encoding='utf-8')); "
+        "assert p.version=='fusion_no_h_lr-v1' and p.feature_mode=='fusion_no_indicator'; "
+        "assert cfg['feature_mode']==p.feature_mode and p.tau==0.2; "
+        "print('service smoke ok: labels=%d tau=%.3f' % (len(p.labels), p.tau))"
+    )], expect_files=["models/phase4/fusion_no_h_lr-v1.joblib", "models/phase4/model_config.json"])
+
+    run("6. 产物完整性检查", [PY, "-c", (
+        "import os,json,hashlib;"
+        "files=['results/verify_eval.json','results/eda_report.json','results/split_report.json',"
+        "'results/text_baseline_eval.json','results/phase4/system_eval.json'];"
+        "[json.load(open(f,encoding='utf-8')) for f in files];"
+        "cfg=json.load(open('models/phase4/model_config.json',encoding='utf-8'));"
+        "sha=hashlib.sha256(open(cfg['artifact'],'rb').read()).hexdigest();"
+        "assert sha==cfg['artifact_sha256'];"
+        "print('JSON 均可解析；A3 产物 sha256 一致:', sha[:12]);"
         "print('样本数据行数:', sum(1 for _ in open('data/sample.csv',encoding='utf-8',errors='replace'))-1)"
     )])
 

@@ -1,0 +1,3730 @@
+{
+ "low_conf_correct": [
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "2473674",
+   "product": "Debt collection",
+   "sub_product": "I do not know",
+   "company": "Kriya Capital, LLC",
+   "state": "MA",
+   "has_narrative": true,
+   "narrative_chars": 374,
+   "narrative": "Credence Resource Management r eported to the credit bureaus incorrect information about a debt I know nothing about and does no owe. I was made aware of this when I checked my credit report and noticed a submission that was made   XXXX  2017   . I called Credence to report the error and my report remained unchanged despite the fact that the information reported is false.",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.2218,
+   "gap": 0.0298,
+   "support_pred_in_train": 3734,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.2218
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.192
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.1905
+    }
+   ],
+   "priority": 0.00010028398481409795
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "12596436",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 449,
+   "narrative": "I am a victim of identity theft and this is my official statement of the crime. These items do not belong to me and they need to be removed from my credit report. I have filed an official complaint with the FTC on this date. All other legal and government agencies have been officially notified under the FCFIA and the fraud entries must be removed immediately, or further legal action will be taken against the credit bureaus. Thank you in advance.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2283,
+   "gap": 0.0352,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2283
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1931
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.1345
+    }
+   ],
+   "priority": 0.00010190641622509489
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "4092094",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "DISCOVER BANK",
+   "state": "UT",
+   "has_narrative": true,
+   "narrative_chars": 349,
+   "narrative": "The information that is being reported on my credit report is not accurate. \nCompany or Organization : DISCOVER BANK Account Number : XXXX Date that I discovered it : XXXX / 2019 Total fraudulent amount : {$15000.00} I have reported this information to FTC and will attach the file. This account, stated above, is fraudulent and needs to be removed.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2284,
+   "gap": 0.0085,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2284
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.2199
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.1471
+    }
+   ],
+   "priority": 0.00013876368411835927
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "6212842",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "DC",
+   "has_narrative": true,
+   "narrative_chars": 1222,
+   "narrative": "XXXX XXXX from the Customer Authentication Department within XXXX XXXX XXXX  \" If you believe you were a victim of identity theft that resulted in the inquiry and there is additional documentation, such as a copy of a police report, or a fraud or identity theft affidavit, please contact us at XXXX ( we accept relay calls ) ... '' When the number was called, options beyond faxing or printing ( not personally available to the consumer ) were not available. As such, the identity theft documentation is attached. \n\nThe context is as follows : There is a new inquiry from XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX  without being able to verify my identity, that is, without my explicit permission nor having any other permissible purpose to do so. A copy of an example of a recent illegitimate hard inquiry performed by XXXX XXXX ( on XX/XX/2022 ) is attached for your reference.",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2289,
+   "gap": 0.0474,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2289
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1815
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.1756
+    }
+   ],
+   "priority": 0.00021863334087957043
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "18292033",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Aargon Agency, Inc.",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 280,
+   "narrative": "Upon researching this topic and how I can get the company to correct their errors and inaccuracy with my information I found out the Fair Credit Reporting. AARGON AGENCY LLC have been violating my federally protected consumer rights to privacy and confidentiality under 15USC 1681",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2208,
+   "gap": 0.0033,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2208
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.2175
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.1802
+    }
+   ],
+   "priority": 0.0002585987289742686
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "7290951",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "PA",
+   "has_narrative": true,
+   "narrative_chars": 629,
+   "narrative": "I had a case of identity theft in XXXX. I have been attempting to place an extended fraud alert since with Equifax and have gone through round after round of sending things in only to have them send me a letter asking me to send in the exact information which I'd sent in before. Sometimes they alternate between asking for A and B, and then when I'd send that in, they'd ask for C and D, and when I'd send that in, they then go back to asking for A and B. I've switched to sending them all of the paperwork each time ( not just what they asked for ), but they are still sending me form letters asking for what I already sent in.",
+   "true": "Problem with fraud alerts or security freezes",
+   "pred": "Problem with fraud alerts or security freezes",
+   "confidence": 0.2255,
+   "gap": 0.0294,
+   "support_pred_in_train": 289,
+   "top3": [
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.2255
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1961
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1821
+    }
+   ],
+   "priority": 0.0003074597494705511
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "10128920",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 823,
+   "narrative": "As per the guidance from the consumer financial protection bureau ( CFPB ) the document needed and a letter from an advocacy group helping me due to XXXX XXXX debt bondage, which falls under XXXX  according to XXXXDebt Final Rule 1002.142 ( b ) ( 4 ) -5 -- 1002. 142 ( b ) ( 7 ). I kindly request that you block this information from my credit report within four business days, pursuant to section 605c of the Fair Credit Reporting Act. I am a victim of human trafficking of debt bondage and would like for all listed accounts to be blocked and deleted. company information XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2282,
+   "gap": 0.0546,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2282
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1736
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1702
+    }
+   ],
+   "priority": 0.00030912887235468034
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "6410635",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "WI",
+   "has_narrative": true,
+   "narrative_chars": 363,
+   "narrative": "After reviewing the FCRA ( which governs how information is furnished in a consumer report ) as well as consumer law, it has come to my attention that your company is violating the law ( s ) set in place to protect the consumer. Last time I checked, company policies do not trump federal law. If this is the case, send me documentation ( s ) supporting the claim.",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2068,
+   "gap": 0.0219,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2068
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1848
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1841
+    }
+   ],
+   "priority": 0.0005459167600102566
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "16693550",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 2265,
+   "narrative": "Hello, I am writing to delete the following information on my credit report. The following items are listed in the report. I am a victim of identity theft. The charges made on the account were not mine. The items need to be deleted as they are inaccurate items on my credit report. The theft of my identity was reported to the federal Trade Commission. Also, I have an enclosed copy of the Federal Trade Commission id-entity theft affidavit. Please find it in your best interest to delete the items. \n\n\nI would like to emphasize the following legal obligations under the FCRA : Under 1681b, a consumer reporting agency may furnish a consumer report only under specific circumstances, including \" In response to the order of a court having jurisdiction to issue such an order, or a subpoena issued in connection with proceedings before a Federal grand jury. '' This provision strictly limits when my consumer report can be furnished, and I do not believe any of these circumstances apply in this case. \n\n\nUnder 15 U.S.C. 1681i ( a ) ( 1 ) ( A ), credit bureaus must conduct a \" reasonable reinvestigation '' upon receiving notice of a consumer dispute. I am formally notifying you of this dispute, and I expect a thorough and reasonable reinvestigation of all items I've identified. \n\n\n15 U.S. Code 1681b outlines the permissible purposes of consumer reports, including conditions for furnishing and using consumer reports for employment purposes. I do not believe any of these permissible purposes apply to the disputed items on my report. \n\n\n15 U.S. Code $ 1681c-2 a consumer reporting agency shall block the reporting of any. \ninformation in the file of a consumer that the consumer identifies as information that resulted from an alleged identity theft, not later than 4 business days after the date of receipt. \n\n15 U.S. Code 1681 Section B ( i ) - Requirements relating to reinsertion of previously deleted material - If a consumer reporting agency removes information from someone's credit file based on the requirements in the preceding section ( A ), the agency can not re-add or reinsert that previously deleted information back into the person 's file unless the entity that originally provided that information certifies that it is complete and accurate.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.215,
+   "gap": 0.0031,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.215
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2119
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1873
+    }
+   ],
+   "priority": 0.0006066203072008225
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "13647047",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "VA",
+   "has_narrative": true,
+   "narrative_chars": 1296,
+   "narrative": "I'm putting down to give my nervousness concerning the tried accounts on my credit report. On different events, I have raised the issue of mistakes in these records, and have dependably alluded to that they be totally penniless down. Notwithstanding what my undertakings, I in the long run can't get any objective or steady turn of events. These off track records are truly hurting my credit document and obstructing my ability to happen with a standard life. The obnoxious aftereffects of these mistakes have caused tremendous hardships for me, and I'm left with no choice close to rapidly fight for your assistance with reviewing what's happening. I liberally request that you direct a vigilant assessment concerning the fundamental of these tried records. It is basic that the main pushes are taken to reestablish and alter my credit report right away. With your help, I really want to restore the exactness and dependability of my credit record so I could recover control over my money related accomplishment. I really request that you present this matter your for the most part ludicrous suggestion and take a fast action. Your assistance and moving in settling this issue quickly would be astoundingly basic. Much appreciation to you without skipping a beat for your understanding and help.",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2221,
+   "gap": 0.057,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2221
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.1651
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.1339
+    }
+   ],
+   "priority": 0.000624037946832634
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "9636702",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 487,
+   "narrative": "I am a victim and limited on means to transmit information ( please see attached ). My personal statement is as follows : greetings and thanks for your tme today. it appears i am victim of identify theft. my information has been stolen and used yo open credit accounts without my knowledge or consent. please block and remove all of these fraud accounts. once again, thank you and God be with us. thank you and I pray and wish that I will not be discriminated against through these means",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2278,
+   "gap": 0.0315,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2278
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.1963
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1804
+    }
+   ],
+   "priority": 0.0008539361952003555
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "19658545",
+   "product": "Checking or savings account",
+   "sub_product": "Checking account",
+   "company": "WELLS FARGO & COMPANY",
+   "state": "AZ",
+   "has_narrative": true,
+   "narrative_chars": 6559,
+   "narrative": "XX/XX/XXXX - a Writ of Garnishment ( including false information that was easily identified ) was received by WF and they immediately removed almost all of my money XX/XX/XXXX - after seeing this and having a lawyer reach out to the requesting lawyer ( the one who wrote the writ ), I visited my local branch, where the manager escalated a complaint AND send scanned copies of # 1 the court doc that confirms the obvious ( the writ had false information ) # 2 the written testimony from the lawyer that the requesting lawyer knows about the discrepancy in who can have a garnishment against them MANY Phone Calls where I spoke with a variety of people, saying the following : There is no phone number or email for the department that processes legal orders ; you have to wait for their response. They will reach out if they need something.\n\nYou cant just argue about getting a garnishment ; you have to have the lawyer requesting it send something.\n\nI can see the steps weve taken on this matter, but I cant give you an accounting of it in writing.\n\nIm sure someone with a legal degree looked at the writ and decided it was valid... Even though it obviously isnt, and later a judge confirmed it obviously contained false information, AND I provided proof that the action to take my funds was illegal.\n\nSo many times I was told, You need to wait for us to review everything and get back to you.\n\nI see that your complaint was resolved. Would you like to open a new complaint?\n\nIll escalate your complaint.\n\nIn the middle of all of this, I found out AFTER THE FACT that this dishonest lawyer had sent a massive subpoena for my personal information and that WellsFargo had given them what they asked for. REMEMBER : there is NO case against me, there is no judge approving these requests, all the documents from that lawyer can be proven false on page 1!\n\nWF never addressed the additional proof I sent.\n\nWF never informed me before exposing my personal information to a deceitful lawyers tactics for harassment.\n\nI went back to the branch where I submitted documentation that the action taken against me was illegal, and the sender ( WF Banker ) was instructed not to provide confirmation that they had received or sent anything for me. They went the extra step to see in their email that they did infact receive the documents from me, then sent them on to the Levy Department and they found their emails had been deleted. * I have my email with everything I sent to the banker, and was present when the banker forwarded that on to the email provided to them by the WF Customer Service, Decutive Department, or Levy Department, on a phone call.\n\nI had to get a loan to be able to pay my bills since the majority of my money was taken by WF.\n\nI had to hire a lawyer ( paying legal fees is expensive ).\n\nBefore even going to court, the requesting lawyer admitted his error and offered to reverse/squash the writ of garnishment to avoid court. WF was informed by my lawyer and me, but they did nothing to release my funds back to me.\n\nAt the court hearing the requesting lawyers desire to remove the writ was ordered to happen, and he was chastised by the judge.\n\nI called WF to inform them of the result and asked what I could do. They said they would ONLY receive documents from the court or the requesting lawyer. They gave me the fax # to give to the court. They said upon receipt within 48 hours I would have my funds returned.\n\nAt the court clerks office, they confirmed my understanding of court procedure. THEY DO NOT SERVE DOCUMENTS. They do not even have a fax machine available for use in their library by the patrons. THE COURT DOES NOT CONTACT PEOPLE ( or banks ) WITH COURT DOCUMENTS. The requesting lawyer is still fighting not to be sanctioned and is not going to spend his time sending his filing or the court 's decision to WF!\n\nThe court said the bank will/should/must accept the certified copy of the court documents. They are certified FROM THE COURT so it shouldnt matter who sends them to WF. I immediately drove to the nearest WF branch to send the document. The court wouldnt even give me a letter stating their policy of not sending docs because they said this couldnt be WFs real expectation!\n\nI went to a WF branch, they made a cover sheet, scanned the certified docs and BOTH faxed and emailed them to the Levies Department. Even confirming receipt by that department on XX/XX/XXXX. \n\nI called XX/XX/XXXX ( 48 hours later ) because there were no funds returned. Customer service sent me to the Levys Department ( supposedly ), who weirdly pushed about if I was the one to hand deliver the documents to the sender. I said yes, and then they told me they wouldnt accept anything from me, only the court or the requesting lawyer!!! Then they said, it didnt matter because they never received ANYTHING, either email or fax. I asked for a solution, and he recommended : Have the court inform WF that their demand for court delivery is not possible. ( the court that wont contact people/businesses or deliver documents to them ) I could complain about WF policies in writing to a P.O.Box ( no address was provided ).\n\nI could get the requesting lawyer to be helpful ( remember that dishonest, harasser.. Yeah right ) The Levy Department doesnt have a phone number or email address.\n\nHe refused to give me the P.O.Box address that he referred to as the ONLY way.\n\nWhen I confirmed that WF had an IMPOSSIBLE set of options because the court wont/cant, the lawyer won't, supposedly the WF bank branchs fax and email system doesnt work, and they refused to give me the P.O.Box address to make a complaint.. He said, This is no longer a productive phone call so Im going to end it and hang up.\n\nI emailed the WF banker who sent the fax & email asking for confirmation they were sent with some of the details from the call on XX/XX/XXXX. He did not respond via email to me, but a different banker that I was able to talk to on the phone confirmed he sent a complaint in to WF for me.\n\nI called a different WF branch banker because the one whod sent the docs didnt answer. They confirmed his actions to submit a complaint. They also studied the information available for them to say to me ( the customer ). They could NOT find ANY P.O.Box address to give me.\n\nI have had ZERO effort made by WellsFargo to make this right. The bankers were kind people afraid to lose their jobs if they helped me by being honest about the action they took or WFs process. Not afraid because of paranoia, afraid because of WF corporate direction to them individually.",
+   "true": "Managing an account",
+   "pred": "Managing an account",
+   "confidence": 0.2211,
+   "gap": 0.0386,
+   "support_pred_in_train": 2125,
+   "top3": [
+    {
+     "label": "Managing an account",
+     "probability": 0.2211
+    },
+    {
+     "label": "Problems caused by my funds being low",
+     "probability": 0.1825
+    },
+    {
+     "label": "Problem caused by your funds being low",
+     "probability": 0.1406
+    }
+   ],
+   "priority": 0.0009022314177666857
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "9520794",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 168,
+   "narrative": "Kindly eliminate this erroneous entry from my credit report. I did not authorize or acknowledge this account. The supporting documents validating my claim are enclosed.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2236,
+   "gap": 0.0205,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2236
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2031
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.199
+    }
+   ],
+   "priority": 0.0010905335016238027
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "20879592",
+   "product": "Checking or savings account",
+   "sub_product": "Checking account",
+   "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 2050,
+   "narrative": "I am filing this complaint regarding Bank of Americas mishandling of fraud disputes, wrongful account closure, unauthorized account activity, and improper fee practices.\n\nI reported unauthorized ACH transactions and fraudulent activity on my account and provided supporting documentation, including police reports. Rather than properly protecting my account and resolving the fraud, Bank of America closed my account while active fraud investigations were still pending. \n\nAt the time of closure : There were thousands of dollars remaining in my account There were active fraud claims that had not been resolved or paid Since the account closure, Bank of America has failed to : Provide a clear and complete accounting of funds owed to me Confirm the status of each fraud claim Issue payment for either the remaining balance or valid fraud claims Provide a clear timeline for resolution Additionally, Bank of America failed to provide provisional credit in this instance despite having done so in prior fraud situations, and no clear explanation has been given.\n\nBeyond the fraud-related issues, Bank of America has engaged in additional improper conduct : The bank has charged excessive and unjustified fees on my accounts during an active fraud situation, compounding financial harm.\n\nBank of America opened an additional account in my name without my authorization, which was not the account I agreed to or signed for. \nAlthough the bank later corrected this error, it had already charged over {$300.00} in fees related to this unauthorized account. \nThese actions raise serious concerns regarding : Unauthorized account activity Internal account authorization controls Improper and excessive fee practices Compliance with federal consumer protection laws, including the Electronic Fund Transfer Act Closing a customers account does not eliminate the banks obligation to return funds or resolve fraud claims. This situation has caused significant financial disruption and reflects a broader breakdown in internal controls and customer protections.",
+   "true": "Managing an account",
+   "pred": "Managing an account",
+   "confidence": 0.2073,
+   "gap": 0.0156,
+   "support_pred_in_train": 2125,
+   "top3": [
+    {
+     "label": "Managing an account",
+     "probability": 0.2073
+    },
+    {
+     "label": "Closing an account",
+     "probability": 0.1918
+    },
+    {
+     "label": "Problem with a lender or other company charging your account",
+     "probability": 0.1579
+    }
+   ],
+   "priority": 0.0012088087996579011
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "10593341",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "AL",
+   "has_narrative": true,
+   "narrative_chars": 400,
+   "narrative": "To my shock, I discovered inaccurate accounts on my credit report today, and I have no idea how they got there. Ive checked my credit report as usual, but this time, it included entries that dont belong. I tried refreshing the page, thinking it might be a browser error, but nothing changed. I am now requesting a thorough review of the documents I sent so I can avoid this frustration in the future.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2116,
+   "gap": 0.0117,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2116
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1998
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.1766
+    }
+   ],
+   "priority": 0.0013637052867790933
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "8581408",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 3058,
+   "narrative": "If you persist in apparent disregard, noncompliance, or deficiency of substantial, satisfying, and/or otherwise evident proof of compliant reporting practices, I must warn you that this letter serves as my official notice prior to my likely decision to petition a civil court nearest me for a writ of review related to the aforementioned issues I suspect. Please be advised that I am the injured consumer of your unproven or inadequate reporting practices. As such, I am contesting the assumed, but actually very conditional, reporting privileges for any and all of your claims challenged within this consumer complaint. This declaration calls for your demonstration of authoritative, certifiable, compliant, lawful reporting that assuredly adheres to no less than the mandatory state and federal reporting mandates and statutes. My demand for your fastidious scrutiny shall categorically include, but not be limited to, your adherence to accords cited within the FCBA, FCRA, ECOA, as well as any and all applicable laws within my state, proven to be commodiously ample for illustrating your adequate statutory reporting occurred exactly as related to any claim purported by you in my report ( s ). Particularly concerning to me is if any or all of your claim 's aspects are alleged yet display potential deficiency, having plausible deviations from your obligatory utilized industry standards for legal, fair, and ethical reporting and did so with respect to a comme il faut status. Incontestably, your compulsion should be that of certifiable conformity to the Metro 2 Data-filled Field Formatted Reporting Standards, per CDIA! \n\nI have recently obtained copies of my personal consumer credit report ( XXXX ) and have discovered questionable and/or inadequately verified data in my file at your company 's office ( s ), as reported on my reviewed files. I am concerned that this information may have been inadvertently or intentionally re-added to my credit report profile by your company 's office ( s ) following its earlier removal from reporting, without issuing the requisite 5- day notice to me as mandated by reporting regulations that you MUST comply with. \n\nAs per the Fair Credit Reporting Act ( FCRA ), any item of reporting that has been previously removed can not be reinserted onto any consumer 's credit report profile without written notice from at least the accepting credit reporting agency ( ies ) /repository ( ies ) directly to me, the injured consumer, within five ( 5 ) business days of the alleged date of reinsertion. I want to inform you that I have not yet received any such notice or confirmation of the accuracy and completeness of your reported claim ( s ). \n\nListed below are the Accounts that are being challenged XXXX - XXXX XXXX XXXX  XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX XXXXXXXX XXXX ( Original Creditor : XXXX XXXX ) - XXXX XXXX XXXX ( Original Creditor : XXXX XXXX ) - XXXX XXXX XXXX XXXX  XXXX XXXX {$650.00} XXXX XXXX XXXX  XXXX XXXX XXXX ( Original Creditor : XXXX XXXX XXXX ) XXXX XXXX XXXX XXXX - XXXX",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2186,
+   "gap": 0.0222,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2186
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.1964
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1707
+    }
+   ],
+   "priority": 0.0013720983604460502
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "9620357",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "HI",
+   "has_narrative": true,
+   "narrative_chars": 862,
+   "narrative": "I did not approve these transactions to be included in my consumer report, neither in writing nor verbally. Therefore, I formally request that these accounts be blocked and removed from my record. This is not a mistake or a misrepresentation. These transactions were included without my explicit consent or instruction. \n\nI am stressing this to highlight the seriousness of my request. It is based on accurate information, and I am not attempting to deceive or manipulate the situation in any way. My intent is solely to ensure that my consumer report reflects only those transactions that I have authorized. I am committed to maintaining the integrity of my financial records and ensuring that they are accurate and truthful. My request is genuine and aimed at correcting an unauthorized inclusion, not at exploiting any system or misleading any party involved.",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2166,
+   "gap": 0.0261,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2166
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1905
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1879
+    }
+   ],
+   "priority": 0.0014175241463812993
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "13155820",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 2291,
+   "narrative": "This complaint serves as a formal and legally binding demand for the immediate removal of fraudulent accounts associated with the unauthorized use of my Social Security number and personal information. These accounts were not opened, authorized, or consented to by me in any form and do not pertain to any legitimate financial activity I conducted. Legal Basis for Immediate Removal : Pursuant to 15 U.S. Code 1681c2, I am invoking my legal right to demand the permanent removal of these fraudulent accounts. Under 12 CFR Part 1022, Subpart H, credit bureaus are required to remove and eliminate fraudulent data upon receiving notice of identity theft. You are required by law to remove this information within four ( 4 ) business days of receiving this letter. These are the list of Items need to be deleted ASAP : XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXX/XX/XXXX Under 15 U.S. Code 1681a ( 2 ) ( B ) Exclusions from a consumer Report This account is in violation any credit transaction supposed to be excluded from a consumer credit report. if a social security card was used in the transaction. Under 15 U.S. Code 1692j - Furnishing certain deceptive forms I am not participating in the collection of this alleged debt. Cease and desist asap.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2035,
+   "gap": 0.0147,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2035
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1888
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1805
+    }
+   ],
+   "priority": 0.0014928055009743035
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "8663483",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "IL",
+   "has_narrative": true,
+   "narrative_chars": 182,
+   "narrative": "I did not initiate these accounts, and I suspect them to be fraudulent. I request a thorough investigation and their removal from my credit report. Attached are supporting documents.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2263,
+   "gap": 0.02,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2263
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2064
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.1523
+    }
+   ],
+   "priority": 0.001502156377736541
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "4463222",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "McCarthy, Burgess & Wolff, Inc.",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 773,
+   "narrative": "XXXX, XXXX XXXX XXXX sent me a collection letter ( attached ) offering to settle a bill i owe to XXXX. I have not had an account with XXXX for the past XXXX years and have no outstanding phone bills of any type. \n\nThis is not legitimate as I have an unusual name and there could be no mistake here. This can not be a bill owed by someone with the same name - there is no such person. Searching online, I found numerous allegations that this debt collection company commonly makes false claims and any attempt to contact the company will result in their phishing for more information to attempt to obtain payment or harass people for payment. There are even allegations of them recording calls and cutting and pasting a \" yes '' answer to a statement acknowledging the debt.",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.2293,
+   "gap": 0.0058,
+   "support_pred_in_train": 3734,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.2293
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.2235
+    },
+    {
+     "label": "Written notification about debt",
+     "probability": 0.1492
+    }
+   ],
+   "priority": 0.0015659283357094544
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "17299893",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "VA",
+   "has_narrative": true,
+   "narrative_chars": 246,
+   "narrative": "I, hereby declare that the following accounts reported on my credit file are inaccurate, incomplete, or unauthorized. I did not provide or give written consent for any entity to furnish or obtain my personal information related to these accounts.",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2176,
+   "gap": 0.0181,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2176
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1995
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1989
+    }
+   ],
+   "priority": 0.0017796249541960352
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "20285126",
+   "product": "Debt collection",
+   "sub_product": "I do not know",
+   "company": "Zions Debt Holdings",
+   "state": "MA",
+   "has_narrative": true,
+   "narrative_chars": 521,
+   "narrative": "I recently reviewed my credit reports and discovered several accounts and addresses that do not belong to me. These accounts appear to have been opened using my personal information without my knowledge or authorization. I have never lived at the XXXX XXXX XXXX XXXX XXXX addresses listed on my credit report, and I believe these addresses were used fraudulently in connection with the accounts. \n\nZions Debt Holdings approximately {$4100.00} Zions Debt Holdings approximately {$4600.00} XXXX XXXX approximately {$400.00}",
+   "true": "Took or threatened to take negative or legal action",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.2124,
+   "gap": 0.0199,
+   "support_pred_in_train": 909,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.2124
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.1925
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.1783
+    }
+   ],
+   "priority": 0.0018737820634184832
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "15624844",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 1585,
+   "narrative": "I am filing this complaint regarding inaccurate personal information that remains on my credit report. Despite my attempts to correct the issue directly with the credit reporting agency, the information has not been properly removed. \n\nThe credit report currently lists outdated and/or incorrect personal information, including XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX \nThis information does not accurately reflect my identity or current situation and should not appear on my credit file. \n\nI have previously submitted disputes to the credit bureau ( XXXX ) requesting removal of this information and provided documentation where applicable. However, the bureau ( XXXX ) has failed to correct the errors or provide sufficient justification for keeping this inaccurate information on my report. \n\nThis incorrect personal information may cause confusion, create unnecessary risk of mistaken identity, and negatively affect my ability to maintain an accurate and reliable credit file.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2054,
+   "gap": 0.0202,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2054
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1851
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.181
+    }
+   ],
+   "priority": 0.002093479570173473
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "20842026",
+   "product": "Debt collection",
+   "sub_product": "Credit card debt",
+   "company": "Resurgent Capital Services L.P.",
+   "state": "OH",
+   "has_narrative": true,
+   "narrative_chars": 1576,
+   "narrative": "I currently have another complaint about the same issue different card with the credit card company this is a debt collector ill leave my statement from the other complaint so you know everything just incase. my cousin got me in multiple ways. \nRE : To the Consumer Financial Protection Bureau, I am writing in desperation for assistance regarding ongoing harassment and financial distress caused by XXXX XXXX XXXX. I need urgent help to clear my name and credit report from fraudulent activity that is not my responsibility. While I did apply for a credit card and pay the program fee, shortly after, I was required to travel out of town. During my absence, my cousin, who has a history of defrauding me, gained unauthorized access to my phone, email, mailbox, and personal accounts. She stole my card, activated it, and made numerous charges. I want to be unequivocally clear : none of these charges are mine, nor did I receive any benefit from them. Despite my repeated attempts to explain this situation to XXXX XXXX XXXX and multiple credit bureaus, I am being held liable. They cite the paid program fee and matching address as proof of my responsibility, failing to acknowledge the identity theft. My cousin deliberately used my address and made it appear as though I made these charges to conceal her own actions, as she is now in a long-term treatment facility. I am not financially responsible for her actions and beg for your intervention to remove this fraudulent activity from my credit file and absolve me of this debt. Thank you for your time and consideration.",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.2009,
+   "gap": 0.0147,
+   "support_pred_in_train": 3734,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.2009
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "probability": 0.1863
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.1631
+    }
+   ],
+   "priority": 0.002111744220817058
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "18601488",
+   "product": "Debt collection",
+   "sub_product": "I do not know",
+   "company": "ENCORE CAPITAL GROUP INC.",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 379,
+   "narrative": "MIDLAND CRED is falsely reporting on my credit. I have never had any accounts with them. Per my research MIDLAND CRED is a debt collector. They are falsely reporting on my credit!! Account number is XXXX is falsely reporting to my credit file and is against my rights and fair credit act. Under U.S Code 1618d - Disclosure of investigation consumer report ; you are in violation.",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Attempts to collect debt not owed",
+   "confidence": 0.2076,
+   "gap": 0.021,
+   "support_pred_in_train": 3734,
+   "top3": [
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.2076
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.1867
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.1759
+    }
+   ],
+   "priority": 0.002324519970694383
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "5214176",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 488,
+   "narrative": "FRAUDLENT INQUIRES WHERE MADE ON MY CREDIT REPORT! \nI HAVE PUT A FRAUD ALERT ON MY CREDIT REPORT! A POLICE REPORT WAS FILED DUE TO FRAUD TRYING TO BE COMMITTED. \n\n\nINQUIRES XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX  XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XX/XX/2022 XXXX XXXX OF XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX & XX/XX/2022 & XXXX XXXX XXXX XXXX XXXX XXXX & XXXX XXXX XXXX  XXXX XX/XX/2022 XXXX XXXX XXXX XXXX XXXX & XXXX XXXX",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2112,
+   "gap": 0.0079,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2112
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.2034
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1756
+    }
+   ],
+   "priority": 0.0024780444502939813
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "4741972",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 2293,
+   "narrative": "on XX/XX/2021 a collection account has been wrongfully placed on my credit report BY your office and you are being held responsible from here on your currently reporting is XXXX XXXX I FOR THE AMOUNT OF {$5.00} XXXX to whom this may concern I want to inform your office that you are in violation of fcra and fdcpa. you have violated my rights by reporting salse inaccurate information by placing these false accounts on my consumer credit report..the list of collection that are reporting has not been opened by me I have no knowledge of them, be advise by law I have the right to PRIVACY and you the credit reporting agencies have violated it..the list of accused collections accounts and dates FOLLOW AS : XXXX XXXX  I opened XX/XX/XXXX XXXX FOR {$5100.00}, XXXX XXXX opened XX/XX/XXXX XXXX FOR {$0.00} XXXXBY LAW WHEN AN CONSUMER STARTS A DISPUTE WITH A CREDDIT REPORTING AGENCY, THE ACCOUNT THE CONSUMER IS DISPUTING MUST BE DELTED UNTIL FURTHER INVESTIGATIONTHE CREDIT REPORTING AGENCIES AS FOLLOW : EXPERAIN, XXXX AND XXXX ARE CURRENTLY IN VIOLATION AND HAS VOLATED MY RIGHTS UNDER FCRA AND FDCPA, under 15 U.S. Code 1681 Congressional findings and statement of purpose ( a ) Accuracy and fairness of credit reporting The Congress makes the following findings : ( 1 ) The banking system is dependent upon fair and accurate reporting. Inaccurate credit reports directly impair the efficiency of the banking system, and unfair credit reporting methods and undermine the public confidence which is essential to the continued functioning of the banking system ( b ) Reasonable procedures It Is the purpose of this subchapter to require that consumer reporting agencies adopt reasonable procedures for meeting the needs of commerce for consumer credit. personnel, insurance, and other information In a manner which is fair and equitable to the consumer, with regard to the confidentiality, accuracy, relevancy, and proper utilization of such information in accordance with the requirements of this subchapt. \nXXXX XXXX HAS NOT VERIFIED THIS DEBT WITH MY SIGNATURE. \nXXXX XXXX HAS FILED BANKRUPTCY AND THE CFPB HAS ENFORCED ACTIONS TAKEN AGAINST XXXX XXXX AND XXXX XXXX SEE COURT CASE CONSUMER FINANCIAL PROTECTION BUREAU VS NATIONAL COLLEGIATE TRUST SEE COURT CASE TRANSWORLD SYSTEMS INC XXXX",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2287,
+   "gap": 0.0144,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2287
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2143
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.188
+    }
+   ],
+   "priority": 0.0024946041966588117
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "10194976",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "NY",
+   "has_narrative": true,
+   "narrative_chars": 142,
+   "narrative": "I have no affiliation with these creditors and did not initiate these inquiries. Kindly proceed to promptly remove them from my credit report.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2044,
+   "gap": 0.0004,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2044
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.204
+    },
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.1727
+    }
+   ],
+   "priority": 0.002508846067476145
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "10581161",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "NJ",
+   "has_narrative": true,
+   "narrative_chars": 687,
+   "narrative": "I hope you're doing well. I've run into a bit of a problem. While going through my credit report, I noticed some things that don't seem quite right, and it appears my identity have been stolen online. My nephew, who's studying XXXX XXXX, helped me out by finding a way to check if my XXXX emails were involved in this breach. To my surprise, it turns out that 2 out of 3 of my emails contain a lot of my sensitive and personal information. I want to emphasize that I'm not the one behind these accounts. It would mean a lot to me if you could assist in removing the following from my credit report. Please see the attached file for what I am complaining about and take immediate actions.",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.203,
+   "gap": 0.013,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.203
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.19
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1786
+    }
+   ],
+   "priority": 0.0025379468374047143
+  },
+  {
+   "kind": "low_conf_correct",
+   "complaint_id": "9373405",
+   "product": "Checking or savings account",
+   "sub_product": "Checking account",
+   "company": "JPMORGAN CHASE & CO.",
+   "state": "NY",
+   "has_narrative": true,
+   "narrative_chars": 2047,
+   "narrative": "Subject : Complaint Against XXXX for Sending an Empty Box and Refusal to Refund Dear Complaints Bureau, I am writing to formally lodge a complaint against XXXX regarding an incident where I was sent an empty box instead of the sneakers I purchased. Despite my repeated attempts to resolve this matter with DTLR, they have outright refused to refund my money. This incident occurred with a charge dated XX/XX/year>. \n\nI am extremely frustrated and angry at the blatant disregard for customer service and consumer rights exhibited by XXXX. It is appalling that a reputable retailer would engage in such deceitful practices. What makes this even more concerning is that this is not an isolated incident. It is a well-known fact among customers that XXXX has a history of unethical practices, including back-dooring their own sneakers, which further diminishes trust in their operations.\n\nAdding to my frustration, Chase, my credit card issuer, has denied my claim for a chargeback despite the clear evidence of wrongdoing by XXXX. I am at my wits end trying to get a resolution for what is a straightforward case of fraud and malpractice. \n\nI expect a reputable body like yours to intervene and take appropriate action against XXXX to prevent such incidents from happening to other unsuspecting customers. I am seeking your assistance to ensure that XXXX refunds my money promptly and that measures are put in place to hold them accountable for their repeated unethical conduct. \n\nI also contacted XXXX after discovering the empty box and filing a claim with them. However, XXXX informed me that they did not have any information regarding the contents of the shipment and advised me to contact XXXX directly for resolution. Despite following XXXX 's instructions, XXXX has remained uncooperative and refused to take responsibility for the issue. This further exemplifies XXXX 's lack of accountability and unwillingness to address legitimate customer complaints. \n\nThank you for your attention to this matter. I hope for a swift and just resolution.",
+   "true": "Managing an account",
+   "pred": "Managing an account",
+   "confidence": 0.2158,
+   "gap": 0.059,
+   "support_pred_in_train": 2125,
+   "top3": [
+    {
+     "label": "Managing an account",
+     "probability": 0.2158
+    },
+    {
+     "label": "Making/receiving payments, sending money",
+     "probability": 0.1567
+    },
+    {
+     "label": "Problem with a lender or other company charging your account",
+     "probability": 0.1304
+    }
+   ],
+   "priority": 0.002599089010242972
+  }
+ ],
+ "tail_tiny_support_correct": [
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "16755529",
+   "product": "Credit card",
+   "sub_product": "General-purpose credit card or charge card",
+   "company": "Atlanticus Services Corporation",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 955,
+   "narrative": "WHAT HAPPENED : XXXX FAILED TO PROVIDE A LEGITIMATE OR CONSISTENT HARDSHIP PROGRAM DESPITE MY DOCUMENTED JOB LOSS AND MULTIPLE REQUESTS FOR ASSISTANCE. INSTEAD OF PLACING MY ACCOUNT INTO A FORMAL PLAN WITH REDUCED OR FIXED PAYMENTS, ASPIRE ONLY OFFERED A ONE-MONTH TEMPORARY REDUCTION TO {$25.00} WHILE CONTINUING TO CHARGE INTEREST AND LEAVE THE ACCOUNT VULNERABLE TO ADDITIONAL FEES. \n\nTHIS IS UNFAIR AND INCONSISTENT, AS XXXX ( UNDER THE SAME SERVICER, XXXX, AND XXXX XXXX, XXXX XXXX XXXX XXXX ) APPROVED A 0 % APR HARDSHIP PROGRAM WITH FIXED PAYMENTS AND NO LATE FEES. ASPIRES FAILURE TO EXTEND SIMILAR TREATMENT UNDER THE SAME BANKING STRUCTURE SHOWS BAD FAITH AND UNEQUAL CONSUMER PRACTICES. \n\nI HAVE FILED FORMAL COMPLAINTS WITH THE DFPI AND WILL CONTINUE ESCALATING IF THIS IS NOT CORRECTED. I AM REQUESTING IMMEDIATE ENROLLMENT INTO A MATCHING HARDSHIP PROGRAM AND REMOVAL OF ANY FEES OR NEGATIVE REPORTING RESULTING FROM THEIR FAILURE TO ASSIST.",
+   "true": "Struggling to pay your bill",
+   "pred": "Struggling to pay your bill",
+   "confidence": 0.6949,
+   "gap": 0.562,
+   "support_pred_in_train": 66,
+   "top3": [
+    {
+     "label": "Struggling to pay your bill",
+     "probability": 0.6949
+    },
+    {
+     "label": "Fees or interest",
+     "probability": 0.1329
+    },
+    {
+     "label": "Advertising and marketing, including promotional offers",
+     "probability": 0.0629
+    }
+   ],
+   "priority": 2.4204775126435152e-05
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "15267115",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "Harris & Harris, Ltd.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 849,
+   "narrative": "I have received three text messages on two separate occasions from a debt collector \" Harris & Harris '' on behalf of XXXXXXXX XXXX XXXX XXXX. I have an outstanding amount of {$1800.00} dollars. However, I am timely about paying the toll fees that I accrue. \n\nThe text comes with a reference number \" XXXX '' and a link to pay the amount owed. It also has has a logo attached to the text message. This company has contacted me via text on the XX/XX/year> at approximately XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX \n\nI have checked my amount balance via the XXXXXXXX XXXX XXXXXXXX XXXX website. I do not have any late fee 's or balance. Nor have I received a courtesy letter through mail from the \" Harris & Harris '' organization. \n\nLastly the text is addressed to XXXX and not my legal name. Furthering my conclusion that this text is fraudulent.",
+   "true": "Electronic communications",
+   "pred": "Electronic communications",
+   "confidence": 0.6366,
+   "gap": 0.545,
+   "support_pred_in_train": 72,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "probability": 0.6366
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.0916
+    },
+    {
+     "label": "Communication tactics",
+     "probability": 0.0831
+    }
+   ],
+   "priority": 5.2965220894374276e-05
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "5430380",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "EQUIFAX, INC.",
+   "state": "NV",
+   "has_narrative": true,
+   "narrative_chars": 506,
+   "narrative": "This is regarding a hard inquiry : XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX \n\nTheir investigation and re-investigation did not prove to me of my consent to run a hard inquiry on my background or credit. I tried and tried but Equifax provided me with no concrete proof that it was authorize by me. I contacted XXXX XXXX  but not getting any response. I will take accountability for it when I know it was authorized by me but this is not one was not by me. I need this to remove off my credit report.",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.906,
+   "gap": 0.8598,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.906
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.0461
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.0189
+    }
+   ],
+   "priority": 7.676497327857579e-05
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "12384939",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Mobile or digital wallet",
+   "company": "Skrill USA, Inc.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 3012,
+   "narrative": "Subject : Urgent Complaint Against XXXX XXXX Account XXXX XXXX XXXX for Immediate Account Closure & Funds Return To Whom It May Concern, I am filing this complaint against XXXX XXXX Paysafe XXXX XXXX XXXX ) due to their unjustified and prolonged restriction of my account, repeated verification failures, and lack of proper customer support. XXXX has been holding my funds XXXX since XX/XX/year>, with no valid justification, despite my full compliance with their verification requests. \n\nAs of today, XX/XX/year>, XXXX is holding {$2100.00} in my account, which I am unable to access due to their unreasonable and arbitrary restrictions. \n\nXXXX of Events : XX/XX/year> XXXX placed a \" routine security check '' restriction on my account and informed me that it would be lifted within XXXX hours. That time frame was not honored. \n\nXX/XX/year> After no resolution, I submitted a complaint on XXXX and XXXX. \n\nXX/XX/year> I contacted XXXX customer service, waited on hold for XXXX minutes, and escalated the issue. XXXX then told me they needed another XXXX to XXXX hours to review my account. \n\nXX/XX/year> XXXX requested additional details about my account usage. I promptly responded with all the required information. \n\nXX/XX/year> XXXX acknowledged receipt of my response and stated they would get back to me within XXXX hours. \n\nXX/XX/year> XXXX required identity verification through a photo submission of my drivers license held next to my face. Despite following their exact instructions, their AI system repeatedly rejected my submission. After multiple resubmissions and phone calls, my identity was finally approved. However, my bank statement was rejected without cause. \n\nXX/XX/year> XXXX demanded a document from my bank verifying that I was the owner of the debit card I used to fund my XXXX account. The document had to include : My full name The last XXXX digits of my card The banks letterhead and official insignia A transaction to Skrill showing the date, time, amount, and description I visited my bank in person and obtained a document exactly as XXXX requested, ensuring compliance with all their stated requirements. \n\nXX/XX/year>, at XXXX AM XXXX rejected my document again, with no explanation. \n\n\nAt this point, XXXX is repeatedly asking for the same documents I have already provided, rejecting valid submissions without justification, and delaying the unfreezing of my account without cause. \n\nComplaint Summary : XXXX falsely claimed that the restriction would be lifted in XXXX hours, yet my account remains frozen over a week later. \n\nXXXX automated verification system repeatedly rejects valid documents with no human intervention to resolve the issue. \n\nTheir customer service is non-responsive, dismissive, and unhelpful, providing no real solutions despite multiple phone calls and tickets. \n\nXXXX is holding my funds ( {$2100.00} ) hostage despite my full compliance with their verification requests. \n\nThis is an unacceptable business practice, bordering on financial fraud.",
+   "true": "Trouble accessing funds in your mobile or digital wallet",
+   "pred": "Trouble accessing funds in your mobile or digital wallet",
+   "confidence": 0.3834,
+   "gap": 0.0972,
+   "support_pred_in_train": 59,
+   "top3": [
+    {
+     "label": "Trouble accessing funds in your mobile or digital wallet",
+     "probability": 0.3834
+    },
+    {
+     "label": "Unauthorized transactions or other transaction problem",
+     "probability": 0.2862
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.1169
+    }
+   ],
+   "priority": 0.0001491503485112622
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "8008468",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Mobile or digital wallet",
+   "company": "Paypal Holdings, Inc",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 333,
+   "narrative": "Hi my name is XXXX XXXX I am the owner of my Venmo acct, with routing number:XXXX ; an account number : XXXX acct My account was frozen for zero reason an no explanation given. I tried calling, emailing, ect .... Still no REASON as to why my funds are frozen. I been a member over a year with averified account, an then this happens.",
+   "true": "Trouble accessing funds in your mobile or digital wallet",
+   "pred": "Trouble accessing funds in your mobile or digital wallet",
+   "confidence": 0.6453,
+   "gap": 0.4778,
+   "support_pred_in_train": 59,
+   "top3": [
+    {
+     "label": "Trouble accessing funds in your mobile or digital wallet",
+     "probability": 0.6453
+    },
+    {
+     "label": "Managing, opening, or closing your mobile wallet account",
+     "probability": 0.1675
+    },
+    {
+     "label": "Confusing or missing disclosures",
+     "probability": 0.0853
+    }
+   ],
+   "priority": 0.0003402181162696083
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "17282839",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Personal line of credit",
+   "company": "Harpeth Financial Services, LLC",
+   "state": "AR",
+   "has_narrative": true,
+   "narrative_chars": 641,
+   "narrative": "I received a mailer from Advance Financial offering a XXXX XXXX of up to XXXX dollars. This arrived in mid XX/XX/year>. I never applied for a loan, never requested information, and I previously opted out of receiving these kinds of prescreened offers. Yet the company continues sending unsolicited loan advertisements. \n\nTheir marketing pushes high-interest credit as if its a gift, but I never invited it. Ive taken proper steps to stop these communications, but the mail persists. Their behavior feels intrusive and dismissive of my rights to opt out. \n\nI consent to having this description published after removal of personal information.",
+   "true": "Getting a line of credit",
+   "pred": "Getting a line of credit",
+   "confidence": 0.4855,
+   "gap": 0.3593,
+   "support_pred_in_train": 42,
+   "top3": [
+    {
+     "label": "Getting a line of credit",
+     "probability": 0.4855
+    },
+    {
+     "label": "Charged fees or interest you didn't expect",
+     "probability": 0.1262
+    },
+    {
+     "label": "Problem with additional add-on products or services",
+     "probability": 0.1066
+    }
+   ],
+   "priority": 0.0007496821675813115
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "15510007",
+   "product": "Credit card",
+   "sub_product": "General-purpose prepaid card",
+   "company": "Block, Inc.",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 340,
+   "narrative": "I lost my cash app card, and for the last XXXX XXXX I have tried to order one in the app and im always told an unexpected error has occurred to try again later. So I have contacted customer support several times and each time im told that cash app can't give me any more information. I just need a card so I can get money out of my account.",
+   "true": "Problem getting a card or closing an account",
+   "pred": "Problem getting a card or closing an account",
+   "confidence": 0.5035,
+   "gap": 0.2693,
+   "support_pred_in_train": 74,
+   "top3": [
+    {
+     "label": "Problem getting a card or closing an account",
+     "probability": 0.5035
+    },
+    {
+     "label": "Problem with a purchase or transfer",
+     "probability": 0.2342
+    },
+    {
+     "label": "Trouble using the card",
+     "probability": 0.1958
+    }
+   ],
+   "priority": 0.000787052360002094
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "17906343",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "LEXISNEXIS",
+   "state": "MO",
+   "has_narrative": true,
+   "narrative_chars": 586,
+   "narrative": "Submitted an online form to receive information on erroneous and fraudulent information preventing my ability to get cheaper insurance because of the false information I am paying 3 times more for insurance than I should be. Attempted to contact LexisNexis to see who is reporting the false information on my C.L.U.E report and was sent a fraudulent URL with no access tried to call and email them but no response. I cant dispute something I dont know anything about but was informed that the fraudulent information does exist but no one is giving me the opportunity to get it corrected",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8454,
+   "gap": 0.7634,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.8454
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.082
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.0191
+    }
+   ],
+   "priority": 0.0010739115177242908
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "20078485",
+   "product": "Credit card",
+   "sub_product": "General-purpose credit card or charge card",
+   "company": "FIRST PORTFOLIO SERVICING INC",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 1298,
+   "narrative": "In XXXX, XXXX XXXX  and the Revvi credit card servicing team contacted me regarding my account. At that time I was told that I did not qualify for hardship assistance because the account was still current. I accepted that explanation and attempted to continue managing the account responsibly. \n\nSince that time my situation has changed and the account is now overdue. However, the bank has not conducted a hardship review or offered any meaningful assistance. \n\nIn addition, I can not access my account online because it is tied to an outdated email address that I no longer have access to. Because of this, I am unable to log in to review statements, balances, or account activity. I have requested that XXXX XXXX  update the email address associated with the account so that I can regain access, but this has not been resolved. \n\nBeing locked out of my account prevents me from properly monitoring or managing the account. I have also requested written communication so that there is a clear record of communication, but the banks failure to update my contact information has hindered that process. \n\nI am attempting to communicate and address the situation responsibly, but the bank has not corrected the account access issue or reviewed the account for hardship options now that it is overdue.",
+   "true": "Struggling to pay your bill",
+   "pred": "Struggling to pay your bill",
+   "confidence": 0.2061,
+   "gap": 0.0549,
+   "support_pred_in_train": 66,
+   "top3": [
+    {
+     "label": "Struggling to pay your bill",
+     "probability": 0.2061
+    },
+    {
+     "label": "Advertising and marketing, including promotional offers",
+     "probability": 0.1513
+    },
+    {
+     "label": "Other features, terms, or problems",
+     "probability": 0.1261
+    }
+   ],
+   "priority": 0.0010751615181407992
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "15788482",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Virtual currency",
+   "company": "Paypal Holdings, Inc",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 838,
+   "narrative": "XXXX, I opened a case with PayPal. It was put in the wrong category. Their departments do not communicate to XXXX another, it's like talking to specific people - each in their own vacuum. I tried to change the category a couple of times. I finally called on XXXX and I thought they generated the correct category and would put payment back to seller on hold, but as soon as I got off the phone, it auto-generated a technicality email, saying this went beyond their XXXX XXXX limit, therefore, denying my case anyway. This dispute was a bait-and-switch all along, over virtual land tier with the seller, after 9 years of using PayPal to pay land tier. Never have I had any issues with PayPal prior, in XXXX XXXX. I will never use PayPal or XXXX XXXX again, and I definitely do not recommend renting from XXXX XXXX or any affiliate of them.",
+   "true": "Other service problem",
+   "pred": "Other service problem",
+   "confidence": 0.7143,
+   "gap": 0.6444,
+   "support_pred_in_train": 45,
+   "top3": [
+    {
+     "label": "Other service problem",
+     "probability": 0.7143
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.07
+    },
+    {
+     "label": "Other transaction problem",
+     "probability": 0.06
+    }
+   ],
+   "priority": 0.001136329875958908
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "1735335",
+   "product": "Credit card",
+   "sub_product": "UNKNOWN",
+   "company": "CITIBANK, N.A.",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 306,
+   "narrative": "I recently transferred a balance from a high rate card to a 20 month XXXX rate card. Negatively affected my credit score due to low limit on 0 % card, with balance : limit ratio & gt ; 30 %. Nowhere in disclosures is this deleterious credit impact mentioned. Just WRONG! Should be disclosed in information.",
+   "true": "Balance transfer",
+   "pred": "Balance transfer",
+   "confidence": 0.2164,
+   "gap": 0.0343,
+   "support_pred_in_train": 16,
+   "top3": [
+    {
+     "label": "Balance transfer",
+     "probability": 0.2164
+    },
+    {
+     "label": "Customer service / Customer relations",
+     "probability": 0.1821
+    },
+    {
+     "label": "Billing disputes",
+     "probability": 0.1185
+    }
+   ],
+   "priority": 0.001164873162415092
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "15648304",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Mobile or digital wallet",
+   "company": "Block, Inc.",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 852,
+   "narrative": "On XX/XX/year>, my Square account was deactivated. At that time, I was informed that my funds of {$1800.00} would be held for a period of 180 days. However, it has now been over 230 days and my funds are still being withheld without any valid explanation. \n\nI have contacted Square support numerous times. Each time, I am transferred to a senior specialist who replies that there is no new information available and then abruptly closes the chat, preventing me from asking further questions or receiving meaningful support. \n\nThis indefinite hold on my funds is a violation of Squares own policy and appears to be unlawful withholding of my money. I am requesting that the Consumer Financial Protection Bureau investigate this matter and assist in releasing my funds promptly. \n\nThis situation has caused significant financial hardship and frustration.",
+   "true": "Trouble accessing funds in your mobile or digital wallet",
+   "pred": "Trouble accessing funds in your mobile or digital wallet",
+   "confidence": 0.6382,
+   "gap": 0.4617,
+   "support_pred_in_train": 59,
+   "top3": [
+    {
+     "label": "Trouble accessing funds in your mobile or digital wallet",
+     "probability": 0.6382
+    },
+    {
+     "label": "Unauthorized transactions or other transaction problem",
+     "probability": 0.1764
+    },
+    {
+     "label": "Managing, opening, or closing your mobile wallet account",
+     "probability": 0.0801
+    }
+   ],
+   "priority": 0.0012531517706000361
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "9574441",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Personal line of credit",
+   "company": "OPORTUN FINANCIAL CORPORATION",
+   "state": "KY",
+   "has_narrative": true,
+   "narrative_chars": 1119,
+   "narrative": "I owed {$270.00} on a loan from Oportun. They sent me an email offer stating that if I paid {$98.00}, the loan would be settled and I would not owe anything else. The email explicitly stated : After paying the settlement amount as agreed, you will no longer owe a balance and your account will be reported as CHARGED OFFPAID to the credit bureaus. \n\nI called the number provided to accept the offer on XX/XX/2024 and made the {$98.00} payment during the same phone call. The man I spoke with told me it would be settled as promised once the payment was processed. The payment was processed and accepted on XX/XX/XXXX. However, Oportun still says I owe the remainder of the loan. Instead of settling my loan as promised, they are still claiming I must pay the rest, and continue to harass me with repeated phone calls. I have attempted multiple times to resolve this, by email and phone, and am getting nowhere. First they said I had to wait XXXX days to make sure the payment processed ( even though I could see it already had ). Now they are saying 30 days and continuing to call me asking for the rest of the balance.",
+   "true": "Problem with the payoff process at the end of the loan",
+   "pred": "Problem with the payoff process at the end of the loan",
+   "confidence": 0.2932,
+   "gap": 0.0463,
+   "support_pred_in_train": 56,
+   "top3": [
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "probability": 0.2932
+    },
+    {
+     "label": "Getting a line of credit",
+     "probability": 0.2469
+    },
+    {
+     "label": "Problem when making payments",
+     "probability": 0.1077
+    }
+   ],
+   "priority": 0.0013139659652718905
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "19879690",
+   "product": "Debt or credit management",
+   "sub_product": "Credit repair services",
+   "company": "BARCLAYS BANK DELAWARE",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 116,
+   "narrative": "My account was closed due to non payment but the balance was not high. This has effected my XXXX XXXX by XXXX points",
+   "true": "Charged upfront or unexpected fees",
+   "pred": "Charged upfront or unexpected fees",
+   "confidence": 0.3011,
+   "gap": 0.0833,
+   "support_pred_in_train": 8,
+   "top3": [
+    {
+     "label": "Charged upfront or unexpected fees",
+     "probability": 0.3011
+    },
+    {
+     "label": "Confusing or misleading advertising or marketing",
+     "probability": 0.2178
+    },
+    {
+     "label": "Didn't provide services promised",
+     "probability": 0.1898
+    }
+   ],
+   "priority": 0.0014032381588999776
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "16601924",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Earned wage access",
+   "company": "Duvera Billing Services, LLC",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 778,
+   "narrative": "I am an XXXX  member of the United States XXXX , serving continuously since XXXX. On XX/XX/XXXX, I entered into a retail installment contract ( # XXXX ) through EasyPay Finance / XXXX XXXX XXXX for {$1500.00} at an annual percentage rate ( APR ) of 148.99 percent. \n\nThis exceeds the 36 percent Military Annual Percentage Rate ( MAPR ) cap established by the Military Lending Act ( 10 U.S.C. 987 and 32 C.F.R. 232 ). Under 987 ( f ) ( 3 ), any credit agreement that violates the Act is void from inception and unenforceable.\n\nEasyPay Finance continued to collect payments despite this violation. I have sent them a formal MLA violation notice demanding they void the contract, stop all collections, and issue a refund. Ive attached my contract and the notice letter as evidence.",
+   "true": "Issues with repayment",
+   "pred": "Issues with repayment",
+   "confidence": 0.3117,
+   "gap": 0.1451,
+   "support_pred_in_train": 4,
+   "top3": [
+    {
+     "label": "Issues with repayment",
+     "probability": 0.3117
+    },
+    {
+     "label": "Charged fees or interest you didn't expect",
+     "probability": 0.1666
+    },
+    {
+     "label": "Problem with customer service",
+     "probability": 0.0879
+    }
+   ],
+   "priority": 0.0015358696521976523
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "5047242",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Payday loan",
+   "company": "Camelot Financial Services, Inc.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 235,
+   "narrative": "I got emails from XXXX XXXX saying I took out a loan from Ace loan I dont know who this company is and I have never received funds they say I did I think this is fraud please check out and let me know they keep harassing me with emails",
+   "true": "Received a loan you didn't apply for",
+   "pred": "Received a loan you didn't apply for",
+   "confidence": 0.8785,
+   "gap": 0.8361,
+   "support_pred_in_train": 17,
+   "top3": [
+    {
+     "label": "Received a loan you didn't apply for",
+     "probability": 0.8785
+    },
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "probability": 0.0424
+    },
+    {
+     "label": "Payment to acct not credited",
+     "probability": 0.0242
+    }
+   ],
+   "priority": 0.0015771895139605752
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "16563999",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Personal line of credit",
+   "company": "MoneyLion Inc.",
+   "state": "NJ",
+   "has_narrative": true,
+   "narrative_chars": 272,
+   "narrative": "Im trying to close my account. I was under the impression that i would get a loan & pay it off. But its asking me to pay it off before i can use it. I dont have the money for that. Thats bizarre. I try to close the account and they keep telling me i have to make payments.",
+   "true": "Problem with the payoff process at the end of the loan",
+   "pred": "Problem with the payoff process at the end of the loan",
+   "confidence": 0.7509,
+   "gap": 0.6713,
+   "support_pred_in_train": 56,
+   "top3": [
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "probability": 0.7509
+    },
+    {
+     "label": "Charged fees or interest you didn't expect",
+     "probability": 0.0796
+    },
+    {
+     "label": "Getting a line of credit",
+     "probability": 0.0515
+    }
+   ],
+   "priority": 0.0016725245274284983
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "9908244",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "Klarna AB",
+   "state": "MD",
+   "has_narrative": true,
+   "narrative_chars": 581,
+   "narrative": "Since XX/XX/year>, I have been receiving electronic communications from a company called XXXX XXXX, claiming a debt owed to Klarna, a buy-now-pay-later loan service. These communications come through text and email. Due to phishing concerns, I avoid opening any suspicious links sent via email or text. I am wary of the communication because I have not received any validation information via the United States Postal Service. I believe XXXX XXXX 's actions violate the Fair Debt Collection Practices Act as their electronic messages have turned harassing, oppressive, and abusive.",
+   "true": "Electronic communications",
+   "pred": "Electronic communications",
+   "confidence": 0.8221,
+   "gap": 0.7846,
+   "support_pred_in_train": 72,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "probability": 0.8221
+    },
+    {
+     "label": "Written notification about debt",
+     "probability": 0.0376
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.0341
+    }
+   ],
+   "priority": 0.0017419734225738726
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "16529594",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "Marlette Funding, LLC",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 328,
+   "narrative": "I sent XXXX XXXX XXXX emails on XX/XX/XXXX and XX/XX/year>, offering a {$2500.00} settlement for account ending in XXXX and requesting all communication be in writing via email. They have not provided written confirmation of the settlement, a method for submitting payment, and continue to call me without responding in writing.",
+   "true": "Electronic communications",
+   "pred": "Electronic communications",
+   "confidence": 0.2668,
+   "gap": 0.02,
+   "support_pred_in_train": 72,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "probability": 0.2668
+    },
+    {
+     "label": "Threatened to contact someone or share information improperly",
+     "probability": 0.2468
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.1227
+    }
+   ],
+   "priority": 0.001770432066064087
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "3361049",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Green & Sons Agency, Inc.",
+   "state": "OR",
+   "has_narrative": true,
+   "narrative_chars": 637,
+   "narrative": "Outsource receivable debt collector for XXXX XXXX. With full knowledge that I'm a victim of identity Theft and that I'm not responsible for their errors in posting deposits on checks written to me for sale of my property, saying the checks cleared and I can withdraw funds as needed!!!! Later starting investigation, having the police speak with me, finding I'm the victim of a scheme. Then contacting the bank, being promised the debt will be CANCELLED.!!!! None of the above was ever done clearing MY NAME. WHICH IS VIOLATION OF MY CIVIL RIGHTS,, INCLUDING THE 8TH AMENDMENT.!! I NEED HELP SUEING ALL PARTIES.!!!! TRULY, XXXX XXXX XXXX",
+   "true": "Identity theft protection or other monitoring services",
+   "pred": "Identity theft protection or other monitoring services",
+   "confidence": 0.7888,
+   "gap": 0.61,
+   "support_pred_in_train": 22,
+   "top3": [
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.7888
+    },
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.1788
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.005
+    }
+   ],
+   "priority": 0.001795420888742849
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "9894002",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Payday loan",
+   "company": "LDF Holdings, LLC",
+   "state": "SD",
+   "has_narrative": true,
+   "narrative_chars": 197,
+   "narrative": "My identity was stolen in XX/XX/year> so alot of loans and credit cards and bank accounts and phone companies are now billing me and killing my credit. I want to repair identity theft and fix this.",
+   "true": "Received a loan you didn't apply for",
+   "pred": "Received a loan you didn't apply for",
+   "confidence": 0.2614,
+   "gap": 0.0342,
+   "support_pred_in_train": 17,
+   "top3": [
+    {
+     "label": "Received a loan you didn't apply for",
+     "probability": 0.2614
+    },
+    {
+     "label": "Can't contact lender or servicer",
+     "probability": 0.2272
+    },
+    {
+     "label": "Struggling to pay your loan",
+     "probability": 0.1017
+    }
+   ],
+   "priority": 0.001900714840612605
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "10672750",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "FL",
+   "has_narrative": true,
+   "narrative_chars": 1598,
+   "narrative": "Had a background check pulled through Trans Union for a XXXX XXXX XXXX XXXX position. Received a copy from the county. There is an inquiry on it which says : \" XX/XX/year> XXXX XXXX XXXX XXXX XXXX XXXX '' When I called Trans Union, I was told that I had applied for a job with the XXXX of XXXXXXXX XXXX  and they had checked my credit- which is absurd because I live in XXXX and am retired and have NO interest in this, I do not plan to work for or even visit XXXX, nor have I authorized anyone to check my frozen and locked credit reports ( all three bureaus ). \n\nThen the Trans Union rep said \" well maybe they offered you a job ''. I said no, this is absolutely the FIRST I have heard of this, I have not seen any job offer, I have not applied for *any* job offer, I don't have an account with them and I don't owe them any money - I have had ZERO interaction with XXXX, and where/how did they get my SSN? \n\nTrans Union rep could not or would not tell me who had made this inquiry and suggested that I call the city of XXXX and ask them - good luck- he didn't know what the XXXX code was either. \n\nThen he started babbling about how anyone I have had financial dealings with can pull my credit. I said no, I was a XXXX XXXX  for over 20 years and I KNOW how this stuff works. I have no prior or current business relationship with the city of XXXX, period, not even a parking ticket, absolutely nothing. \n\nTrans Union needs to give me a proper explanation of this, and it seems they can't be bothered to comply with the well stated legal rules and regulations regarding accurate credit reporting.",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8034,
+   "gap": 0.6623,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.8034
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.1411
+    },
+    {
+     "label": "Incorrect information on credit report",
+     "probability": 0.0097
+    }
+   ],
+   "priority": 0.001915463357555769
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "2225739",
+   "product": "Credit card",
+   "sub_product": "UNKNOWN",
+   "company": "BARCLAYS BANK DELAWARE",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 738,
+   "narrative": "I have a credit card with Barclay Bank US. They will not agree to reduce the overall interest rate on the card and refuse to agree to partner with XXXX on a debt management program for me. They refuse on the basis that a very small balance of the total money owed is on a reduced interest rate although greater than XXXX % of the money owed is at a interest rate of greater than XXXX % on an annualized basis. When I try to call customer service to discuss the issue my call goes into a call center where I 'm told there is no one there who has the authority to negotiate with me. I then have asked how can I talk to someone who can, and I 'm told that no one knows. The amount total amount owed at this time is approximately {$21000.00}.",
+   "true": "Forbearance / Workout plans",
+   "pred": "Forbearance / Workout plans",
+   "confidence": 0.2713,
+   "gap": 0.1297,
+   "support_pred_in_train": 6,
+   "top3": [
+    {
+     "label": "Forbearance / Workout plans",
+     "probability": 0.2713
+    },
+    {
+     "label": "Billing disputes",
+     "probability": 0.1417
+    },
+    {
+     "label": "Late fee",
+     "probability": 0.1262
+    }
+   ],
+   "priority": 0.0022035992249710423
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "18445346",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Installment loan",
+   "company": "SOFI TECHNOLOGIES, INC.",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 733,
+   "narrative": "SoFi sent a {$20000.00} ACH transfer on XX/XX/XXXX to a XXXX account that was closed. Closed acts can't accept ACH transfers and must be returned to them ( XXXX ). Nearly XXXX weeks later, funds have not been returned and SoFi refuses to provide a trace detail or provisional credit. This exceeds ACH settlement timelines. I have expressed this to Sofi and they keep telling me it's all on XXXX but XXXX said they would be able to possibly help if I had the tracer number but SoFi refuses to give me any info. The act at XXXX was closed before the loan was funded but SoFi went and sent funds anyway. I just keep getting the run around from people who can't answer any of my questions. Thanks for any help you may be able to provide.",
+   "true": "Getting the loan",
+   "pred": "Getting the loan",
+   "confidence": 0.4378,
+   "gap": 0.0913,
+   "support_pred_in_train": 44,
+   "top3": [
+    {
+     "label": "Getting the loan",
+     "probability": 0.4378
+    },
+    {
+     "label": "Charged fees or interest you didn't expect",
+     "probability": 0.3464
+    },
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "probability": 0.0433
+    }
+   ],
+   "priority": 0.0023177280521590182
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "18497116",
+   "product": "Debt or credit management",
+   "sub_product": "Credit repair services",
+   "company": "Cordoba Legal Group, PLLC.",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 1726,
+   "narrative": "Company Name : Cordoba Legal Group Type of Product/Service : Credit Repair / Credit Services Issue Category : Credit repair services/ Misrepresentation / Fees for services not performed Complaint Description : I have been enrolled with Cordoba Legal Group for credit repair services for nearly two ( 2 ) years. During this entire period, I have paid ongoing fees with the expectation that legitimate disputes, negotiations, and corrective actions would be performed on my behalf.\n\nDespite the length of enrollment and continued payment, there has been no measurable improvement to my credit profile. No negotiated settlements, deletions, or material corrections have occurred. In fact, my credit score has declined during my time as a client.\n\nCordoba Legal Group has failed to provide documentation demonstrating meaningful performance of the services promised. I have not been provided evidence of : Successful disputes or outcomes Negotiations with creditors Pay-for-delete attempts Settlements or account resolutions I have formally requested documentation of all actions taken on my behalf, including dispute records, creditor communications, outcomes, and an itemized accounting of fees paid. As of this complaint, adequate documentation has not been produced.\n\nBased on these facts, I believe Cordoba Legal Group may be in violation of the Credit Repair Organizations Act ( 15 U.S.C. 1679 ), including but not limited to : Charging for services not meaningfully performed Misrepresenting the nature or effectiveness of services Continuing billing without demonstrable results I am requesting regulatory review, assistance in obtaining documentation, and appropriate relief, including a refund for services not rendered.",
+   "true": "Didn't provide services promised",
+   "pred": "Didn't provide services promised",
+   "confidence": 0.5028,
+   "gap": 0.2243,
+   "support_pred_in_train": 27,
+   "top3": [
+    {
+     "label": "Didn't provide services promised",
+     "probability": 0.5028
+    },
+    {
+     "label": "Confusing or missing disclosures",
+     "probability": 0.2785
+    },
+    {
+     "label": "Problem with customer service",
+     "probability": 0.0805
+    }
+   ],
+   "priority": 0.002362209609886534
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "7939070",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Personal line of credit",
+   "company": "Tally Technologies",
+   "state": "VA",
+   "has_narrative": true,
+   "narrative_chars": 818,
+   "narrative": "I included this line of credit in a XXXX XXXX bankruptcy in the state of Virginia. I filed in XXXX of XXXX and received my discharge in XXXX of XXXX. This account was verified included and Tally would not update my credit report in a timely manner. I emailed Tally approximately 9 times before I received a timely response to update their information on my XXXX report. Tally finally updated my report to reflect the account as discharged through the bankruptcy and still to this day sends me constant payment due date reminders and past due amounts for this account via mobile push notifications. I can not close the mobile account with a balance due. This is against FCRA requirements as this is considered contacting me in attempts to collect a debt thats been effectively discharged through a XXXX XXXX bankruptcy.",
+   "true": "Problem with the payoff process at the end of the loan",
+   "pred": "Problem with the payoff process at the end of the loan",
+   "confidence": 0.2197,
+   "gap": 0.0049,
+   "support_pred_in_train": 56,
+   "top3": [
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "probability": 0.2197
+    },
+    {
+     "label": "Struggling to pay your loan",
+     "probability": 0.2148
+    },
+    {
+     "label": "Problem with additional add-on products or services",
+     "probability": 0.1609
+    }
+   ],
+   "priority": 0.002544140345215995
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "3256585",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Experian Information Solutions Inc.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 488,
+   "narrative": "Section 392.101 of the Texas Finance Code prohibits a third-party debt collector or credit bureau from engaging in debt collection in Texas unless the third-party debt collector or credit bureau has obtained a surety bond and filed a copy of the bond with the Office of the Secretary of State. This company is not registered in the state of Texas and is not a valid company. They have sent unverified information regarding my file. This is a violation of the FCRA. I demand it be deleted.",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.9563,
+   "gap": 0.9434,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.9563
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.0128
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0085
+    }
+   ],
+   "priority": 0.0025597847552312203
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "10550977",
+   "product": "Debt collection",
+   "sub_product": "Credit card debt",
+   "company": "Resurgent Capital Services L.P.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 1150,
+   "narrative": "XXXX XXXX XXXX Lawn XXXX XXXX XXXX XXXX, Texas XXXX XX/XX/year> Subject : Request for Copy of Form 1099-C Dear LVNV Funding LLC I hope this message finds you well. I am writing to request a copy of the IRS Form 1099-C for the cancellation of debt related to the charge-off/collection account under my name, reported to the credit bureaus. \n\nI have noticed this account reflected on my credit report, and I would like to have all necessary documentation, including the Form 1099-C, which should reflect the cancellation of the debt. If this form has already been issued, kindly forward a copy to me at your earliest convenience. If it has not yet been filed, please provide a timeline for when I can expect to receive it. \n\nHere are my details for reference : Full Name : XXXX XXXX Account Number : XXXX Social Security XXXX Date of Charge-Off/Collection : XX/XX/year> I would appreciate your prompt attention to this matter and look forward to receiving the requested document as soon as possible. Please feel free to contact me if further information is required to process my request. \nThank you for your time and assistance. \n\nSincerely, XXXX XXXX",
+   "true": "Electronic communications",
+   "pred": "Electronic communications",
+   "confidence": 0.5381,
+   "gap": 0.3882,
+   "support_pred_in_train": 72,
+   "top3": [
+    {
+     "label": "Electronic communications",
+     "probability": 0.5381
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.1499
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.1149
+    }
+   ],
+   "priority": 0.0026326200787472054
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "7175869",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit repair services",
+   "company": "Credit Sage LLC",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 420,
+   "narrative": "Charging illegal advance fees for credit repair services, Misleading consumers about the costs of their services, Failed to disclose limits on money-back guarantee, Misleading consumers about the benefits of their credit repair services. They are also using a 3rd party company to warm transfer calls thinking they were calling to rent a home or get a personal loan. The company also is paying employees under the table.",
+   "true": "Confusing or misleading advertising or marketing",
+   "pred": "Confusing or misleading advertising or marketing",
+   "confidence": 0.3085,
+   "gap": 0.1151,
+   "support_pred_in_train": 26,
+   "top3": [
+    {
+     "label": "Confusing or misleading advertising or marketing",
+     "probability": 0.3085
+    },
+    {
+     "label": "Problem with customer service",
+     "probability": 0.1934
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.1757
+    }
+   ],
+   "priority": 0.002847490237772976
+  },
+  {
+   "kind": "tail_tiny_support_correct",
+   "complaint_id": "13601794",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 489,
+   "narrative": "I dispute on XX/XX/XXXX to have the dept deleted and transunion representative made a mistake and they told me she coded it wrong and that nobody responded and this is causing me to not be able to get housing the I applied for some apartments in 2023 and I was denied they have as if I lived there and left with an outstanding balance tranunion was supposed to dispute this and it was done incorrectly they admitted it was a XXXX on transunion I need this deleted original is peaks landing",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.5473,
+   "gap": 0.1625,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.5473
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.3848
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0173
+    }
+   ],
+   "priority": 0.0029933070080935265
+  }
+ ],
+ "no_narrative_or_short_correct": [
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "4491799",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Mobile or digital wallet",
+   "company": "Paypal Holdings, Inc",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Managing, opening, or closing your mobile wallet account",
+   "pred": "Managing, opening, or closing your mobile wallet account",
+   "confidence": 0.8791,
+   "gap": 0.8432,
+   "support_pred_in_train": 86,
+   "top3": [
+    {
+     "label": "Managing, opening, or closing your mobile wallet account",
+     "probability": 0.8791
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.0359
+    },
+    {
+     "label": "Unauthorized transactions or other transaction problem",
+     "probability": 0.0299
+    }
+   ],
+   "priority": 5.065773482915148e-05
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "20425106",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "AL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2098,
+   "gap": 0.0158,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2098
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.194
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1846
+    }
+   ],
+   "priority": 6.045411790767119e-05
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "11103507",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2367,
+   "gap": 0.0351,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2367
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2016
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.17
+    }
+   ],
+   "priority": 0.00018413713382636754
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "12526357",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2179,
+   "gap": 0.0102,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2179
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2077
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2012
+    }
+   ],
+   "priority": 0.00038121761279341637
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "12174889",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2452,
+   "gap": 0.0068,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2452
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2384
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1917
+    }
+   ],
+   "priority": 0.0004964057130087962
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "12148443",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "LA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2303,
+   "gap": 0.0254,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2303
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2048
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1976
+    }
+   ],
+   "priority": 0.000596857411935936
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "11895757",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2323,
+   "gap": 0.0126,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2323
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2197
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2083
+    }
+   ],
+   "priority": 0.0006901990390678625
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "22111539",
+   "product": "Debt collection",
+   "sub_product": "I do not know",
+   "company": "Nelnet, Inc.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Took or threatened to take negative or legal action",
+   "pred": "Took or threatened to take negative or legal action",
+   "confidence": 0.2454,
+   "gap": 0.0679,
+   "support_pred_in_train": 909,
+   "top3": [
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.2454
+    },
+    {
+     "label": "Written notification about debt",
+     "probability": 0.1774
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.1216
+    }
+   ],
+   "priority": 0.0007317115262823748
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "10749491",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2452,
+   "gap": 0.0502,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2452
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1951
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1873
+    }
+   ],
+   "priority": 0.0011292035161801772
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "2848860",
+   "product": "Debt collection",
+   "sub_product": "I do not know",
+   "company": "AMCOL Systems, Inc.",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Written notification about debt",
+   "pred": "Written notification about debt",
+   "confidence": 0.3604,
+   "gap": 0.1363,
+   "support_pred_in_train": 1750,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "probability": 0.3604
+    },
+    {
+     "label": "Disclosure verification of debt",
+     "probability": 0.2241
+    },
+    {
+     "label": "Cont'd attempts collect debt not owed",
+     "probability": 0.1014
+    }
+   ],
+   "priority": 0.0011544961192992975
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "8509116",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2846,
+   "gap": 0.1047,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2846
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1799
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1491
+    }
+   ],
+   "priority": 0.0014634621594473707
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "22057464",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2272,
+   "gap": 0.0043,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2272
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2228
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1643
+    }
+   ],
+   "priority": 0.001504744627578658
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "17412729",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.237,
+   "gap": 0.0097,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.237
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2273
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2097
+    }
+   ],
+   "priority": 0.0018565451655987442
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "23194185",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2105,
+   "gap": 0.0011,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2105
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.2094
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.175
+    }
+   ],
+   "priority": 0.0018659590877190269
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "9224511",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "CA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2617,
+   "gap": 0.0693,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2617
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1923
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1919
+    }
+   ],
+   "priority": 0.001900017740337323
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "10140756",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "UT",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2348,
+   "gap": 0.0422,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2348
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1926
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1757
+    }
+   ],
+   "priority": 0.0019124874026690275
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "20053618",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "MS",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.3349,
+   "gap": 0.0879,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.3349
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.247
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.164
+    }
+   ],
+   "priority": 0.0022974251087629627
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "16397566",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2559,
+   "gap": 0.0326,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2559
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2233
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2087
+    }
+   ],
+   "priority": 0.002447284519141446
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "14082179",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2508,
+   "gap": 0.0516,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2508
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1991
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1874
+    }
+   ],
+   "priority": 0.0025020310925448763
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "9644843",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2569,
+   "gap": 0.054,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2569
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2029
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1744
+    }
+   ],
+   "priority": 0.002594954389028903
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "13712107",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "IL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2234,
+   "gap": 0.0333,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2234
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1901
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1783
+    }
+   ],
+   "priority": 0.0026043582626749107
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "15197729",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "MO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2017,
+   "gap": 0.0192,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2017
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.1825
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1741
+    }
+   ],
+   "priority": 0.00271259003655111
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "2907941",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.3251,
+   "gap": 0.0943,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.3251
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.2308
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.1077
+    }
+   ],
+   "priority": 0.0027762533575448334
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "14854203",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2846,
+   "gap": 0.0581,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2846
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2265
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2125
+    }
+   ],
+   "priority": 0.0027790920783832274
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "23614865",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2747,
+   "gap": 0.0335,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2747
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2412
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1914
+    }
+   ],
+   "priority": 0.0031553604652376777
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "21098053",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "KY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.2788,
+   "gap": 0.0791,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2788
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1997
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.195
+    }
+   ],
+   "priority": 0.0031557437366669383
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "18286725",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2509,
+   "gap": 0.0239,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2509
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.227
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2219
+    }
+   ],
+   "priority": 0.00327317984572284
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "18026176",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "AL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2198,
+   "gap": 0.0306,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2198
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1892
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1655
+    }
+   ],
+   "priority": 0.003522476798144991
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "22379413",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Incorrect information on your report",
+   "confidence": 0.2412,
+   "gap": 0.036,
+   "support_pred_in_train": 19558,
+   "top3": [
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.2412
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.2052
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.1823
+    }
+   ],
+   "priority": 0.0037928380643295068
+  },
+  {
+   "kind": "no_narrative_or_short_correct",
+   "complaint_id": "15530046",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "VA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Improper use of your report",
+   "pred": "Improper use of your report",
+   "confidence": 0.2234,
+   "gap": 0.0407,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.2234
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1828
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1772
+    }
+   ],
+   "priority": 0.0037986670054532823
+  }
+ ],
+ "high_conf_wrong": [
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "14410312",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "CA",
+   "has_narrative": true,
+   "narrative_chars": 899,
+   "narrative": "In accordance with the Fair Credit Reporting act. The List of accounts below has violated my federally protected consumer rights to privacy and confidentiality under 15 USC 1681.\n\n15 U.S.C 1681 section 602 A. States I have the right to privacy.\n\n15 U.S.C 1681 Section 604 A Section 2 : It also states a consumer reporting agency can not furnish a account without my written instructions 15 U.S.C 1681c. ( a ) ( 5 ) Section States : no consumer reporting agency may make any consumer report containing any of the following items of information Any other adverse item of information, other than records of convictions of crimes which antedates the report by more than seven years.\n\n15 U.S.C. 1681s-2 ( A ) ( 1 ) A person shall not furnish any information relating to a consumer to any consumer reporting agency if the person knows or has reasonable cause to believe that the information is inaccurate.",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.6841,
+   "gap": 0.5894,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.6841
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.0947
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.0929
+    }
+   ],
+   "priority": 8.348840770056043e-06
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "23636816",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "Experian Information Solutions Inc.",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Written notification about debt",
+   "confidence": 0.6023,
+   "gap": 0.3673,
+   "support_pred_in_train": 1750,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "probability": 0.6023
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.235
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.0497
+    }
+   ],
+   "priority": 0.0005536299742151529
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "13179468",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "UNKNOWN",
+   "has_narrative": true,
+   "narrative_chars": 77,
+   "narrative": "Drivers license stolen and multitude of phone accounts created under my name.",
+   "true": "Identity theft protection or other monitoring services",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.9319,
+   "gap": 0.8874,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.9319
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.0444
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0067
+    }
+   ],
+   "priority": 0.00064557391487019
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "12799238",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "MI",
+   "has_narrative": true,
+   "narrative_chars": 899,
+   "narrative": "In accordance with the Fair Credit Reporting act. The List of accounts below has violated my federally protected consumer rights to privacy and confidentiality under 15 USC 1681.\n\n15 U.S.C 1681 section 602 A. States I have the right to privacy.\n\n15 U.S.C 1681 Section 604 A Section 2 : It also states a consumer reporting agency can not furnish a account without my written instructions 15 U.S.C 1681c. ( a ) ( 5 ) Section States : no consumer reporting agency may make any consumer report containing any of the following items of information Any other adverse item of information, other than records of convictions of crimes which antedates the report by more than seven years.\n\n15 U.S.C. 1681s-2 ( A ) ( 1 ) A person shall not furnish any information relating to a consumer to any consumer reporting agency if the person knows or has reasonable cause to believe that the information is inaccurate.",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.7301,
+   "gap": 0.6353,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.7301
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.0948
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.0561
+    }
+   ],
+   "priority": 0.0007126907557539752
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "3251095",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Experian Information Solutions Inc.",
+   "state": "CO",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.7995,
+   "gap": 0.6753,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.7995
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.1242
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0198
+    }
+   ],
+   "priority": 0.0007264868753935616
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "18907344",
+   "product": "Vehicle loan or lease",
+   "sub_product": "Loan",
+   "company": "FORD MOTOR CREDIT CO.",
+   "state": "NV",
+   "has_narrative": true,
+   "narrative_chars": 2234,
+   "narrative": "I am submitting this complaint regarding an auto loan that was funded after I attempted to withdraw authorization prior to funding. \n\nOn Monday, XX/XX/XXXX, while the loan was not yet funded, I contacted the dealership, XXXX XXXX, and XXXX XXXX XXXX to communicate that I wished to withdraw authorization to proceed with funding of the transaction. \n\nDuring these communications, I was advised that the matter would need to be handled through the dealership. I clearly communicated to the dealership that I did not wish to proceed with funding. Rather than addressing my withdrawal of authorization, the dealership focused discussions on vehicle repairs and continued the transaction. \n\nBefore any reliability issues arose and before I sought to withdraw from the transaction, I invested significant funds in non-essential, enjoyment-based vehicle modifications. These modifications were made during a period when I fully intended to keep, use, and enjoy the vehicle, and they reflect my good-faith reliance on the transaction proceeding normally at that time. \n\nMy later decision to withdraw authorization occurred only after subsequent concerns arose regarding reliability and financial feasibility. \n\nMy subsequent decision to withdraw authorization was based on legitimate concerns regarding reliability and financial feasibility. This was my second vehicle in less than two months, and as a college student, I can not reasonably afford a vehicle that may require extended periods in the shop. Given issues experienced with my prior vehicle, it was reasonable for me to hesitate to proceed once reliability concerns arose. \n\nDespite my attempt to withdraw authorization prior to funding and my efforts to resolve this directly through the dealership, XXXX XXXX, and XXXX XXXX XXXX, the loan was subsequently funded. \n\nI am disputing the funding process and authorization timeline and am requesting that XXXX XXXX or XXXX XXXX review call records, internal notes, and dealership communications to determine why funding proceeded after I attempted to withdraw authorization prior to funding. \n\nXXXX XXXX XXXX has my case file with repeated attempts to get in contact with dealer, what they said, and lack of ability to get in touch.",
+   "true": "Problems at the end of the loan or lease",
+   "pred": "Getting a loan or lease",
+   "confidence": 0.747,
+   "gap": 0.6754,
+   "support_pred_in_train": 139,
+   "top3": [
+    {
+     "label": "Getting a loan or lease",
+     "probability": 0.747
+    },
+    {
+     "label": "Problems at the end of the loan or lease",
+     "probability": 0.0715
+    },
+    {
+     "label": "Struggling to pay your loan",
+     "probability": 0.0682
+    }
+   ],
+   "priority": 0.0008441523967137599
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "21030525",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Experian Information Solutions Inc.",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Identity theft protection or other monitoring services",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8563,
+   "gap": 0.802,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.8563
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.0543
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0278
+    }
+   ],
+   "priority": 0.0008611165320909775
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "20435060",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Experian Information Solutions Inc.",
+   "state": "NJ",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.8902,
+   "gap": 0.8418,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.8902
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.0483
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0224
+    }
+   ],
+   "priority": 0.001037395849955991
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "3478049",
+   "product": "Credit card",
+   "sub_product": "General-purpose prepaid card",
+   "company": "AMERICAN EXPRESS COMPANY",
+   "state": "SC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a purchase or transfer",
+   "pred": "Trouble using the card",
+   "confidence": 0.6153,
+   "gap": 0.3976,
+   "support_pred_in_train": 137,
+   "top3": [
+    {
+     "label": "Trouble using the card",
+     "probability": 0.6153
+    },
+    {
+     "label": "Problem with a purchase or transfer",
+     "probability": 0.2177
+    },
+    {
+     "label": "Problem getting a card or closing an account",
+     "probability": 0.0756
+    }
+   ],
+   "priority": 0.0010457702063759733
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "15831780",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "OH",
+   "has_narrative": true,
+   "narrative_chars": 899,
+   "narrative": "In accordance with the Fair Credit Reporting act. The List of accounts below has violated my federally protected consumer rights to privacy and confidentiality under 15 USC 1681.\n\n15 U.S.C 1681 section 602 A. States I have the right to privacy.\n\n15 U.S.C 1681 Section 604 A Section 2 : It also states a consumer reporting agency can not furnish a account without my written instructions 15 U.S.C 1681c. ( a ) ( 5 ) Section States : no consumer reporting agency may make any consumer report containing any of the following items of information Any other adverse item of information, other than records of convictions of crimes which antedates the report by more than seven years.\n\n15 U.S.C. 1681s-2 ( A ) ( 1 ) A person shall not furnish any information relating to a consumer to any consumer reporting agency if the person knows or has reasonable cause to believe that the information is inaccurate.",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.6462,
+   "gap": 0.5312,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.6462
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.115
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.0974
+    }
+   ],
+   "priority": 0.0010645703862574019
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "13269665",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "TX",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Written notification about debt",
+   "confidence": 0.6523,
+   "gap": 0.4611,
+   "support_pred_in_train": 1750,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "probability": 0.6523
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.1913
+    },
+    {
+     "label": "False statements or representation",
+     "probability": 0.06
+    }
+   ],
+   "priority": 0.001138734886051651
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "10238346",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Mobile or digital wallet",
+   "company": "Block, Inc.",
+   "state": "MS",
+   "has_narrative": true,
+   "narrative_chars": 1649,
+   "narrative": "On XX/XX/year> I used XXXX XXXX  CashApp to send my friend in XXXX  {$150.00} as reimbursement for my share of the hotel room for a trip. The CashApp customer service sent me an email a day later expressing that they were closing my account due to violation of terms of service. They then took the money I sent from my friend 's account but did not return it to my account. I have reached out to them via email, online support, and phone call. No one has been able to provide any insight to where my money is. This is the last communication I got from their customer service team. \n\" XXXX XXXX, Thank you for your patience here. Based on the information you provided, it appears that you have engaged in a transaction ( s ) that violates our General Terms of Service.\n\nWhile we value you as a Cash App customer, we must hold the funds associated with the prohibited activity in order to comply with XXXX laws regarding economic sanctions. We apologize for any inconvenience this decision may cause. This decision is final.\n\nAdditionally, we must deactivate your account.\n\nTo cash out to your linked bank account or debit card : Tap the Banking tab on your Cash App home screen Press Cash Out Choose an amount and select your deposit speed Confirm with your PIN or Touch ID For more information about cash outs, visit our Support Center. \nWe apologize for any inconvenience this decision may cause. \nThank you, XXXX Cash App Compliance '' Since receiving this message, I have attempted to get a resolution 9 times, each time, I've been given vague answers or no response at all. When I call, I get hung up on when they realize the reason for my call.",
+   "true": "Trouble accessing funds in your mobile or digital wallet",
+   "pred": "Unauthorized transactions or other transaction problem",
+   "confidence": 0.6234,
+   "gap": 0.4553,
+   "support_pred_in_train": 140,
+   "top3": [
+    {
+     "label": "Unauthorized transactions or other transaction problem",
+     "probability": 0.6234
+    },
+    {
+     "label": "Trouble accessing funds in your mobile or digital wallet",
+     "probability": 0.1682
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.0992
+    }
+   ],
+   "priority": 0.0012750549558090407
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "13440804",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Domestic (US) money transfer",
+   "company": "Block, Inc.",
+   "state": "TX",
+   "has_narrative": true,
+   "narrative_chars": 295,
+   "narrative": "Fraud Transaction happened XX/XX/year>. Taken by XXXX XXXX In the amount of {$900.00} Reached out to cashapp for months and was told there was nothing they could do for me. \n\nDisputed it for months until cashapp restricted my account because I complained and tried to dispute this so many times.",
+   "true": "Fraud or scam",
+   "pred": "Other transaction problem",
+   "confidence": 0.7892,
+   "gap": 0.6469,
+   "support_pred_in_train": 442,
+   "top3": [
+    {
+     "label": "Other transaction problem",
+     "probability": 0.7892
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.1424
+    },
+    {
+     "label": "Money was not available when promised",
+     "probability": 0.029
+    }
+   ],
+   "priority": 0.0012847472083845624
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "6669951",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Affirm Holdings, Inc",
+   "state": "OH",
+   "has_narrative": true,
+   "narrative_chars": 47,
+   "narrative": "did not have premission to use my personal info",
+   "true": "Improper use of your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.776,
+   "gap": 0.6108,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.776
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.1652
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.0133
+    }
+   ],
+   "priority": 0.001452157007445165
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "1253674",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "UNKNOWN",
+   "company": "Experian Information Solutions Inc.",
+   "state": "FL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on credit report",
+   "pred": "Improper use of my credit report",
+   "confidence": 0.7971,
+   "gap": 0.7137,
+   "support_pred_in_train": 40,
+   "top3": [
+    {
+     "label": "Improper use of my credit report",
+     "probability": 0.7971
+    },
+    {
+     "label": "Credit reporting company's investigation",
+     "probability": 0.0833
+    },
+    {
+     "label": "Incorrect information on credit report",
+     "probability": 0.067
+    }
+   ],
+   "priority": 0.0015453400968571396
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "18105863",
+   "product": "Debt collection",
+   "sub_product": "Other debt",
+   "company": "EQUIFAX, INC.",
+   "state": "PA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Written notification about debt",
+   "confidence": 0.6093,
+   "gap": 0.3427,
+   "support_pred_in_train": 1750,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "probability": 0.6093
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.2666
+    },
+    {
+     "label": "Took or threatened to take negative or legal action",
+     "probability": 0.0329
+    }
+   ],
+   "priority": 0.0017615115194472564
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "2560039",
+   "product": "Debt collection",
+   "sub_product": "Medical debt",
+   "company": "Associated Credit Services, Inc.",
+   "state": "NY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Attempts to collect debt not owed",
+   "pred": "Written notification about debt",
+   "confidence": 0.6427,
+   "gap": 0.5188,
+   "support_pred_in_train": 1750,
+   "top3": [
+    {
+     "label": "Written notification about debt",
+     "probability": 0.6427
+    },
+    {
+     "label": "Attempts to collect debt not owed",
+     "probability": 0.1238
+    },
+    {
+     "label": "Communication tactics",
+     "probability": 0.0813
+    }
+   ],
+   "priority": 0.0017720518739646751
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "8578941",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "KY",
+   "has_narrative": true,
+   "narrative_chars": 2727,
+   "narrative": "Since the XXXX in XXXX of XXXX XXXX I have been bombarded on my credit report with inquiries numerous even in his last year I don't know what's going on but I've tried to pull my credit report I did have a freeze on it and a credit lock and yet I was notified again yesterday through a company of law firm that my medical has been breached through anthem XXXX XXXXXXXX XXXX XXXXXXXX XXXX and I'm just beside myself on where to start or how to handle any of this they are coming in from different inquiries from anywhere from mortgages XXXX XXXX anywhere from credit cards Bank inquiries you name it XXXX numerous I mean hundreds of inquiries this has dropped my credit score from the XXXX 4 years ago down to a XXXX I do know. That the IRS contact me that someone has filed XXXX taxes on me I went for a refund on my stimulus I can not get it because I have to prove my identity and wait a minute they took my identity now I have to fight to get it back this is really ridiculous on a woman that lives on a XXXX XXXX XXXX insurance check so please tell me what to do I'm ready to move forward on this I will try and pull my credit reports and have all this information so I can send screenshots I do not know please contact me on how to do this there's also I have had thousands upon thousands of fake profiles on me through XXXX XXXX XXXX XXXX XXXXXXXX this is XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXnd I'm done with it with the fake letters and everything coming from a fake XXXX XXXX XXXX XXXX XXXX I think you look his name uXXXX XXXX XXXX I have been evicted from my apartment due to being XXXX XXXX XXXX and not being able to get my XXXX till late I owe XXXX XXXX because I had to move from my state to another state my XXXX did not pick up properly so now after XXXXXXXX XXXX XXXX I owe XXXX XXXX XXXX XXXX I don't know what to do can not find the lawyer to take this I'm sorry but I don't have the money to pay out every month for a walk on my credit or freeze I think this is ridiculous for the poor people XXXX is where it all started at I couldn't even File a proper claim against XXXX due to being XXXX and they only wanted to pay for XXXX hours {$15.00} an hour this has been going on for almost 5 years they have shut down my XXXX XXXX XXXX account now they have got my credit union account which had been open for 42 years. So you seen it's not just one instead of one thing it's been a variety of things from the social media internet to XXXX to XXXX to XXXX you name it I have seen money moved like you would not believe behind the scenes trying to drag me in on these scams I won't do it please lead a XXXX XXXX XXXX XXXX with a woman on what to do thank you very much looking forward to hearing from you.",
+   "true": "Credit monitoring or identity theft protection services",
+   "pred": "Problem with fraud alerts or security freezes",
+   "confidence": 0.7297,
+   "gap": 0.6044,
+   "support_pred_in_train": 289,
+   "top3": [
+    {
+     "label": "Problem with fraud alerts or security freezes",
+     "probability": 0.7297
+    },
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.1252
+    },
+    {
+     "label": "Unable to get your credit report or credit score",
+     "probability": 0.0481
+    }
+   ],
+   "priority": 0.001856537976304029
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "16900499",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "Block, Inc.",
+   "state": "GA",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a company's investigation into an existing issue",
+   "pred": "Identity theft protection or other monitoring services",
+   "confidence": 0.9117,
+   "gap": 0.8645,
+   "support_pred_in_train": 22,
+   "top3": [
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.9117
+    },
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.0472
+    },
+    {
+     "label": "Improper use of my credit report",
+     "probability": 0.0079
+    }
+   ],
+   "priority": 0.0019720991663219056
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "8804680",
+   "product": "Vehicle loan or lease",
+   "sub_product": "Loan",
+   "company": "Westlake Services, LLC",
+   "state": "AL",
+   "has_narrative": true,
+   "narrative_chars": 4658,
+   "narrative": "I have requested all payments made to the original creditor US Auto Sales with dates and amounts as well as how my payments were applied to my loan. Westlake Portfolio has yet to provide me with that, they only have a record of the payments made to them since XXXX of XXXX, the vehicle was purchased from US Auto Sales XX/XX/XXXX. Please see the attached proof. Us Auto was/is being sued by the CFPB due to misconduct and I believe I was a victim of this practice. \n\nCFPB Sues XXXX Servicing for Illegally Disabling Vehicles and for Improper Double-Billing Practices XXXX XXXX XXXX XXXX remotely activated devices that prevented cars from starting, even when borrowers were not in default XX/XX/XXXX SHARE & PRINT WASHINGTON, D.C. Today XXXX the Consumer Financial Protection Bureau ( CFPB ) filed a lawsuit in federal court against auto-loan servicer USASF Servicing ( USASF ) for a host of illegal practices that harmed individuals with auto loans. These practices include wrongfully disabling borrowers vehicles, improperly repossessing vehicles, double-billing borrowers for insurance premiums, and failing to return millions of dollars in refunds to consumers. The CFPB is seeking to obtain redress for consumers and civil money penalties and stop any future violations. \n\nThe CFPB is suing USASF for a range of misconduct, including illegally activating devices that prevented borrowers from starting their cars, said CFPB XXXX XXXX XXXX. Given the rising cost of cars during the pandemic and jump in auto loan debt across the country, the CFPB is working to root out illegal activity in this market. \n\nUSASF is an auto-loan servicer headquartered in XXXX, XXXX. USASF serviced auto loans that were originated by an affiliate, U.S. Auto Sales , Inc., which was a buy-here-pay-here auto dealer and lender with XXXX dealerships in the XXXX. USASF offered both Guaranteed Asset Protection and collateral-protection insurance, which are products that consumers can buy when they buy or lease a car. In XX/XX/XXXX, XXXX XXXX XXXX wound down most of its businesses. \n\nThe CFPB alleges that USASF : Illegally XXXX cars : Many auto lenders require that cars are installed with devices using GPS technology that allow the lender or servicer to prevent a borrower from starting a car. These devices are known as kill switches or starter interrupters. USASF incorrectly XXXX vehicles at least XXXX times and caused these devices to play warning tones in vehicles over XXXX times during periods when the consumer was not in default or was in communication with USASF about upcoming payments. USASF remotely XXXX vehicles at least XXXX times after explicitly promising consumers it would not do so. \nFailed to refund premiums to consumers : USASF offered consumers Guaranteed Asset Protection, which covers some of the difference ( or gap  ) between the amount a borrower owes on their auto loan and what the car insurance will pay if the vehicle is stolen, damaged, or totaled. When consumers paid off their loans early or USASF repossessed a car and charged off an account, consumers were entitled to refunds of any Guaranteed Asset Protection premiums paid in advance for periods where they would no longer have coverage. USASF failed to obtain millions of dollars in refunds from the Guaranteed Asset Protection XXXX. \nDouble-billed consumers and misapplied payments : When consumers were enrolled in collateral-protection coverage by a USASF affiliate, they were also charged for that same coverage by USASF. Approximately XXXX consumers were double-charged for the insurance each billing cycle, in some cases for over a year, costing consumers millions of dollars. USASF also wrongfully applied consumers extra loan payments first to late fees or collateral-protection insurance instead of accrued interest. This misapplication of payments caused consumers to pay over a XXXX  dollars in interest and fees that they would not have paid if USASF had correctly applied their payments. \nWrongfully repossessed vehicles : USASF illegally repossessed the vehicles of some consumers who never qualified for repossession or had taken action to stop the repossession. In some instances USASF sold the vehicles that it had wrongfully repossessed. \nAuto loans are the third-largest category of outstanding consumer debt, after mortgages and student loans. In recent years, the cost of vehicles has risen substantially, leading to increased borrowing. The CFPB has increased its monitoring of the auto lending market, and has taken action against auto finance companies for wrongful repossessions, poor credit reporting practices, and misrepresenting the cost of credit.",
+   "true": "Managing the loan or lease",
+   "pred": "Repossession",
+   "confidence": 0.7502,
+   "gap": 0.6623,
+   "support_pred_in_train": 97,
+   "top3": [
+    {
+     "label": "Repossession",
+     "probability": 0.7502
+    },
+    {
+     "label": "Getting a loan or lease",
+     "probability": 0.0879
+    },
+    {
+     "label": "Managing the loan or lease",
+     "probability": 0.082
+    }
+   ],
+   "priority": 0.002095094590214175
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "12771817",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "AZ",
+   "has_narrative": true,
+   "narrative_chars": 3996,
+   "narrative": "XXXXXXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXX/XX/year> Consumer Financial Protection Bureau ( CFPB ) XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX Subject : Formal Complaint Regarding Inaccurate Late Payment Reporting Dear CFPB Representative, I am writing to formally dispute an inaccurate late payment entry on my credit report, as allowed under the Fair Credit Reporting Act ( 15 U.S. Code 1681i ). This inaccurate reporting has negatively affected my credit profile, and I am requesting an immediate investigation into this matter. \nDetails of the Disputed Late Payment : Creditor Name : XXXX Account Number : # XXXX Date of Alleged Late Payment : XX/XX/year> I firmly believe this late payment is incorrect. Additionally, I am providing the following supporting evidence : Legal Basis for Dispute : Fair Credit Reporting Act ( FCRA ) - 15 U.S. Code 1681i I am exercising my right under this section to dispute inaccurate information reported on my credit file. The reported late payment does not accurately reflect my payment history, and I am requesting a formal investigation and correction.\n\nTruth in Lending Act ( TILA ) - 15 U.S. Code 1637 ( b ) Creditors must provide clear and accurate billing statements to consumers. If this late payment reporting does not align with the terms of my agreement, it constitutes an error that should be rectified immediately.\n\nObligations of Information Furnishers - 15 U.S. Code 1681s-2 Creditors and furnishers must ensure that the information reported to credit bureaus is accurate. If the creditor can not substantiate the late payment with verifiable documentation, they must remove it from my credit file.\n\nRequested Action : Conduct a thorough investigation into this dispute and provide a written response within 30 days as required by law.\n\nIf the late payment can not be verified, instruct the creditor to update my account status to \" Paid As Agreed, Never Late. '' Notify the credit reporting agencies ( Experian, XXXX, and XXXX ) to reflect the corrected information on my credit report. \nReference to PAANL ( Paid As Agreed Never Late ) : The terms of our agreement have always been adhered to, and the account in question should reflect a status of \" Paid As Agreed Never Late '' based on the timely payments made. It is imperative that my credit report accurately represents my financial responsibility and commitment to meeting payment obligations. \n\nI hereby request that you provide documented proof supporting the claim of late payments on this account. This proof should include specific details such as dates, amounts, and any relevant communication indicating that the payments were indeed late. In the absence of valid proof, I expect the credit reporting to be rectified promptly. \n\nIf, after a thorough investigation, you are unable to provide verifiable proof of late payments, I demand that the account be promptly updated to reflect its accurate status as \" Paid As Agreed Never Late. '' Per the FCRA, I request that you conduct a timely investigation and provide a written response within 30 days from the receipt of this dispute letter. \n\nFailure to adhere to this timeline will be considered a violation of the FCRA. Appreciate your prompt attention to this matter and expect a resolution that aligns with the legal obligations outlined by the FCRA. Your cooperation is crucial in maintaining the accuracy and fairness of my credit report. \nFailure to properly investigate and correct this inaccurate information will result in further actions, including a potential escalation to legal authorities for non-compliance with federal consumer protection laws. \nI have enclosed copies of all supporting documents related to this dispute. Please acknowledge receipt of this complaint and provide a written update on the investigation 's progress within the legally mandated timeframe. \nThank you for your time and immediate attention to this matter. I look forward to your prompt response. \nSincerely, XXXX XXXX XXXX",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing problem",
+   "confidence": 0.609,
+   "gap": 0.4876,
+   "support_pred_in_train": 4759,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.609
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1214
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.0949
+    }
+   ],
+   "priority": 0.0022947356995682844
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "15160951",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "Experian Information Solutions Inc.",
+   "state": "AL",
+   "has_narrative": true,
+   "narrative_chars": 1612,
+   "narrative": "This CFPB complaint has been filed to request pursuant to FCRA 605B ( 15. U. S. C.\n\n1681c2 ) that you, the Experian credit reporting agencys block the information appearing on my consumer credit report that is the result of identity theft, and fraud within four business days of you receiving this complaint. This fraudulent, inaccurateand false information consist of personal credit card accounts, auto loans, personal loansand open end unsecured consumer accounts as follows : ACCOUNTS XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX These accounts have resulted in several fraudulent hard inquiries and fraudulent collections appearing on my consumer FICO credit report. Ive attached a list of the hard inquiries in question as well as a copy of the consumer FICO credit report maintained by you which shows the said fraudulent items. I do not recognize these accounts, collections and hard inquiries as reported. The aforementioned accounts, collections and hard inquiries appearing on my consumer credit report maintained by you were not opened, made or initiated by me. \nAll of the said accounts, collections and hard inquiries are a result of identity theft, and fraud. I have attached a copy of the FTC identity theft criminal complaint case number XXXX, as proof from the US federal trade commission that all of the aforementioned, consumer credit accounts, collections and hard inquiries are in fact a result of identity, theft, and fraud.",
+   "true": "Incorrect information on your report",
+   "pred": "Credit monitoring or identity theft protection services",
+   "confidence": 0.6532,
+   "gap": 0.5286,
+   "support_pred_in_train": 220,
+   "top3": [
+    {
+     "label": "Credit monitoring or identity theft protection services",
+     "probability": 0.6532
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.1246
+    },
+    {
+     "label": "Improper use of your report",
+     "probability": 0.0907
+    }
+   ],
+   "priority": 0.0023914502236879187
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "7150575",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "NY",
+   "has_narrative": true,
+   "narrative_chars": 333,
+   "narrative": "In accordance with the Fair Credit Reporting act they violated my rights. \nPlease delete the following items : XXXX XXXX XXXX 15 U.S.C 1681 section 602 A. States I have the right to privacy.\n\n15 U.S.C 1681 Section 604 A Section 2 : It also states a consumer reporting agency can not furnish a account without my written instructions.",
+   "true": "Problem with a credit reporting company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.7641,
+   "gap": 0.6796,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.7641
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.0846
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0475
+    }
+   ],
+   "priority": 0.002456975455941368
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "5495819",
+   "product": "Credit card",
+   "sub_product": "General-purpose prepaid card",
+   "company": "Block, Inc.",
+   "state": "KY",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Problem with a purchase or transfer",
+   "pred": "Trouble using the card",
+   "confidence": 0.614,
+   "gap": 0.4562,
+   "support_pred_in_train": 137,
+   "top3": [
+    {
+     "label": "Trouble using the card",
+     "probability": 0.614
+    },
+    {
+     "label": "Problem with a purchase or transfer",
+     "probability": 0.1579
+    },
+    {
+     "label": "Problem getting a card or closing an account",
+     "probability": 0.1078
+    }
+   ],
+   "priority": 0.0026371173403200165
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "18310294",
+   "product": "Money transfer, virtual currency, or money service",
+   "sub_product": "Domestic (US) money transfer",
+   "company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+   "state": "NC",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Fraud or scam",
+   "pred": "Money was not available when promised",
+   "confidence": 0.6681,
+   "gap": 0.5653,
+   "support_pred_in_train": 120,
+   "top3": [
+    {
+     "label": "Money was not available when promised",
+     "probability": 0.6681
+    },
+    {
+     "label": "Fraud or scam",
+     "probability": 0.1028
+    },
+    {
+     "label": "Other transaction problem",
+     "probability": 0.102
+    }
+   ],
+   "priority": 0.002696805824060289
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "4107834",
+   "product": "Payday loan, title loan, personal loan, or advance loan",
+   "sub_product": "Payday loan",
+   "company": "LDF Holdings, LLC",
+   "state": "UNKNOWN",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Charged fees or interest you didn't expect",
+   "pred": "Can't contact lender or servicer",
+   "confidence": 0.7572,
+   "gap": 0.596,
+   "support_pred_in_train": 12,
+   "top3": [
+    {
+     "label": "Can't contact lender or servicer",
+     "probability": 0.7572
+    },
+    {
+     "label": "Charged fees or interest you didn't expect",
+     "probability": 0.1613
+    },
+    {
+     "label": "Problem with the payoff process at the end of the loan",
+     "probability": 0.0273
+    }
+   ],
+   "priority": 0.0027273899538742263
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "13054135",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "GA",
+   "has_narrative": true,
+   "narrative_chars": 899,
+   "narrative": "In accordance with the Fair Credit Reporting act. The List of accounts below has violated my federally protected consumer rights to privacy and confidentiality under 15 USC 1681.\n\n15 U.S.C 1681 section 602 A. States I have the right to privacy.\n\n15 U.S.C 1681 Section 604 A Section 2 : It also states a consumer reporting agency can not furnish a account without my written instructions 15 U.S.C 1681c. ( a ) ( 5 ) Section States : no consumer reporting agency may make any consumer report containing any of the following items of information Any other adverse item of information, other than records of convictions of crimes which antedates the report by more than seven years.\n\n15 U.S.C. 1681s-2 ( A ) ( 1 ) A person shall not furnish any information relating to a consumer to any consumer reporting agency if the person knows or has reasonable cause to believe that the information is inaccurate.",
+   "true": "Problem with a company's investigation into an existing problem",
+   "pred": "Improper use of your report",
+   "confidence": 0.7104,
+   "gap": 0.6143,
+   "support_pred_in_train": 9299,
+   "top3": [
+    {
+     "label": "Improper use of your report",
+     "probability": 0.7104
+    },
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.096
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.0913
+    }
+   ],
+   "priority": 0.0028362981679557198
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "3752661",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Credit reporting",
+   "company": "EQUIFAX, INC.",
+   "state": "NC",
+   "has_narrative": true,
+   "narrative_chars": 692,
+   "narrative": "I disputed a public record ( bankruptcy ) several times with Equifax. The investigation came back as verified through XXXX XXXX. I then submitted a dispute with XXXX XXXX and they said it could not be verified and was then deleted from their files. I sent proof of investigation that I received from XXXX XXXX and they have yet to delete the file from my report. I disputed again and it came back saying it was verified through court system. I wrote court system and they stated they do not verify they would have to go through XXXX XXXX. I received an investigation result from Equifax on XX/XX/2020 in the mail stating again it was verified through XXXX XXXX and still has not been deleted.",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a credit reporting company's investigation into an existing problem",
+   "confidence": 0.6057,
+   "gap": 0.4914,
+   "support_pred_in_train": 3264,
+   "top3": [
+    {
+     "label": "Problem with a credit reporting company's investigation into an existing problem",
+     "probability": 0.6057
+    },
+    {
+     "label": "Problem with a company's investigation into an existing problem",
+     "probability": 0.1144
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0978
+    }
+   ],
+   "priority": 0.002906006494311275
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "14365388",
+   "product": "Credit reporting or other personal consumer reports",
+   "sub_product": "Other personal consumer report",
+   "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+   "state": "AL",
+   "has_narrative": false,
+   "narrative_chars": 0,
+   "narrative": "",
+   "true": "Incorrect information on your report",
+   "pred": "Problem with a company's investigation into an existing issue",
+   "confidence": 0.9044,
+   "gap": 0.8436,
+   "support_pred_in_train": 71,
+   "top3": [
+    {
+     "label": "Problem with a company's investigation into an existing issue",
+     "probability": 0.9044
+    },
+    {
+     "label": "Identity theft protection or other monitoring services",
+     "probability": 0.0608
+    },
+    {
+     "label": "Incorrect information on your report",
+     "probability": 0.0127
+    }
+   ],
+   "priority": 0.0029818823635147096
+  },
+  {
+   "kind": "high_conf_wrong",
+   "complaint_id": "16259711",
+   "product": "Vehicle loan or lease",
+   "sub_product": "Lease",
+   "company": "HYUNDAI CAPITAL AMERICA",
+   "state": "NV",
+   "has_narrative": true,
+   "narrative_chars": 1572,
+   "narrative": "Our car was leased from Kia finance back in XX/XX/XXXX. At the signing of the lease, we paid all the registration and sale tax regarding this lease term. \nIt was not an issue until our recent move. We moved from XXXX  from XXXX  XX/XX/XXXX. \nAnd the company started charging sales/use tax every month. Initially when I called them, the company said they just collect the sales tax since they don't know who state of nevada handle the taxes about the lease, so paid the first bill. On XX/XX/XXXX, I did get the sales tax exemption letter from state of nevada after proving all the lease sales taxes are paid already. So state of XXXX  agreed that I don't owe any other tax to the state, and I paid all the vehicle registration fee as well. \nI called the finance company a few more time and my husbund as well to explain this to the finance company. \n\nOn XX/XX/XXXX, it was our last call to kia finance to explain and sharing the tax exemption letter. my husband spend literally more than hour over XXXX different agents, supervisors and the last supervisor, XXXX XXXX was able to escalate our issue to their internal taxation department. However, they never shared any progress, and the sales tax was still on the next bill. we are frustrated for paying unnecessary tax and they claim they sent the payment to the state of nevada but they have not shared any proof and state of nevada said they didn't get any payment. we really wish this can help us to straight up our sales tax issue and ask finance company to fix the issue with giving us the credit back to my account..",
+   "true": "Managing the loan or lease",
+   "pred": "Problems at the end of the loan or lease",
+   "confidence": 0.7118,
+   "gap": 0.5632,
+   "support_pred_in_train": 163,
+   "top3": [
+    {
+     "label": "Problems at the end of the loan or lease",
+     "probability": 0.7118
+    },
+    {
+     "label": "Managing the loan or lease",
+     "probability": 0.1486
+    },
+    {
+     "label": "Getting a loan or lease",
+     "probability": 0.0556
+    }
+   ],
+   "priority": 0.003116269309522024
+  }
+ ]
+}

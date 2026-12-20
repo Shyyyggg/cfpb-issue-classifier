@@ -1,6 +1,6 @@
 {
-  "model_version": "fusion_lr-v1",
-  "tau": 0.21,
+  "model_version": "fusion_no_h_lr-v1",
+  "tau": 0.2,
   "cases": [
     {
       "name": "1 正常成功",
@@ -14,26 +14,26 @@
       },
       "response": {
         "label": "Written notification about debt",
-        "confidence": 0.7519,
+        "confidence": 0.7386,
         "abstained": false,
         "abstain_reason": null,
         "top_k": [
           {
             "label": "Written notification about debt",
-            "probability": 0.7519
+            "probability": 0.7386
           },
           {
             "label": "Disclosure verification of debt",
-            "probability": 0.058
+            "probability": 0.0657
           },
           {
-            "label": "False statements or representation",
-            "probability": 0.0345
+            "label": "Cont'd attempts collect debt not owed",
+            "probability": 0.0386
           }
         ],
         "warnings": [],
-        "model_version": "fusion_lr-v1",
-        "latency_ms": 5.2
+        "model_version": "fusion_no_h_lr-v1",
+        "latency_ms": 10.5
       },
       "ground_truth": "Written notification about debt",
       "complaint_id": ""
@@ -42,36 +42,36 @@
       "name": "2 困难但有效",
       "note": "置信度只略高于 τ，属于边界样本；系统仍给出答案且判对，说明阈值没有过度保守。",
       "request": {
-        "narrative": "I opened Discover card over 10 years ago. Recently when I log in to my account online, found 3 phone numbers which except one cell phone number I am currently using and the land line number ( no longer the phone number is registered with me ) and other phone number I never used. \n\nI asked Discover customer service to remove but it has bee",
-        "product": "Credit card",
-        "sub_product": "General-purpose credit card or charge card",
-        "company": "DISCOVER BANK",
-        "state": "NY"
+        "narrative": "These accounts don't belong to me ; my identity was stolen, and another person fraudulently used my name",
+        "product": "Credit reporting or other personal consumer reports",
+        "sub_product": "Credit reporting",
+        "company": "EQUIFAX, INC.",
+        "state": "FL"
       },
       "response": {
-        "label": "Other features, terms, or problems",
-        "confidence": 0.2558,
+        "label": "Incorrect information on your report",
+        "confidence": 0.2341,
         "abstained": false,
         "abstain_reason": null,
         "top_k": [
           {
-            "label": "Other features, terms, or problems",
-            "probability": 0.2558
+            "label": "Incorrect information on your report",
+            "probability": 0.2341
           },
           {
-            "label": "Closing your account",
-            "probability": 0.2011
+            "label": "Problem with fraud alerts or security freezes",
+            "probability": 0.2325
           },
           {
-            "label": "Getting a credit card",
-            "probability": 0.1644
+            "label": "Unable to get your credit report or credit score",
+            "probability": 0.1595
           }
         ],
         "warnings": [],
-        "model_version": "fusion_lr-v1",
-        "latency_ms": 5.1
+        "model_version": "fusion_no_h_lr-v1",
+        "latency_ms": 11.5
       },
-      "ground_truth": "Other features, terms, or problems",
+      "ground_truth": "Incorrect information on your report",
       "complaint_id": ""
     },
     {
@@ -86,26 +86,26 @@
       },
       "response": {
         "label": null,
-        "confidence": 0.2051,
+        "confidence": 0.1881,
         "abstained": true,
         "abstain_reason": "low_confidence",
         "top_k": [
           {
-            "label": "Problem with a credit reporting company's investigation into an existing problem",
-            "probability": 0.2051
-          },
-          {
-            "label": "Unable to get your credit report or credit score",
-            "probability": 0.179
-          },
-          {
             "label": "Incorrect information on your report",
-            "probability": 0.1648
+            "probability": 0.1881
+          },
+          {
+            "label": "Problem with a credit reporting company's investigation into an existing problem",
+            "probability": 0.1783
+          },
+          {
+            "label": "Problem with a company's investigation into an existing problem",
+            "probability": 0.1616
           }
         ],
         "warnings": [],
-        "model_version": "fusion_lr-v1",
-        "latency_ms": 4.8
+        "model_version": "fusion_no_h_lr-v1",
+        "latency_ms": 11.4
       },
       "ground_truth": "Problem with a company's investigation into an existing problem",
       "complaint_id": ""
@@ -121,31 +121,69 @@
       },
       "response": {
         "label": null,
-        "confidence": 0.2601,
+        "confidence": 0.164,
         "abstained": true,
         "abstain_reason": "out_of_domain_product",
         "top_k": [
           {
             "label": "Can't contact lender",
-            "probability": 0.2601
+            "probability": 0.164
           },
           {
-            "label": "Other",
-            "probability": 0.1054
+            "label": "Privacy",
+            "probability": 0.1025
           },
           {
-            "label": "Charged fees or interest I didn't expect",
-            "probability": 0.0671
+            "label": "Credit reporting",
+            "probability": 0.0985
           }
         ],
         "warnings": [
           "product_not_in_training_vocabulary"
         ],
-        "model_version": "fusion_lr-v1",
-        "latency_ms": 4.6
+        "model_version": "fusion_no_h_lr-v1",
+        "latency_ms": 11.6
       },
       "ground_truth": null,
       "complaint_id": null
+    },
+    {
+      "name": "3c 域外高置信（构造）",
+      "note": "沿用场景 1 的叙事与其余字段，仅把 product 改为域外；置信度高于 τ 仍被域外规则拦下。",
+      "request": {
+        "narrative": "Account VANCE & HUFFMAN LLC XXXX I'm unaware of this debt and did not have the opportunity to dispute this account. If you believe you sent proper notification, pleasse provide Certified Malil '' with receipt displaying my signature. If not, please delete account # XXXX as soon as possible from my report or i will have to take legal actio",
+        "product": "Crypto wallet",
+        "sub_product": "I do not know",
+        "company": "V and H Portfolio",
+        "state": "TX"
+      },
+      "response": {
+        "label": null,
+        "confidence": 0.4667,
+        "abstained": true,
+        "abstain_reason": "out_of_domain_product",
+        "top_k": [
+          {
+            "label": "Written notification about debt",
+            "probability": 0.4667
+          },
+          {
+            "label": "Disclosure verification of debt",
+            "probability": 0.0468
+          },
+          {
+            "label": "Cont'd attempts collect debt not owed",
+            "probability": 0.0264
+          }
+        ],
+        "warnings": [
+          "product_not_in_training_vocabulary"
+        ],
+        "model_version": "fusion_no_h_lr-v1",
+        "latency_ms": 10.7
+      },
+      "ground_truth": "Written notification about debt",
+      "complaint_id": ""
     }
   ]
 }

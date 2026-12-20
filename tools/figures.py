@@ -3,7 +3,7 @@
 figures.py — 重新生成第一阶段报告的全部图表。
 
 输入：
-  ../agg.json               全量聚合统计（由 aggregate.py 生成）
+  results/agg_full.json     阶段 1 全量聚合结果（由 tools/aggregate_full.py 固定）
   results/baseline_eval.json 基线评估结果（由 src/evaluate.py 生成）
 输出：figures/fig1_trend.png / fig2_issue_dist.png / fig3_baseline.png
 """
@@ -31,8 +31,14 @@ def load(name):
         return json.load(f)
 
 
+def _load_agg():
+    local = os.path.join("results", "agg_full.json")
+    name = local if os.path.exists(os.path.join(ROOT, local)) else os.path.join("..", "agg.json")
+    return load(name)
+
+
 def fig1_trend():
-    agg = load(os.path.join("..", "agg.json"))
+    agg = _load_agg()
     years = [(y, c) for y, c in agg["by_year"] if "2012" <= y <= "2026"]
     xs = [y for y, _ in years]
     ys = [c for _, c in years]
@@ -56,7 +62,7 @@ def fig1_trend():
 
 
 def fig2_issue_dist():
-    agg = load(os.path.join("..", "agg.json"))
+    agg = _load_agg()
     top = agg["by_issue"][:8]
     total = agg["meta"]["total_rows"]
     other = total - sum(v for _, v in top)

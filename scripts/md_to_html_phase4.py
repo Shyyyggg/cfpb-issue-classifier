@@ -56,13 +56,14 @@ a { color: #1a4fa0; text-decoration: none; }
 """
 
 META = [
-    ("项目阶段", "阶段 4：集成系统与评估"),
-    ("日期", "2026-12-15"),
+    ("项目阶段", "阶段 4：集成系统与评估（A3 最终版）"),
+    ("日期", "2026-12-20"),
     ("团队成员", "邵飞翔、沈勇"),
     ("仓库地址", '<a href="https://github.com/Shyyyggg/cfpb-issue-classifier">'
                  "https://github.com/Shyyyggg/cfpb-issue-classifier</a>"),
-    ("提交版本", '代码 <code>157e791</code>；仓库标签 <code>phase-4-submission.1</code>'
-                 "（评分请使用该标签所指的不可变版本）"),
+    ("提交版本", '基线 <code>b65a8b0</code> 上的 A3 修订，标签 <code>phase-4-submission.2</code>；'
+                 "唯一部署产物为 <code>fusion_no_h_lr-v1.joblib</code>，"
+                 "sha256 <code>7a9dd9c326ae…</code>"),
 ]
 
 

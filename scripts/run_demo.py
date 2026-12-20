@@ -30,7 +30,7 @@ from src.experiment import load_cached_split  # noqa: E402
 from src.features import complaints_to_frame  # noqa: E402
 from src.service import Predictor  # noqa: E402
 
-BUNDLE = ROOT / "models/phase4/fusion_lr-v1.joblib"
+BUNDLE = ROOT / "models/phase4/fusion_no_h_lr-v1.joblib"
 CACHE = ROOT / "data/cache/split_200000_42_0.2_3fa4a185e4cc.pkl"
 
 
@@ -131,6 +131,19 @@ def main() -> None:
         "response": predictor.predict(ood).to_dict(),
         "ground_truth": None,
         "complaint_id": None,
+    })
+
+    # 场景 3c：域外 + 高置信，只改场景 1 的 product，单独验证规则优先于阈值
+    first = cases[0]
+    out_of_domain = dict(first["request"])
+    out_of_domain["product"] = "Crypto wallet"
+    cases.append({
+        "name": "3c 域外高置信（构造）",
+        "note": "沿用场景 1 的叙事与其余字段，仅把 product 改为域外；置信度高于 τ 仍被域外规则拦下。",
+        "request": out_of_domain,
+        "response": predictor.predict(out_of_domain).to_dict(),
+        "ground_truth": first["ground_truth"],
+        "complaint_id": first["complaint_id"],
     })
 
     out_inputs = ROOT / "demo/inputs"

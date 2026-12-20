@@ -1,0 +1,393 @@
+{
+  "generated_at": "2026-12-20T20:49:10+0800",
+  "data_scope": "limit_1000000",
+  "model_version": "fusion_no_h_lr-v1",
+  "feature_mode": "fusion_no_indicator",
+  "tau": 0.2,
+  "n_model_classes": 166,
+  "model_artifact": {
+    "artifact": "models/phase4/fusion_no_h_lr-v1.joblib",
+    "artifact_sha256": "7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b",
+    "artifact_bytes": 13138494,
+    "load_seconds": 0.152
+  },
+  "config_stability_hash": "1321fbfd9c52",
+  "data": {
+    "path": "D:\\QQ\\complaints.csv\\complaints.csv",
+    "limit": 1000000,
+    "chunk_size": 50000,
+    "total_rows": 1000000,
+    "valid_rows": 999721,
+    "bad_rows": 279,
+    "bad_reasons": {
+      "invalid_field": 149,
+      "too_long": 9,
+      "no_signal": 121
+    }
+  },
+  "total_rows": 1000000,
+  "valid_rows": 999721,
+  "bad_rows": 279,
+  "bad_reasons": {
+    "invalid_field": 149,
+    "too_long": 9,
+    "no_signal": 121
+  },
+  "elapsed_seconds": 25.64,
+  "rows_per_second": 38986.0,
+  "peak_memory_mb": 545.5,
+  "accuracy": 0.2895,
+  "macro_f1_75": 0.2045,
+  "macro_f1_166": 0.0952,
+  "coverage": 0.8938,
+  "abstention_rate": 0.1062,
+  "by_narrative": {
+    "with_narrative": {
+      "n": 16209,
+      "share": 1.0,
+      "n_answered": 15750,
+      "n_abstained": 459,
+      "n_low_confidence": 459,
+      "n_out_of_domain": 0,
+      "coverage": 0.9717,
+      "abstention_rate": 0.0283,
+      "accuracy": 0.4208,
+      "accuracy_when_answered": 0.427,
+      "top3_hit_rate": 0.7965,
+      "macro_f1_75": 0.2758,
+      "macro_f1_166": 0.13,
+      "mean_confidence": 0.409
+    },
+    "without_narrative": {
+      "n": 983512,
+      "share": 1.0,
+      "n_answered": 877765,
+      "n_abstained": 105747,
+      "n_low_confidence": 105741,
+      "n_out_of_domain": 31,
+      "coverage": 0.8925,
+      "abstention_rate": 0.1075,
+      "accuracy": 0.2873,
+      "accuracy_when_answered": 0.2856,
+      "top3_hit_rate": 0.8628,
+      "macro_f1_75": 0.1823,
+      "macro_f1_166": 0.0846,
+      "mean_confidence": 0.252
+    }
+  },
+  "out_of_domain": {
+    "n": 31,
+    "rate": 3.1e-05,
+    "low_confidence_n": 106200,
+    "both_n": 25,
+    "note": "product 不在训练词表内则直接弃权；域外规则优先于阈值"
+  },
+  "outside_75": {
+    "n_predictions_outside_75": 21245,
+    "prediction_outside_75_rate": 0.0213,
+    "n_true_labels_outside_75": 179,
+    "true_issue_outside_75_rate": 0.0002,
+    "n_pred_labels": 137,
+    "n_true_labels": 94,
+    "test75_labels": 75
+  },
+  "top20_predictions": [
+    {
+      "label": "Problem with a company's investigation into an existing problem",
+      "n": 417128,
+      "share": 0.4172
+    },
+    {
+      "label": "Incorrect information on your report",
+      "n": 251169,
+      "share": 0.2512
+    },
+    {
+      "label": "Improper use of your report",
+      "n": 103530,
+      "share": 0.1036
+    },
+    {
+      "label": "Unable to get your credit report or credit score",
+      "n": 47409,
+      "share": 0.0474
+    },
+    {
+      "label": "Problem with fraud alerts or security freezes",
+      "n": 33474,
+      "share": 0.0335
+    },
+    {
+      "label": "Credit monitoring or identity theft protection services",
+      "n": 33102,
+      "share": 0.0331
+    },
+    {
+      "label": "Took or threatened to take negative or legal action",
+      "n": 16575,
+      "share": 0.0166
+    },
+    {
+      "label": "Problem with a credit reporting company's investigation into an existing problem",
+      "n": 13607,
+      "share": 0.0136
+    },
+    {
+      "label": "False statements or representation",
+      "n": 9336,
+      "share": 0.0093
+    },
+    {
+      "label": "Written notification about debt",
+      "n": 6500,
+      "share": 0.0065
+    },
+    {
+      "label": "Attempts to collect debt not owed",
+      "n": 6242,
+      "share": 0.0062
+    },
+    {
+      "label": "Threatened to contact someone or share information improperly",
+      "n": 4217,
+      "share": 0.0042
+    },
+    {
+      "label": "Electronic communications",
+      "n": 3840,
+      "share": 0.0038
+    },
+    {
+      "label": "Getting a credit card",
+      "n": 3048,
+      "share": 0.003
+    },
+    {
+      "label": "Problem with a company's investigation into an existing issue",
+      "n": 2408,
+      "share": 0.0024
+    },
+    {
+      "label": "Problem with a lender or other company charging your account",
+      "n": 2219,
+      "share": 0.0022
+    },
+    {
+      "label": "Closing an account",
+      "n": 2146,
+      "share": 0.0021
+    },
+    {
+      "label": "Communication tactics",
+      "n": 2072,
+      "share": 0.0021
+    },
+    {
+      "label": "Problem with a purchase shown on your statement",
+      "n": 1913,
+      "share": 0.0019
+    },
+    {
+      "label": "Dealing with your lender or servicer",
+      "n": 1827,
+      "share": 0.0018
+    }
+  ],
+  "first5_chunks": [
+    {
+      "chunk": 1,
+      "rows": 50000,
+      "seconds": 0.97,
+      "rows_per_second": 51459.2,
+      "rss_mb": 543.5
+    },
+    {
+      "chunk": 2,
+      "rows": 50000,
+      "seconds": 0.75,
+      "rows_per_second": 67027.0,
+      "rss_mb": 541.4
+    },
+    {
+      "chunk": 3,
+      "rows": 50000,
+      "seconds": 0.88,
+      "rows_per_second": 57043.3,
+      "rss_mb": 543.0
+    },
+    {
+      "chunk": 4,
+      "rows": 50000,
+      "seconds": 0.72,
+      "rows_per_second": 69386.4,
+      "rss_mb": 541.1
+    },
+    {
+      "chunk": 5,
+      "rows": 50000,
+      "seconds": 0.75,
+      "rows_per_second": 66407.4,
+      "rss_mb": 542.0
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.2895,
+    "accuracy_when_answered": 0.2881,
+    "top3_hit_rate": 0.8618,
+    "macro_f1_75": 0.2045,
+    "macro_f1_166": 0.0952,
+    "coverage": 0.8938,
+    "abstention_rate": 0.1062,
+    "n_answered": 893515,
+    "n_abstained": 106206,
+    "n_low_confidence": 106200,
+    "n_out_of_domain": 31,
+    "mean_confidence": 0.2545
+  },
+  "timing": {
+    "load_seconds": 0.152,
+    "elapsed_seconds": 25.64,
+    "rows_per_second": 38986.0,
+    "total_rows_per_second": 38996.8,
+    "peak_memory_mb": 545.5,
+    "first5_chunks": [
+      {
+        "chunk": 1,
+        "rows": 50000,
+        "seconds": 0.97,
+        "rows_per_second": 51459.2,
+        "rss_mb": 543.5
+      },
+      {
+        "chunk": 2,
+        "rows": 50000,
+        "seconds": 0.75,
+        "rows_per_second": 67027.0,
+        "rss_mb": 541.4
+      },
+      {
+        "chunk": 3,
+        "rows": 50000,
+        "seconds": 0.88,
+        "rows_per_second": 57043.3,
+        "rss_mb": 543.0
+      },
+      {
+        "chunk": 4,
+        "rows": 50000,
+        "seconds": 0.72,
+        "rows_per_second": 69386.4,
+        "rss_mb": 541.1
+      },
+      {
+        "chunk": 5,
+        "rows": 50000,
+        "seconds": 0.75,
+        "rows_per_second": 66407.4,
+        "rss_mb": 542.0
+      }
+    ]
+  },
+  "true_top20": [
+    {
+      "label": "Incorrect information on your report",
+      "n": 537936,
+      "share": 0.5381
+    },
+    {
+      "label": "Improper use of your report",
+      "n": 187660,
+      "share": 0.1877
+    },
+    {
+      "label": "Problem with a company's investigation into an existing problem",
+      "n": 172348,
+      "share": 0.1724
+    },
+    {
+      "label": "Attempts to collect debt not owed",
+      "n": 22023,
+      "share": 0.022
+    },
+    {
+      "label": "Took or threatened to take negative or legal action",
+      "n": 15228,
+      "share": 0.0152
+    },
+    {
+      "label": "Managing an account",
+      "n": 7285,
+      "share": 0.0073
+    },
+    {
+      "label": "Written notification about debt",
+      "n": 7102,
+      "share": 0.0071
+    },
+    {
+      "label": "False statements or representation",
+      "n": 4586,
+      "share": 0.0046
+    },
+    {
+      "label": "Problem with a purchase shown on your statement",
+      "n": 4363,
+      "share": 0.0044
+    },
+    {
+      "label": "Problem with fraud alerts or security freezes",
+      "n": 2781,
+      "share": 0.0028
+    },
+    {
+      "label": "Unable to get your credit report or credit score",
+      "n": 2506,
+      "share": 0.0025
+    },
+    {
+      "label": "Trouble during payment process",
+      "n": 2335,
+      "share": 0.0023
+    },
+    {
+      "label": "Problem with a lender or other company charging your account",
+      "n": 1916,
+      "share": 0.0019
+    },
+    {
+      "label": "Fraud or scam",
+      "n": 1720,
+      "share": 0.0017
+    },
+    {
+      "label": "Closing an account",
+      "n": 1635,
+      "share": 0.0016
+    },
+    {
+      "label": "Other features, terms, or problems",
+      "n": 1485,
+      "share": 0.0015
+    },
+    {
+      "label": "Communication tactics",
+      "n": 1454,
+      "share": 0.0015
+    },
+    {
+      "label": "Dealing with your lender or servicer",
+      "n": 1448,
+      "share": 0.0014
+    },
+    {
+      "label": "Struggling to pay mortgage",
+      "n": 1374,
+      "share": 0.0014
+    },
+    {
+      "label": "Getting a credit card",
+      "n": 1359,
+      "share": 0.0014
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "valid_rows": 16542390,
+  "bad_rows": 2986,
+  "bad_reasons": {
+    "invalid_field": 1331,
+    "too_long": 1534,
+    "no_signal": 121
+  },
+  "narrative": {
+    "nonempty_n": 3812618,
+    "share": 0.2305,
+    "empty_n": 12729772,
+    "empty_share": 0.7695,
+    "mean_chars": 1010.0,
+    "max_chars": 20000,
+    "exact_duplicate_excess_n": 1250799,
+    "exact_duplicate_excess_share_of_nonempty": 0.3281
+  },
+  "missing_counts": {
+    "narrative": 12729772,
+    "tags": 15762522,
+    "sub_issue": 922787,
+    "sub_product": 235294,
+    "state": 61975,
+    "zip_code": 1493
+  },
+  "missing_rates": {
+    "narrative": 0.7695,
+    "tags": 0.9529,
+    "sub_issue": 0.0558,
+    "sub_product": 0.0142,
+    "state": 0.0037,
+    "zip_code": 0.0001
+  },
+  "date_min": "2011-12-01",
+  "date_max": "2026-07-05",
+  "by_year": {
+    "2011": 2536,
+    "2012": 72368,
+    "2013": 108214,
+    "2014": 152909,
+    "2015": 168273,
+    "2016": 191294,
+    "2017": 242706,
+    "2018": 257074,
+    "2019": 277176,
+    "2020": 444109,
+    "2021": 495717,
+    "2022": 800098,
+    "2023": 1291611,
+    "2024": 2733508,
+    "2025": 5442757,
+    "2026": 3862040
+  },
+  "n_issues": 181,
+  "n_products": 13
+}

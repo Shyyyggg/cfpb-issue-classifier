@@ -20,7 +20,7 @@ import numpy as np
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT.parent / "output" / "phase4-report" / "figures"
+OUT = ROOT / "figures" / "phase4"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
@@ -85,18 +85,19 @@ def fig_arch() -> None:
         ("客户端", "HTTP / CLI", GREY),
         ("输入校验", "normalize()", BLUE),
         ("特征构造", "FeatureBuilder", BLUE),
-        ("分类模型", "fusion_lr (A0)", WARM),
+        ("分类模型 A3", "fusion_no_h_lr", WARM),
         ("弃权决策", "τ + 域外规则", WARM),
         ("结构化输出", "label / top-k", BLUE),
     ]
     for i, (title, sub, color) in enumerate(boxes):
-        _box(ax, xs[i], y, w, h, title, sub, color=color, fontsize=8.0)
+        _box(ax, xs[i], y, w, h, title, sub, color=color,
+             fontsize=(7.2 if i == 3 else 8.0))
     for i in range(5):
         _arrow(ax, xs[i] + w + 0.004, y + h / 2, xs[i + 1] - 0.006, y + h / 2)
 
     # 上方：模型产物与模型卡（横向合并成一个框，避免小字溢出）
     _box(ax, xs[2] + 0.01, 0.795, w + gap + w + 0.02, 0.155,
-         "模型产物 + 模型卡", "fusion_lr-v1.joblib + model_config.json",
+         "模型产物 + 模型卡", "fusion_no_h_lr-v1.joblib + config",
          color=WARM, fontsize=8.0)
     _arrow(ax, xs[3] + w / 2, 0.79, xs[3] + w / 2, y + h + 0.008, ls=":")
 
