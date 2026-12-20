@@ -151,7 +151,7 @@ def fig_eval(ev: dict) -> None:
     for b, v in zip(bars, vals):
         ax2.text(b.get_x() + b.get_width() / 2, v * 1.04, f"{_round1(v):.1f}", ha="center",
                  va="bottom", fontsize=7.6)
-    ax2.set_ylabel("单条端到端耗时 / ms", fontsize=8)
+    ax2.set_ylabel("API 进程内单条耗时 / ms", fontsize=8)
     ax2.set_ylim(0, max(vals) * 1.22)
     ax2.tick_params(labelsize=7.6)
     ax2.grid(axis="y", linestyle=":", lw=0.5, alpha=0.5)

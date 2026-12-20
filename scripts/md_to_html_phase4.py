@@ -18,24 +18,24 @@ from pathlib import Path
 import markdown
 
 CSS = """
-@page { size: A4; margin: 1.42cm 1.55cm; }
+@page { size: A4; margin: 1.25cm 1.45cm; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   font-family: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif;
-  font-size: 10pt; line-height: 1.30; color: #1a1a1a;
+  font-size: 10pt; line-height: 1.25; color: #1a1a1a;
 }
 h1 { font-size: 15pt; margin-bottom: 3pt; line-height: 1.3; }
-h2 { font-size: 12pt; margin: 6pt 0 2pt; border-bottom: 1px solid #999; padding-bottom: 2pt;
+h2 { font-size: 12pt; margin: 5pt 0 1.5pt; border-bottom: 1px solid #999; padding-bottom: 2pt;
      page-break-after: avoid; }
 h3 { font-size: 10.5pt; margin: 4pt 0 1.5pt; page-break-after: avoid; }
-p { margin: 1.4pt 0; text-align: justify; page-break-inside: avoid; }
+p { margin: 1.0pt 0; text-align: justify; page-break-inside: avoid; }
 ul, ol { margin: 2pt 0 2pt 20pt; }
 li { margin: 1pt 0; }
 table { border-collapse: collapse; width: 100%; margin: 3pt 0; font-size: 9pt;
         page-break-inside: avoid; }
 tr { page-break-inside: avoid; }
 table.brk { page-break-before: always; }
-th, td { border: 0.6pt solid #888; padding: 0.8pt 3.5pt; text-align: left; vertical-align: top; }
+th, td { border: 0.6pt solid #888; padding: 0.6pt 3.5pt; text-align: left; vertical-align: top; }
 th { background: #f0f0f0; font-weight: bold; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .meta td { border: 0.6pt solid #999; }
