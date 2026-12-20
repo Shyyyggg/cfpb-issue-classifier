@@ -61,7 +61,7 @@ META = [
     ("团队成员", "邵飞翔、沈勇"),
     ("仓库地址", '<a href="https://github.com/Shyyyggg/cfpb-issue-classifier">'
                  "https://github.com/Shyyyggg/cfpb-issue-classifier</a>"),
-    ("提交版本", 'A3 修订（模型卡 <code>git_commit=1c9a16e</code>），标签 <code>phase-4-submission.7</code>；'
+    ("提交版本", 'A3 修订（模型卡 <code>git_commit=1c9a16e</code>），标签 <code>phase-4-submission.8</code>；'
                  "唯一部署产物为 <code>fusion_no_h_lr-v1.joblib</code>，"
                  "sha256 <code>7a9dd9c326ae…</code>"),
 ]

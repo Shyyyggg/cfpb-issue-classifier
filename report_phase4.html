@@ -50,7 +50,7 @@ a { color: #1a4fa0; text-decoration: none; }
   <tr><td>项目阶段</td><td>阶段 4：集成系统与评估（A3 最终版）</td><td>日期</td><td>2026-12-20</td></tr>
   <tr><td>团队成员</td><td colspan="3">邵飞翔、沈勇</td></tr>
   <tr><td>仓库地址</td><td colspan="3"><a href="https://github.com/Shyyyggg/cfpb-issue-classifier">https://github.com/Shyyyggg/cfpb-issue-classifier</a></td></tr>
-  <tr><td>提交版本</td><td colspan="3">A3 修订（模型卡 <code>git_commit=1c9a16e</code>），标签 <code>phase-4-submission.7</code>；唯一部署产物为 <code>fusion_no_h_lr-v1.joblib</code>，sha256 <code>7a9dd9c326ae…</code></td></tr>
+  <tr><td>提交版本</td><td colspan="3">A3 修订（模型卡 <code>git_commit=1c9a16e</code>），标签 <code>phase-4-submission.8</code>；唯一部署产物为 <code>fusion_no_h_lr-v1.joblib</code>，sha256 <code>7a9dd9c326ae…</code></td></tr>
 </table>
 
 <p><strong>摘要。</strong> 本阶段只部署阶段 3 推荐的 <strong>A3（<code>fusion_no_h_lr</code>）</strong>：<code>feature_mode=fusion_no_indicator</code>、20,790 维、166 类、τ=0.200。系统提供 HTTP 与 CLI 两个入口，共用校验、弃权与八字段输出；从原版 8.925 GB CSV 流式跑通 <strong>16,545,376 行</strong>，有效 16,542,390 行、坏行 2,986 条全部记账；全量 848.5 s（19,496 行/s）、峰值内存 638.0 MB，覆盖率 0.9149、给出答案时准确率 0.3148、宏 F1（75 类口径）0.2545。固定测试集 n=16,931 上覆盖率 0.8924、准确率 0.2586、宏 F1 0.1850；弃权组与保留组的准确率差 2.02 个百分点，95% bootstrap 区间 [−0.03, 4.28] 跨 0。74 项测试、6 步 <code>verify</code> 全部通过。所有数值取自 <code>results/phase4/full_data_eval_a3.json</code> 与 <code>results/phase4/system_eval.json</code>。</p>
@@ -424,7 +424,7 @@ a { color: #1a4fa0; text-decoration: none; }
 <td>产物与代码版本错配</td>
 <td class="nw">L/H</td>
 <td><code>/model</code> 的 sha256 与部署清单比对</td>
-<td>产物入库、sha256 与 <code>git_commit</code> 写模型卡；本轮提交打标签 <code>phase-4-submission.7</code>，部署以 sha256 核对</td>
+<td>产物入库、sha256 与 <code>git_commit</code> 写模型卡；本轮提交打标签 <code>phase-4-submission.8</code>，部署以 sha256 核对</td>
 </tr>
 <tr>
 <td class="nw">FM6</td>
@@ -544,62 +544,62 @@ a { color: #1a4fa0; text-decoration: none; }
 <tr>
 <th class="nw">成员</th>
 <th class="nw">负责方向</th>
-<th>关键职责（指示／把关／决策）</th>
+<th>关键职责（拿主意、把关）</th>
 <th class="nw">对结果的影响</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="nw">邵飞翔</td>
-<td>服务边界与接口契约</td>
-<td>定义输入校验、错误码、弃权语义与八字段输出；主导 HTTP 与 CLI 两条入口保持一致</td>
-<td>两条入口行为同口径，异常输入有明确去向，系统可按约定被调用</td>
+<td>系统怎么对外服务</td>
+<td>定下输入检查、出错提示、什么情况不回答、回答时给哪几样信息；让网页和命令行两种用法按同一套规矩来</td>
+<td>用哪个入口结果都一样；遇到空内容或格式不对，会直接说清问题在哪</td>
 </tr>
 <tr>
 <td class="nw">邵飞翔</td>
-<td>系统评估与全量运行</td>
-<td>主导系统评估与全量流式方案，把关吞吐、内存与覆盖率—准确率等系统指标</td>
-<td>原版全量数据实测跑通，系统指标与全量结果可复核</td>
+<td>系统表现与全量测试</td>
+<td>主导系统整体测试，安排把全部真实数据跑一遍；把关运行速度、内存占用、回答多少、答对多少</td>
+<td>成绩来自全部真实数据的实际运行，可查可复核，不是估算</td>
 </tr>
 <tr>
 <td class="nw">邵飞翔</td>
-<td>报告组织与交付</td>
-<td>统筹报告结构、证据链与交付口径，协调图表与案例的取舍</td>
-<td>需求逐项有验收证据，报告在页数约束内完整交付</td>
+<td>报告统筹与交付</td>
+<td>定报告的结构和证据链，决定图表和案例留哪些、删哪些</td>
+<td>每条需求都有对应证据，报告在页数要求内完整交付</td>
 </tr>
 <tr>
 <td class="nw">沈勇</td>
-<td>数据与评估口径</td>
-<td>统一训练／验证／测试一致性与 166／75 类计分口径，参与决策弃权阈值</td>
-<td>测试集只评一次，阈值有验证依据，指标口径可解释</td>
+<td>数据与评分规矩</td>
+<td>管清哪些数据用来学、哪些用来验证、哪些用来考试，三部分不混；定清按多少类算分、怎么算；参与定“多大把握才回答”的门槛</td>
+<td>考试题没提前给模型看过，门槛有依据，分数怎么来的说得清</td>
 </tr>
 <tr>
 <td class="nw">沈勇</td>
-<td class="nw">独立复核</td>
-<td>独立复核系统指标与结果文件，把关对外提示与接口说明的口径</td>
-<td>报告数字与结果文件一致，提交前的表述偏差得到纠正</td>
+<td class="nw">独立复查</td>
+<td>独立重新核对系统成绩和结果文件，检查对外说明有没有讲错</td>
+<td>报告数字与结果文件对得上，提交前把讲错的地方改正</td>
 </tr>
 <tr>
 <td class="nw">沈勇</td>
-<td>内部走查与下一阶段</td>
-<td>主导内部走查，设计置信度校准与漂移监测方案，排定下一阶段优先级</td>
-<td>界定“置信度未校准、弃权收益未证实”的边界，为下一阶段定方向</td>
+<td>内部自查与下一步</td>
+<td>负责内部自查，设计以后怎么把“把握有多大”算得更准、怎么长期盯住效果变化，定下一步先做什么</td>
+<td>说清现在哪里还不够，给下一阶段指出方向</td>
 </tr>
 <tr>
 <td class="nw">共同</td>
-<td>架构与故障模式</td>
-<td>共同确定架构、模块接口、故障模式及补救措施</td>
-<td>模块职责清晰，主要失效方式有对应处置</td>
+<td>系统结构与出错预案</td>
+<td>一起定系统分几块、每块怎么交接、可能在哪出错、怎么补救</td>
+<td>各部分分工清楚，常见出错有应对办法</td>
 </tr>
 <tr>
 <td class="nw">共同</td>
 <td>全量结果与报告数字</td>
-<td>共同核对全量结果与报告数字，把关提交前口径</td>
-<td>正文数字均可回溯到结果文件</td>
+<td>一起核对全量结果和报告里的数字，提交前一起把关</td>
+<td>报告里每个数字都能回到结果文件里查到</td>
 </tr>
 </tbody>
 </table>
-<p><strong>协作方式。</strong> 两人按“系统与工程”和“数据与评估”两条线分工：邵飞翔主导服务边界、接口契约与全量运行，沈勇主导数据口径、独立复核与下一阶段设计；架构与接口表、故障模式、全量结果与报告数字是两条线的汇合点，均由两人共同确认。凡口径或数字对不上的，以结果文件为准，修正后再进正文；两人共同对系统行为、指标口径与最终报告负责。</p>
+<p><strong>协作方式。</strong> 两人按两条线分工：邵飞翔管“系统怎么用、跑得怎么样、报告怎么写”，沈勇管“数据怎么分、分怎么算、结果对不对、下一步做什么”。系统结构、出错预案、全量结果和报告数字是两条线碰头的地方，都由两人一起商量、一起确认。遇到说法或数字对不上，以结果文件为准，改对了才写进报告；最后两人一起对系统表现、评分规矩和整份报告负责。</p>
 <h2>10 参考</h2>
 <ol>
 <li>Consumer Financial Protection Bureau. Consumer Complaint Database. https://www.consumerfinance.gov/data-research/consumer-complaints/</li>
@@ -621,7 +621,7 @@ python -m scripts.batch_full_a3 --data D:/QQ/complaints.csv/complaints.csv
 python -m scripts.data_quality_a3 &amp;&amp; python -m scripts.verify_cases_a3
 python -m pytest -q &amp;&amp; python tools/verify.py
 </code></pre>
-<p><strong>C 本版修订记录（2026-12-20）。</strong> ① 部署对象由 A0 改为 A3：重训并固化 <code>fusion_no_h_lr-v1</code>，测试 0.2564／0.1856 与阶段 3 对齐，τ 按 A3 验证协议重选为 0.200，系统指标、演示、图表全部重算；② 新增 <code>scripts/batch_full_a3.py</code>，在原版 16,545,376 行上重跑全量并产出 <code>full_data_eval_a3.json</code>，新增 §4.2、§5.1–5.4 与三类困难成功＋一个失败案例；③ 合并组员版的 F1–F6、架构图、接口表、八字段、bootstrap／分层、5 个演示、FM1–FM8、8 条局限与附录；④ 修复 I2–I5，测试 71→74、<code>verify</code> 6/6，全部自查项与数字回写结果文件；⑤ 删除旧版“3 名团队成员走查”，改为两名作者内部自查，明确不是用户研究；⑥ A3 合并改动提交并打标签 <code>phase-4-submission.3</code>；⑦ 模型卡 <code>git_commit</code> 由训练基线 <code>b65a8b0e3615</code> 同步为最新提交 <code>1c9a16ea0872</code>，<code>system_eval.json</code>／<code>train_final.json</code> 中的镜像字段同步，提交并打标签 <code>phase-4-submission.4</code>；⑧ 个人贡献按阶段 2／3 的“想解决的问题＋完成的工作”体例重写，提交并打标签 <code>phase-4-submission.5</code>；⑨ 个人贡献改为按“实际完成的工作”逐项列明（去掉“想解决的问题”问句），提交并打标签 <code>phase-4-submission.6</code>；⑩ §9 个人贡献改为职责／指示／把关导向（负责方向、关键职责、对结果的影响、协作方式），提交并打标签 <code>phase-4-submission.7</code>。</p>
+<p><strong>C 本版修订记录（2026-12-20）。</strong> ① 部署对象由 A0 改为 A3：重训并固化 <code>fusion_no_h_lr-v1</code>，测试 0.2564／0.1856 与阶段 3 对齐，τ 按 A3 验证协议重选为 0.200，系统指标、演示、图表全部重算；② 新增 <code>scripts/batch_full_a3.py</code>，在原版 16,545,376 行上重跑全量并产出 <code>full_data_eval_a3.json</code>，新增 §4.2、§5.1–5.4 与三类困难成功＋一个失败案例；③ 合并组员版的 F1–F6、架构图、接口表、八字段、bootstrap／分层、5 个演示、FM1–FM8、8 条局限与附录；④ 修复 I2–I5，测试 71→74、<code>verify</code> 6/6，全部自查项与数字回写结果文件；⑤ 删除旧版“3 名团队成员走查”，改为两名作者内部自查，明确不是用户研究；⑥ A3 合并改动提交并打标签 <code>phase-4-submission.3</code>；⑦ 模型卡 <code>git_commit</code> 由训练基线 <code>b65a8b0e3615</code> 同步为最新提交 <code>1c9a16ea0872</code>，<code>system_eval.json</code>／<code>train_final.json</code> 中的镜像字段同步，提交并打标签 <code>phase-4-submission.4</code>；⑧ 个人贡献按阶段 2／3 的“想解决的问题＋完成的工作”体例重写，提交并打标签 <code>phase-4-submission.5</code>；⑨ 个人贡献改为按“实际完成的工作”逐项列明（去掉“想解决的问题”问句），提交并打标签 <code>phase-4-submission.6</code>；⑩ §9 个人贡献改为职责／指示／把关导向（负责方向、关键职责、对结果的影响、协作方式），提交并打标签 <code>phase-4-submission.7</code>；⑪ §9 个人贡献改用通俗说法重写，提交并打标签 <code>phase-4-submission.8</code>。</p>
 <p><strong>D AI 使用说明。</strong> 本阶段用 AI 助手辅助代码实现、测试草稿、图表脚本、报告组织与文字压缩。关键提示包括：核清旧稿部署的是哪个模型及其与阶段 3 的差异（发现旧稿部署 A0，随后重训 A3）；为系统评估补 1,000 次 bootstrap、按有无叙事分层并核对差值区间；质疑 3b 置信度本就低于 τ 是否能证明域外规则，补出 3c 只改 product 的对照；按阶段 4 指导书挑错，删掉与两人小组不符的三用户走查。所有指标由脚本实测写入 JSON，再回填正文；AI 输出中的数字与说法均回对 <code>results/phase4/</code> 后才采用，结论与文字由作者负责。</p>
 <p><strong>E 结果文件字段索引。</strong> 正文数字只取自两份结果 JSON，便于复核。</p>
 <table>
