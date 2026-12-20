@@ -7,7 +7,7 @@
 
 ```bash
 # HTTP（OpenAPI 文档在 http://127.0.0.1:8000/docs）
-python -m scripts.serve_api --bundle models/phase4/fusion_lr-v1.joblib --port 8000
+python -m scripts.serve_api --bundle models/phase4/fusion_no_h_lr-v1.joblib --port 8000
 
 # CLI
 python -m scripts.predict_cli --product "Credit card" --narrative "I disputed a charge ..."
@@ -21,7 +21,7 @@ python -m scripts.predict_cli --product "Credit card" --narrative "I disputed a 
 |---|---|---|---|
 | GET | `/health` | 存活检查：模型版本、τ、标签数、已运行秒数 | 200 |
 | GET | `/model` | 模型卡：版本、产物 sha256、git commit、sklearn 版本、测试指标 | 200 |
-| GET | `/labels` | 75 个可选标签 | 200 |
+| GET | `/labels` | 166 个训练标签（测试集按 75 类口径计分） | 200 |
 | POST | `/predict` | 单条预测 | 200 |
 
 ### POST /predict
@@ -43,14 +43,18 @@ python -m scripts.predict_cli --product "Credit card" --narrative "I disputed a 
 
 ```json
 {
-  "label": "Incorrect information on your report",
-  "confidence": 0.61,
+  "label": "Written notification about debt",
+  "confidence": 0.7386,
   "abstained": false,
   "abstain_reason": null,
-  "top_k": [{"label": "...", "probability": 0.61}, ...],
+  "top_k": [
+    {"label": "Written notification about debt", "probability": 0.7386},
+    {"label": "Disclosure verification of debt", "probability": 0.0657},
+    {"label": "Cont'd attempts collect debt not owed", "probability": 0.0386}
+  ],
   "warnings": [],
-  "model_version": "fusion_lr-v1",
-  "latency_ms": 41.2
+  "model_version": "fusion_no_h_lr-v1",
+  "latency_ms": 10.5
 }
 ```
 
@@ -79,8 +83,8 @@ python -m scripts.predict_cli --product "Credit card" --narrative "I disputed a 
 
 ## 4. 版本与可追溯
 
-- 模型产物：`models/phase4/fusion_lr-v1.joblib`（joblib 压缩包，含 FeatureBuilder 与 LR）
-- 模型卡：`models/phase4/model_config.json`，记录 sha256、git commit、sklearn 版本、训练行数、
+- 模型产物：`models/phase4/fusion_no_h_lr-v1.joblib`（A3：`feature_mode=fusion_no_indicator`，166 类、20,790 维，τ=0.200）
+- 模型卡：`models/phase4/model_config.json`，记录 sha256、模型训练 commit、sklearn 版本、训练行数、
   τ 的选法、测试集指标
 - `/model` 返回模型卡的关键字段，便于线上核对"跑的是不是这个版本"
 

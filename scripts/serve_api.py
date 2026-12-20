@@ -4,12 +4,12 @@
 启动：
     uvicorn scripts.serve_api:app --host 127.0.0.1 --port 8000
 或：
-    python -m scripts.serve_api --bundle models/phase4/fusion_lr-v1.joblib --port 8000
+    python -m scripts.serve_api --bundle models/phase4/fusion_no_h_lr-v1.joblib --port 8000
 
 接口（OpenAPI 文档自动挂在 /docs）：
     GET  /health      健康检查：模型版本、τ、标签数、启动时间
     GET  /model       模型卡：版本、sha256、训练信息、测试指标
-    GET  /labels      75 个可选标签及其在训练集中的出现次数
+    GET  /labels      166 个输出标签
     POST /predict     单条预测（成功 200 / 输入不合法 400 / 请求体过大 413）
 """
 from __future__ import annotations

@@ -8,8 +8,10 @@
   探索性分析、防泄漏时间外划分、TF-IDF + 逻辑回归文本基线。
 - **阶段 3**（tag `phase-3-submission`）：比较建模研究——统一评估口径、元数据/文本/融合
   多方法对照、bootstrap 置信区间、消融与错误分析。见 `README_PHASE3.md`。
-- **阶段 4**（tag `phase-4-submission.1`）：集成系统与评估——把 A0 固化成可加载产物，
-  提供 HTTP（FastAPI）与 CLI 两个入口，含输入校验、置信度弃权、结构化日志与系统级评估。
+- **阶段 4**（tag `phase-4-submission`）：集成系统与评估——把唯一部署模型 A3（`fusion_no_h_lr-v1`，
+  `feature_mode=fusion_no_indicator`，τ=0.200）固化成可加载产物，提供 HTTP（FastAPI）与 CLI 两个入口，
+  含输入校验、置信度/域外弃权、结构化日志、系统级评估与 16,545,376 行全量实测。
+  报告见 `shaofeixiang_shenyong_phase4_report.pdf`，产物与模型卡见 `models/phase4/`。
 
 ## 环境设置
 
@@ -148,7 +150,8 @@ scripts/train_final.py    阶段 4 固化模型产物 + 模型卡（sha256、git
 scripts/serve_api.py      阶段 4 FastAPI 接口（/health /model /labels /predict）
 scripts/predict_cli.py    阶段 4 命令行入口（与 HTTP 共用同一套校验）
 scripts/system_eval.py    阶段 4 系统级评估：覆盖率、延迟、异常输入、规则基线对照
-scripts/run_demo.py       阶段 4 四个端到端演示场景（含域外输入 3b）
+scripts/run_demo.py       阶段 4 五个端到端演示场景（含域外输入 3b/3c）
+scripts/batch_full_a3.py  阶段 4 A3 全量流式批处理（16,545,376 行实测）
 scripts/            阶段 3 一键实验入口
 configs/            阶段 3 实验配置
 tools/              样本提取与图表生成脚本
