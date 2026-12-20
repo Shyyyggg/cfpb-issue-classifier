@@ -5,7 +5,7 @@
   "artifact_sha256": "7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b",
   "artifact_bytes": 13138494,
   "created_at": "2026-12-20T20:48:08+08:00",
-  "git_commit": "b65a8b0e3615",
+  "git_commit": "1c9a16ea0872",
   "sklearn_version": "1.9.1",
   "python": "3.13.14",
   "data": {

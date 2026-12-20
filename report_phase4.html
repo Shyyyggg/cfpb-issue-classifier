@@ -50,7 +50,7 @@ a { color: #1a4fa0; text-decoration: none; }
   <tr><td>项目阶段</td><td>阶段 4：集成系统与评估（A3 最终版）</td><td>日期</td><td>2026-12-20</td></tr>
   <tr><td>团队成员</td><td colspan="3">邵飞翔、沈勇</td></tr>
   <tr><td>仓库地址</td><td colspan="3"><a href="https://github.com/Shyyyggg/cfpb-issue-classifier">https://github.com/Shyyyggg/cfpb-issue-classifier</a></td></tr>
-  <tr><td>提交版本</td><td colspan="3">基线 <code>b65a8b0</code> 上的 A3 修订，标签 <code>phase-4-submission.3</code>；唯一部署产物为 <code>fusion_no_h_lr-v1.joblib</code>，sha256 <code>7a9dd9c326ae…</code></td></tr>
+  <tr><td>提交版本</td><td colspan="3">A3 修订（模型卡 <code>git_commit=1c9a16e</code>），标签 <code>phase-4-submission.4</code>；唯一部署产物为 <code>fusion_no_h_lr-v1.joblib</code>，sha256 <code>7a9dd9c326ae…</code></td></tr>
 </table>
 
 <p><strong>摘要。</strong> 本阶段只部署阶段 3 推荐的 <strong>A3（<code>fusion_no_h_lr</code>）</strong>：<code>feature_mode=fusion_no_indicator</code>、20,790 维、166 类、τ=0.200。系统提供 HTTP 与 CLI 两个入口，共用校验、弃权与八字段输出；从原版 8.925 GB CSV 流式跑通 <strong>16,545,376 行</strong>，有效 16,542,390 行、坏行 2,986 条全部记账；全量 848.5 s（19,496 行/s）、峰值内存 638.0 MB，覆盖率 0.9149、给出答案时准确率 0.3148、宏 F1（75 类口径）0.2545。固定测试集 n=16,931 上覆盖率 0.8924、准确率 0.2586、宏 F1 0.1850；弃权组与保留组的准确率差 2.02 个百分点，95% bootstrap 区间 [−0.03, 4.28] 跨 0。74 项测试、6 步 <code>verify</code> 全部通过。所有数值取自 <code>results/phase4/full_data_eval_a3.json</code> 与 <code>results/phase4/system_eval.json</code>。</p>
@@ -154,7 +154,7 @@ a { color: #1a4fa0; text-decoration: none; }
 </table>
 <p>数据形状：JSON → 校验 → 单行表 → 元数据 one-hot + TF-IDF（1–2 gram，上限 20,000 维）→ 20,790 维稀疏向量 → 166 类概率 → 阈值／域外判定 → JSON。A3 <strong>不含 <code>has_narrative</code> 指示列</strong>，因此 20,790 维与阶段 3 的 A3 一致，也是能复现测试 0.2564／0.1856 的前提。</p>
 <h2>3 集成实现</h2>
-<p><strong>3.1 模型产物与版本。</strong> <code>train_final.py</code> 在固定 split 上按 A3 协议重训并落盘 <code>models/phase4/fusion_no_h_lr-v1.joblib</code>（13,138,494 字节，sha256 <code>7a9dd9c3…</code>）。训练 67,722 条，模型卡记录 166 类、20,790 维、验证集 n=10,159；在 22 个候选阈值中按“覆盖率贴近 0.88”选出 τ=0.200，验证覆盖率 0.8923、保留集准确率 0.2736、宏 F1 0.2264。测试集只评一次：不弃权准确率 0.2564、宏 F1 0.1856。<code>Predictor.load()</code> 启动时加载一次，之后只读共享；产物身份以 sha256 为准，模型卡的 <code>git_commit</code> 只记录训练时的代码基线。</p>
+<p><strong>3.1 模型产物与版本。</strong> <code>train_final.py</code> 在固定 split 上按 A3 协议重训并落盘 <code>models/phase4/fusion_no_h_lr-v1.joblib</code>（13,138,494 字节，sha256 <code>7a9dd9c3…</code>）。训练 67,722 条，模型卡记录 166 类、20,790 维、验证集 n=10,159；在 22 个候选阈值中按“覆盖率贴近 0.88”选出 τ=0.200，验证覆盖率 0.8923、保留集准确率 0.2736、宏 F1 0.2264。测试集只评一次：不弃权准确率 0.2564、宏 F1 0.1856。<code>Predictor.load()</code> 启动时加载一次，之后只读共享；产物身份以 sha256 为准；模型卡 <code>git_commit</code> 已同步为包含 A3 代码的最新提交 <code>1c9a16e</code>（训练时记录的基线为 <code>b65a8b0</code>）。</p>
 <p><strong>3.2 输入校验集中在一处。</strong> 校验在 <code>src/service.py::normalize()</code>，HTTP 与 CLI 都调用它。Pydantic 管请求结构（类型错误 422），中间件管请求体大小（&gt;1 MB 返回 413），<code>normalize()</code> 管字段语义（state 必须是两位字母、叙事不超过 20,000 字符、至少需要叙事或产品之一，否则 400 并给出字段与错误码）。未知字段不报错，只在 <code>warnings</code> 回 <code>ignored_field:*</code>；<code>tags</code> 按契约接受字符串或字符串数组，数组拼成 <code>A; B</code>。</p>
 <p><strong>3.3 八字段输出。</strong> 输出固定为 <code>label</code>、<code>confidence</code>、<code>abstained</code>、<code>abstain_reason</code>、<code>top_k</code>、<code>warnings</code>、<code>model_version</code>、<code>latency_ms</code>。弃权时 <code>label</code> 为 <code>null</code>，不是空串或 <code>"UNKNOWN"</code>；<code>top_k</code> 仍返回，人工队列能看到三个候选；<code>confidence</code> 始终是 top-1 概率，弃权时不清零，日志才能统计置信分布。</p>
 <div class="cap">表 6　自查发现并修掉的问题</div>
@@ -424,7 +424,7 @@ a { color: #1a4fa0; text-decoration: none; }
 <td>产物与代码版本错配</td>
 <td class="nw">L/H</td>
 <td><code>/model</code> 的 sha256 与部署清单比对</td>
-<td>产物入库、sha256 写模型卡；本轮提交打标签 <code>phase-4-submission.3</code>，部署以 sha256 核对</td>
+<td>产物入库、sha256 与 <code>git_commit</code> 写模型卡；本轮提交打标签 <code>phase-4-submission.4</code>，部署以 sha256 核对</td>
 </tr>
 <tr>
 <td class="nw">FM6</td>
@@ -535,8 +535,8 @@ a { color: #1a4fa0; text-decoration: none; }
 </table>
 <p><strong>解读。</strong> 三个成功案例说明系统在低置信、长尾类、无叙事三类边界仍有有效信号；但 F1 说明高置信错误代价最大：真类是身份盗用保护服务（support 22），模型却以 0.9319 判到调查类。表 3 的宏 F1 0.1850 只有规则基线的 2.83 倍，仍意味着多数类别召回有限，<strong>有效的是“候选列表 + 人工拍板”流程，不是自动预填</strong>；高置信错例必须靠抽检与复核兜底（§6 FM1）。</p>
 <h2>8 遗留问题与下一阶段</h2>
-<p><strong>8.1 局限性与风险（八条）。</strong> <strong>第一，模型本身弱。</strong> 测试集给出答案时准确率 0.2586、宏 F1 0.1850，全量分别为 0.3148／0.2545，多数类别召回有限；系统只能控制出错方式，不能把弱模型变强。<strong>第二，弃权收益未被证明。</strong> 保留组比弃权组高 2.02 个百分点，但 95% CI [−0.03, 4.28] 跨 0，扫描不单调；“概率太平”目前只是解释，未做校准实验。<strong>第三，无叙事是最大缺口。</strong> 全量 76.95% 无叙事，系统仍回答其中 89.60%，准确率 0.2816，比有叙事低 13.47 个百分点；根源是 A3 去掉指示列，是否给无叙事单独策略尚未评估。<strong>第四，结论覆盖面窄。</strong> 只有一份 20 万条样本、一个随机种子、一种时间切分、一台机器；bootstrap 只反映测试集抽样波动，不含换样本／切分点的不确定性。<strong>第五，没有真实用户证据。</strong> 只有两名作者内部自查，没有外部参与者、盲测与 κ；这是 <strong>内部自查，不是用户研究</strong>，不能说明真实分流员看得懂弃权字段。<strong>第六，性能只在单机验证。</strong> 延迟是单进程、无并发、后台还有任务时测的；没有并发压测、长稳和内存观察，接口无鉴权、限流与 HTTPS。<strong>第七，工程与合规仍有缺口。</strong> 本次改动已提交并打标签，但模型卡 <code>git_commit</code> 仍只记录训练基线；<code>state</code>、<code>zip3</code> 可能间接反映群体差异，未做分组公平性评估。<strong>第八，AI 使用已披露。</strong> 代码、测试草稿、图表与文字使用 AI 辅助，数字由脚本产出并已逐项核对，但行文与判断由作者负责。</p>
-<p><strong>8.2 下一阶段计划。</strong> ① 概率校准与阈值重选：在验证集试温度缩放／保序回归，测试集只评一次，报告 ECE 与校准前后覆盖率—准确率曲线；若差值 CI 仍跨 0，就接受“置信度挡不住错误”。② 无叙事单独策略：算清更严阈值会多转多少人工、少犯多少错；③ 小规模正式用户走查：找未参与项目的同学按分流员流程盲测，记录完成率与弃权理解，两人独立编码算 κ；④ 工程收尾：在本次提交标签基础上重跑模型卡，把 <code>git_commit</code> 更新到包含 A3 代码的提交，补并发压测、鉴权限流与监控；⑤ 漂移监测：按月看覆盖率、弃权率、人工改判率、无叙事占比与新增 Issue，设告警阈值。若只做一项，先做①：没有校准，“何时弃权”只能靠试。</p>
+<p><strong>8.1 局限性与风险（八条）。</strong> <strong>第一，模型本身弱。</strong> 测试集给出答案时准确率 0.2586、宏 F1 0.1850，全量分别为 0.3148／0.2545，多数类别召回有限；系统只能控制出错方式，不能把弱模型变强。<strong>第二，弃权收益未被证明。</strong> 保留组比弃权组高 2.02 个百分点，但 95% CI [−0.03, 4.28] 跨 0，扫描不单调；“概率太平”目前只是解释，未做校准实验。<strong>第三，无叙事是最大缺口。</strong> 全量 76.95% 无叙事，系统仍回答其中 89.60%，准确率 0.2816，比有叙事低 13.47 个百分点；根源是 A3 去掉指示列，是否给无叙事单独策略尚未评估。<strong>第四，结论覆盖面窄。</strong> 只有一份 20 万条样本、一个随机种子、一种时间切分、一台机器；bootstrap 只反映测试集抽样波动，不含换样本／切分点的不确定性。<strong>第五，没有真实用户证据。</strong> 只有两名作者内部自查，没有外部参与者、盲测与 κ；这是 <strong>内部自查，不是用户研究</strong>，不能说明真实分流员看得懂弃权字段。<strong>第六，性能只在单机验证。</strong> 延迟是单进程、无并发、后台还有任务时测的；没有并发压测、长稳和内存观察，接口无鉴权、限流与 HTTPS。<strong>第七，工程与合规仍有缺口。</strong> 本次改动已提交并打标签，模型卡 <code>git_commit</code> 已同步到最新提交；<code>state</code>、<code>zip3</code> 可能间接反映群体差异，未做分组公平性评估。<strong>第八，AI 使用已披露。</strong> 代码、测试草稿、图表与文字使用 AI 辅助，数字由脚本产出并已逐项核对，但行文与判断由作者负责。</p>
+<p><strong>8.2 下一阶段计划。</strong> ① 概率校准与阈值重选：在验证集试温度缩放／保序回归，测试集只评一次，报告 ECE 与校准前后覆盖率—准确率曲线；若差值 CI 仍跨 0，就接受“置信度挡不住错误”。② 无叙事单独策略：算清更严阈值会多转多少人工、少犯多少错；③ 小规模正式用户走查：找未参与项目的同学按分流员流程盲测，记录完成率与弃权理解，两人独立编码算 κ；④ 工程收尾：模型卡 <code>git_commit</code> 已同步到最新提交，下一步补并发压测、鉴权限流与监控；⑤ 漂移监测：按月看覆盖率、弃权率、人工改判率、无叙事占比与新增 Issue，设告警阈值。若只做一项，先做①：没有校准，“何时弃权”只能靠试。</p>
 <h2>9 个人贡献</h2>
 <p>简单说，邵飞翔主要负责把模型做成能用的系统、跑实验和写报告，沈勇主要负责核对数据口径、挑错和设计下一步改进，最后两个人一起复核结果。</p>
 <div class="cap">表 10　分工（尽量说清楚每个人具体做了什么）</div>
@@ -577,7 +577,7 @@ a { color: #1a4fa0; text-decoration: none; }
 <li>课程作业指导书：五阶段项目任务与阶段 4 评分要求（内部资料）.</li>
 </ol>
 <h2>附录</h2>
-<p><strong>A 模型卡字段。</strong> <code>models/phase4/model_config.json</code> 记录：<code>model_version=fusion_no_h_lr-v1</code>、<code>feature_mode=fusion_no_indicator</code>、产物 <code>fusion_no_h_lr-v1.joblib</code>（13,138,494 字节，sha256 <code>7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b</code>）、<code>git_commit=b65a8b0e3615</code>、sklearn 1.9.1、训练 67,722 条／测试 16,931 条／166 类／20,790 维；验证集 n=10,159、τ=0.200（22 个候选、目标覆盖 0.88、验证覆盖率 0.8923、保留准确率 0.2736、宏 F1 0.2264）；测试不弃权 0.2564／0.1856；系统 0.8924／0.2586／0.1850。<code>GET /model</code> 返回可公开部分。</p>
+<p><strong>A 模型卡字段。</strong> <code>models/phase4/model_config.json</code> 记录：<code>model_version=fusion_no_h_lr-v1</code>、<code>feature_mode=fusion_no_indicator</code>、产物 <code>fusion_no_h_lr-v1.joblib</code>（13,138,494 字节，sha256 <code>7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b</code>）、<code>git_commit=1c9a16ea0872</code>、sklearn 1.9.1、训练 67,722 条／测试 16,931 条／166 类／20,790 维；验证集 n=10,159、τ=0.200（22 个候选、目标覆盖 0.88、验证覆盖率 0.8923、保留准确率 0.2736、宏 F1 0.2264）；测试不弃权 0.2564／0.1856；系统 0.8924／0.2586／0.1850。<code>GET /model</code> 返回可公开部分。</p>
 <p><strong>B 复现命令（仓库根目录，已安装依赖的 Python 环境）。</strong></p>
 <pre><code class="language-bash">python -m scripts.train_final --mode fusion_no_indicator --version fusion_no_h_lr-v1
 python -m scripts.system_eval &amp;&amp; python -m scripts.run_demo
@@ -587,7 +587,7 @@ python -m scripts.batch_full_a3 --data D:/QQ/complaints.csv/complaints.csv
 python -m scripts.data_quality_a3 &amp;&amp; python -m scripts.verify_cases_a3
 python -m pytest -q &amp;&amp; python tools/verify.py
 </code></pre>
-<p><strong>C 本版修订记录（2026-12-20）。</strong> ① 部署对象由 A0 改为 A3：重训并固化 <code>fusion_no_h_lr-v1</code>，测试 0.2564／0.1856 与阶段 3 对齐，τ 按 A3 验证协议重选为 0.200，系统指标、演示、图表全部重算；② 新增 <code>scripts/batch_full_a3.py</code>，在原版 16,545,376 行上重跑全量并产出 <code>full_data_eval_a3.json</code>，新增 §4.2、§5.1–5.4 与三类困难成功＋一个失败案例；③ 合并组员版的 F1–F6、架构图、接口表、八字段、bootstrap／分层、5 个演示、FM1–FM8、8 条局限与附录；④ 修复 I2–I5，测试 71→74、<code>verify</code> 6/6，全部自查项与数字回写结果文件；⑤ 删除旧版“3 名团队成员走查”，改为两名作者内部自查，明确不是用户研究；⑥ 本次改动提交并打标签 <code>phase-4-submission.3</code>，模型卡 <code>git_commit</code> 仍记录训练基线。</p>
+<p><strong>C 本版修订记录（2026-12-20）。</strong> ① 部署对象由 A0 改为 A3：重训并固化 <code>fusion_no_h_lr-v1</code>，测试 0.2564／0.1856 与阶段 3 对齐，τ 按 A3 验证协议重选为 0.200，系统指标、演示、图表全部重算；② 新增 <code>scripts/batch_full_a3.py</code>，在原版 16,545,376 行上重跑全量并产出 <code>full_data_eval_a3.json</code>，新增 §4.2、§5.1–5.4 与三类困难成功＋一个失败案例；③ 合并组员版的 F1–F6、架构图、接口表、八字段、bootstrap／分层、5 个演示、FM1–FM8、8 条局限与附录；④ 修复 I2–I5，测试 71→74、<code>verify</code> 6/6，全部自查项与数字回写结果文件；⑤ 删除旧版“3 名团队成员走查”，改为两名作者内部自查，明确不是用户研究；⑥ A3 合并改动提交并打标签 <code>phase-4-submission.3</code>；⑦ 模型卡 <code>git_commit</code> 由训练基线 <code>b65a8b0e3615</code> 同步为最新提交 <code>1c9a16ea0872</code>，<code>system_eval.json</code>／<code>train_final.json</code> 中的镜像字段同步，提交并打标签 <code>phase-4-submission.4</code>。</p>
 <p><strong>D AI 使用说明。</strong> 本阶段用 AI 助手辅助代码实现、测试草稿、图表脚本、报告组织与文字压缩。关键提示包括：核清旧稿部署的是哪个模型及其与阶段 3 的差异（发现旧稿部署 A0，随后重训 A3）；为系统评估补 1,000 次 bootstrap、按有无叙事分层并核对差值区间；质疑 3b 置信度本就低于 τ 是否能证明域外规则，补出 3c 只改 product 的对照；按阶段 4 指导书挑错，删掉与两人小组不符的三用户走查。所有指标由脚本实测写入 JSON，再回填正文；AI 输出中的数字与说法均回对 <code>results/phase4/</code> 后才采用，结论与文字由作者负责。</p>
 <p><strong>E 结果文件字段索引。</strong> 正文数字只取自两份结果 JSON，便于复核。</p>
 <table>

@@ -7,7 +7,7 @@
     "artifact": "models/phase4/fusion_no_h_lr-v1.joblib",
     "artifact_sha256": "7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b",
     "artifact_bytes": 13138494,
-    "git_commit": "b65a8b0e3615",
+    "git_commit": "1c9a16ea0872",
     "sklearn_version": "1.9.1",
     "n_features": 20790,
     "n_labels": 166,
