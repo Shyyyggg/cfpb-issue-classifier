@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
@@ -98,6 +99,7 @@ def create_app(bundle_path: str | Path = DEFAULT_BUNDLE, predictor: Predictor | 
             "model_version": predictor.version,
             "tau": predictor.tau,
             "n_labels": len(predictor.labels),
+            "calibrated": predictor.calibrator is not None,
             "uptime_s": round(time.time() - started, 1),
         }
 
@@ -110,6 +112,8 @@ def create_app(bundle_path: str | Path = DEFAULT_BUNDLE, predictor: Predictor | 
             "git_commit": config.get("git_commit"),
             "sklearn_version": config.get("sklearn_version"),
             "test_metrics": config.get("test_metrics"),
+            "calibration": (predictor.calibrator.to_dict()
+                            if predictor.calibrator is not None else None),
         }
 
     @app.get("/labels")
@@ -134,11 +138,13 @@ def main() -> None:
     ap.add_argument("--bundle", default=str(DEFAULT_BUNDLE))
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8000)
+    ap.add_argument("--calibration", default=None,
+                    help="可选：阶段 5 校准策略 JSON（不传则输出与阶段 4 一致）")
     args = ap.parse_args()
 
     import uvicorn
 
-    uvicorn.run(create_app(args.bundle), host=args.host, port=args.port, log_level="info")
+    uvicorn.run(create_app(args.bundle, calibration_path=args.calibration), host=args.host, port=args.port, log_level="info")
 
 
 if __name__ == "__main__":

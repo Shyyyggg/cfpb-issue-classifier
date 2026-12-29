@@ -3,7 +3,7 @@
 
 用法：
     python -m scripts.predict_cli --product "Credit card" \
-        --narrative "I disputed a charge ..." [--json]
+        --narrative "I disputed a charge ..." [--json] [--calibration policy.json]
 
     echo '{"product":"Credit card","narrative":"..."}' | python -m scripts.predict_cli --stdin
 
@@ -42,6 +42,8 @@ def _payload(args) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser(description="CFPB 投诉问题分类（命令行）")
     ap.add_argument("--bundle", default=str(DEFAULT_BUNDLE))
+    ap.add_argument("--calibration", default=None,
+                    help="可选：阶段 5 校准策略 JSON（不传则输出与阶段 4 一致）")
     ap.add_argument("--narrative", help="投诉叙事原文")
     ap.add_argument("--product", help="产品大类")
     ap.add_argument("--sub_product")
@@ -54,7 +56,8 @@ def main() -> int:
     ap.add_argument("--json", action="store_true", help="输出原始 JSON")
     args = ap.parse_args()
 
-    predictor = Predictor.load(args.bundle)
+    predictor = (Predictor.load(args.bundle, args.calibration) if args.calibration
+                 else Predictor.load(args.bundle))
     try:
         result = predictor.predict(_payload(args))
     except InputError as exc:
@@ -77,6 +80,8 @@ def main() -> int:
     else:
         print(f"预测类别：{result.label}")
         print(f"置信度：{result.confidence:.3f}    模型：{result.model_version}")
+        if result.calibrated_confidence is not None:
+            print(f"校准置信度：{result.calibrated_confidence:.3f}（估计判对概率，全局映射）")
         print("备选：")
         for item in result.top_k[1:]:
             print(f"  {item['label']}  {item['probability']:.3f}")

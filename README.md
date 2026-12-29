@@ -12,6 +12,11 @@
   `feature_mode=fusion_no_indicator`，τ=0.200）固化成可加载产物，提供 HTTP（FastAPI）与 CLI 两个入口，
   含输入校验、置信度/域外弃权、结构化日志、系统级评估与 16,545,376 行全量实测。
   报告见 `shaofeixiang_shenyong_phase4_report.pdf`，产物与模型卡见 `models/phase4/`。
+- **阶段 5**（tag `phase-5-submission`）：创新、部署与最终综合——在冻结的 A3 上增加 2 参数
+  Platt 置信度校准层，并受控评估“按目标错误率的弃权”。固定测试集同一点上 ECE 0.0705→0.0309、
+  Brier 0.1910→0.1813，答案集不变；风险目标在测试集全部未达标，因此只进入展示模式。
+  报告见 `shaofeixiang_shenyong_phase5_report.pdf`，策略文件见 `models/phase5/calibration_policy.json`，
+  监控计划见 `docs/PHASE5_MONITORING.md`。
 
 ## 环境设置
 
@@ -49,7 +54,7 @@ python -m src.evaluate --data data/sample.csv --sample 4000 --seed 42
 ## 运行测试
 
 ```bash
-pytest tests/ -v        # 49 个测试（阶段 2 的 31 个 + 阶段 3 的 18 个）
+pytest tests/ -v        # 87 个测试（阶段 2–5）
 ```
 
 ## 一键验证（推荐）
@@ -121,6 +126,28 @@ python -m scripts.run_demo
 系统在置信度低于 τ（验证集选出，默认目标覆盖率 0.88）或产品线不在训练词表内时**弃权**，
 返回 `abstained=true` 与原因，而不是硬给一个类别。接口契约见 `docs/PHASE4_API.md`。
 
+## 阶段 5 置信度校准与风险受控弃权
+
+```bash
+# 1) 受控评估（约 3–4 分钟，读缓存 split；写结果与策略文件）
+python scripts/phase5_calibration.py
+
+# 2) 带校准层的命令行输出（可选；不传 --calibration 时与阶段 4 完全一致）
+python -m scripts.predict_cli --product "Debt collection" \
+    --calibration models/phase5/calibration_policy.json
+
+# 3) 带校准层的 HTTP 接口（可选；也可用环境变量 CALIBRATION_POLICY）
+python -m scripts.serve_api --calibration models/phase5/calibration_policy.json
+
+# 4) 阶段 5 图表
+python scripts/make_figures_phase5.py
+```
+
+校准层是 2 参数 Platt 映射 `p_cal = sigmoid(0.2623·logit(p) − 0.7521)`，不重训、不改预测；
+τ=0.200 映射为 τ_cal=0.247，答案集与覆盖率不变。输出新增可选字段 `calibrated_confidence`。
+**仅允许展示（S1），不允许按风险目标自动放行（S2）**；发布形态与监控阈值见
+`docs/PHASE5_MONITORING.md`，候选发布说明见 `docs/PHASE5_RELEASE_DRAFT.md`。
+
 ## 重新生成报告图表
 
 ```bash
@@ -152,6 +179,9 @@ scripts/predict_cli.py    阶段 4 命令行入口（与 HTTP 共用同一套校
 scripts/system_eval.py    阶段 4 系统级评估：覆盖率、延迟、异常输入、规则基线对照
 scripts/run_demo.py       阶段 4 五个端到端演示场景（含域外输入 3b/3c）
 scripts/batch_full_a3.py  阶段 4 A3 全量流式批处理（16,545,376 行实测）
+src/calibration.py        阶段 5 校准器与 ECE/Brier/可靠性分箱（可 JSON 序列化）
+scripts/phase5_calibration.py  阶段 5 受控评估（B0/E1/E2、bootstrap、子组、风险目标、迁移核对）
+scripts/make_figures_phase5.py 阶段 5 可靠性曲线与风险目标验收图
 scripts/            阶段 3 一键实验入口
 configs/            阶段 3 实验配置
 tools/              样本提取与图表生成脚本

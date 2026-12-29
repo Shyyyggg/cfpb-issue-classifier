@@ -27,6 +27,7 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from .calibration import PlattCalibrator
 from .features import META_COLS, UNKNOWN, complaints_to_frame
 
 logger = logging.getLogger("phase4.service")
@@ -122,9 +123,10 @@ class Prediction:
     warnings: List[str] = field(default_factory=list)
     model_version: str = ""
     latency_ms: float = 0.0
+    calibrated_confidence: Optional[float] = None
 
     def to_dict(self) -> Dict[str, Any]:
-        return {
+        payload = {
             "label": None if self.label is None else str(self.label),
             "confidence": float(round(self.confidence, 4)),
             "abstained": self.abstained,
@@ -137,12 +139,16 @@ class Prediction:
             "model_version": self.model_version,
             "latency_ms": float(round(self.latency_ms, 1)),
         }
+        if self.calibrated_confidence is not None:
+            payload["calibrated_confidence"] = float(round(self.calibrated_confidence, 4))
+        return payload
 
 
 class Predictor:
     """把 bundle 包成可复用的单条推理器。线程内共享是安全的（LR 只读）。"""
 
-    def __init__(self, bundle: Dict[str, Any], tau: Optional[float] = None) -> None:
+    def __init__(self, bundle: Dict[str, Any], tau: Optional[float] = None,
+                 calibrator: Optional[PlattCalibrator] = None) -> None:
         self.builder = bundle["builder"]
         self.model = bundle["model"]
         self.labels: List[str] = list(bundle["labels"])
@@ -152,12 +158,19 @@ class Predictor:
         self.policy = bundle.get("policy", {})
         # 训练集见过的产品线：用于"域外输入"判断
         self.known_products = set(self.builder.encoder_.categories_[0])
+        # 阶段 5：可选置信度校准层；不传则输出与阶段 4 完全一致
+        self.calibrator = calibrator
 
     # ------------------------------------------------------------- 构造
     @classmethod
-    def load(cls, path: str | Path) -> "Predictor":
+    def load(cls, path: str | Path,
+             calibration_path: str | Path | None = None) -> "Predictor":
         bundle = joblib.load(Path(path))
-        return cls(bundle)
+        calibrator = None
+        if calibration_path:
+            policy = json.loads(Path(calibration_path).read_text(encoding="utf-8"))
+            calibrator = PlattCalibrator.from_dict(policy["platt"])
+        return cls(bundle, calibrator=calibrator)
 
     # ------------------------------------------------------------- 推理
     def _frame(self, row: Dict[str, Any]) -> pd.DataFrame:
@@ -188,6 +201,10 @@ class Predictor:
         elif confidence < self.tau:
             abstained, reason = True, "low_confidence"
 
+        calibrated = None
+        if self.calibrator is not None:
+            calibrated = float(self.calibrator.predict(np.array([confidence]))[0])
+
         return Prediction(
             label=None if abstained else classes[order[0]],
             confidence=confidence,
@@ -197,6 +214,7 @@ class Predictor:
             warnings=warnings,
             model_version=self.version,
             latency_ms=(time.perf_counter() - started) * 1000.0,
+            calibrated_confidence=calibrated,
         )
 
     # ------------------------------------------------------------- 元信息
