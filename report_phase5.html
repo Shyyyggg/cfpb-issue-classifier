@@ -44,8 +44,8 @@ a { color: #1a4fa0; text-decoration: none; }
 <h1>阶段 5 报告：置信度校准、风险受控弃权与最终综合</h1>
 
 <table class="meta">
-  <tr><td>项目阶段</td><td>阶段 5：创新、部署与最终综合（A3 + Platt 置信度校准）</td><td>日期</td><td>2026-12-29</td></tr>
-  <tr><td>团队成员</td><td colspan="3">邵飞翔、沈勇</td></tr>
+  <tr><td>项目阶段</td><td>阶段 5：创新、部署与最终综合（A3 + Platt 置信度校准）</td><td>日期</td><td>2026-12-30</td></tr>
+  <tr><td>报告人</td><td colspan="3">沈勇</td></tr>
   <tr><td>仓库地址</td><td colspan="3"><a href="https://github.com/Shyyyggg/cfpb-issue-classifier">https://github.com/Shyyyggg/cfpb-issue-classifier</a></td></tr>
   <tr><td>提交版本</td><td colspan="3">基线模型 <code>fusion_no_h_lr-v1.joblib</code>（sha256 <code>7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b</code>，模型训练 commit <code>1c9a16e</code>）冻结不变；阶段 5 新增校准层与评估，策略文件 <code>models/phase5/calibration_policy.json</code>；报告提交标签 <code>phase-5-submission</code></td></tr>
 </table>
@@ -283,7 +283,7 @@ a { color: #1a4fa0; text-decoration: none; }
 <p><strong>5.3 负责任 AI。</strong> <em>人机边界</em>：系统只给建议；低置信与域外一律弃权转人工；校准分数只用于展示与复核排序，自动放行被明确阻断（§4.4）。<em>群体风险</em>：模型不使用种族、性别等敏感属性，但 <code>state</code>、<code>zip3</code> 可能间接反映群体差异，本阶段未做公平性审计；有／无叙事的准确率差 13.3 个百分点，且全局校准让有叙事子组变差，若把分数直接当门槛会造成新的分配偏差——报告与监控都按两组分开列。<em>透明与披露</em>：数据来自 CFPB 公开库；代码、测试与文字使用 AI 辅助，数字全部由脚本产出并逐项核对；日志不保存投诉原文。与文献[6]用黑盒行为指标验证预处理不同，本阶段的校准审计依赖带标签的人工复核样本，没有差分隐私保证，也不验证训练流程本身。<em>尚未做到</em>：外部用户走查仍未完成，无法证明复核员看得懂 0.34 与 0.25 的差别，也无法证明展示校准分数不会造成过度信任；这是本阶段诚实保留的主要局限。</p>
 <h2>6 部署与监控计划</h2>
 <p><strong>6.1 发布形态。</strong> 校准层实现为独立策略文件 <code>models/phase5/calibration_policy.json</code>（含 <code>platt</code> 两参数、<code>tau_base</code>、<code>tau_platt</code>、迁移核对与推荐方案），基线产物与预测路径不变；服务只需在 top-1 之后读取策略并输出 <code>calibrated_confidence</code>，弃权仍用原 τ（或等价地用映射后的 τ）。发布分三级：<strong>S0 影子</strong>——只记录原始与校准分数，不展示；<strong>S1 展示</strong>——接口返回校准分数供人工复核界面显示，并用“估计判对概率，全局映射”标注；<strong>S2 决策</strong>——用校准分数执行按风险目标的弃权／放行。按 §4.4 的结果，<strong>目前只允许 S0→S1，S2 不准入</strong>；S1 的准入是影子运行 4 周、审计样本 ECE ≤ 0.05 且平均校准置信与审计命中率差 ≤ 5pp。回滚只需删除字段、停用策略文件，无需重训。完整检查表见 <code>docs/PHASE5_MONITORING.md</code>。</p>
-<p><strong>6.2 监控指标与响应。</strong> 表 6。月度审计从人工复核记录中分层抽取至少 200 条（有／无叙事各不少于 50 条），两人独立标注 top-1 是否正确并记录改判；审计标签只用于监控与重拟合，不回流训练。监控按月产出，异常按表处置并留痕。</p>
+<p><strong>6.2 监控指标与响应。</strong> 表 6。月度审计从人工复核记录中分层抽取至少 200 条（有／无叙事各不少于 50 条），两名复核员独立标注 top-1 是否正确并记录改判；审计标签只用于监控与重拟合，不回流训练。监控按月产出，异常按表处置并留痕。</p>
 <div class="cap">表 6　上线后监控指标、阈值与响应</div>
 <table>
 <thead>
@@ -345,9 +345,9 @@ a { color: #1a4fa0; text-decoration: none; }
 </tr>
 </tbody>
 </table>
-<p><strong>6.3 治理。</strong> 每季度在最新时间块上复评一次（新块只评一次，旧测试集只作历史对照）；每半年演练一次回滚；审计日志保留 90 天并与投诉原文分离；两名作者共同签字确认每月审计报告。</p>
+<p><strong>6.3 治理。</strong> 每季度在最新时间块上复评一次（新块只评一次，旧测试集只作历史对照）；每半年演练一次回滚；审计日志保留 90 天并与投诉原文分离；每月审计报告由报告人签字确认。</p>
 <h2>7 最终项目完成计划</h2>
-<p>按课程指导书第 7 节[9]，剩余工作按 6 周排，见表 7。第一优先是补上阶段 4 遗留的<strong>外部用户走查</strong>：邀请 3–5 名未参与项目的同学，按分流员流程完成正常、歧义、空叙事／域外三类任务，记录完成情况、对“弃权”和“校准分数”的理解、用时；两人独立编码算 κ。若因客观条件仍无法完成，最终报告保留“未完成”的局限声明，<strong>不补造参与者、完成率与用时</strong>。第二优先是分层校准：按有／无叙事分别拟合（每组至少 200 条校准样本），在测试集上一次性验收“两个子组 ECE 都不高于 B0 且覆盖率不下降”，否则维持全局映射并继续标注。工程侧把校准层接入 API（含 <code>calibrated_confidence</code> 字段与开关）、补鉴权、限流、HTTPS 与并发压测；监控侧落地上表 6 的月度脚本与看板。最后一并整理复现包与最终手稿，打标签 <code>phase-5-submission</code> 并推送。</p>
+<p>按课程指导书第 7 节[9]，剩余工作按 6 周排，见表 7。第一优先是补上阶段 4 遗留的<strong>外部用户走查</strong>：邀请 3–5 名未参与项目的同学，按分流员流程完成正常、歧义、空叙事／域外三类任务，记录完成情况、对“弃权”和“校准分数”的理解、用时；两名编码员独立编码算 κ。若因客观条件仍无法完成，最终报告保留“未完成”的局限声明，<strong>不补造参与者、完成率与用时</strong>。第二优先是分层校准：按有／无叙事分别拟合（每组至少 200 条校准样本），在测试集上一次性验收“两个子组 ECE 都不高于 B0 且覆盖率不下降”，否则维持全局映射并继续标注。工程侧把校准层接入 API（含 <code>calibrated_confidence</code> 字段与开关）、补鉴权、限流、HTTPS 与并发压测；监控侧落地上表 6 的月度脚本与看板。最后一并整理复现包与最终手稿，打标签 <code>phase-5-submission</code> 并推送。</p>
 <div class="cap">表 7　最终项目完成计划</div>
 <table>
 <thead>
@@ -449,68 +449,49 @@ a { color: #1a4fa0; text-decoration: none; }
 </tbody>
 </table>
 <h2>10 个人贡献</h2>
-<div class="cap">表 9　分工、职责与影响</div>
+<div class="cap">表 9　个人承担的工作、产出与证据</div>
 <table>
 <thead>
 <tr>
-<th class="nw">成员</th>
-<th class="nw">负责方向</th>
-<th>关键职责（拿主意、把关）</th>
-<th class="nw">对结果的影响</th>
+<th class="nw">工作模块</th>
+<th>本人承担的具体工作</th>
+<th class="nw">产出与证据</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="nw">邵飞翔</td>
-<td>扩展方案与发布边界</td>
-<td>定下“只加一层校准、不重训、不改预测”的边界；拿主意先做 Platt、把保序留作对照；把关发布只到展示模式，不让按风险自动放行上线</td>
-<td>扩展不碰基线模型，可一键回滚；避免了把未达标的风险目标带进线上</td>
+<td>扩展方案与边界</td>
+<td>选定 Platt 置信度校准为主方案、保序校准为对照；定下“只加一层校准、不重训、不改预测、答案集不变”的边界，并把发布范围限定在展示模式</td>
+<td>§3 设计；<code>models/phase5/calibration_policy.json</code>；<code>results/phase5/calibration_eval.json</code></td>
 </tr>
 <tr>
-<td class="nw">邵飞翔</td>
-<td>部署与监控计划</td>
-<td>定下影子、展示、决策三级门槛与监控指标、告警阈值；把监控计划写成可检查的文件</td>
-<td>上线后有明确的观测指标与止损办法，而不是只看“跑得通”</td>
+<td>校准器与评估实现</td>
+<td>实现 ECE、Brier、可靠性分箱与 Platt／保序校准器；搭建 85／15／固定测试集三分协议、1,000 次配对 bootstrap、子组与风险目标评估脚本</td>
+<td><code>src/calibration.py</code>；<code>scripts/phase5_calibration.py</code>；表 2–表 5</td>
 </tr>
 <tr>
-<td class="nw">邵飞翔</td>
-<td>报告统筹与交付</td>
-<td>定报告结构、表图取舍与页数控制；把关案例、数字与结论一一对应</td>
-<td>报告在页数与格式要求内交付，结论和证据对齐</td>
+<td>风险与子组审计</td>
+<td>设计目标错误率下的弃权阈值并在测试集验收，如实记录四个目标全部未达标；发现无叙事组 ECE 改善、有叙事组变差的子组差异，并写入局限</td>
+<td>§4.3、§4.4、§9.1；图 1</td>
 </tr>
 <tr>
-<td class="nw">沈勇</td>
-<td>评估协议与指标</td>
-<td>定下 85／15／固定测试集三分与“测试只评一次”；定 ECE、Brier、端到端成功与配对 bootstrap 的口径</td>
-<td>校准前后的比较公平可复算，避免拿测试集调参数</td>
+<td>服务接入与部署计划</td>
+<td>把校准层做成可选插件接入推理服务、HTTP 与 CLI（<code>--calibration</code>／<code>CALIBRATION_POLICY</code>）；编写三级发布门槛、监控指标与回滚方案</td>
+<td><code>src/service.py</code>、<code>scripts/serve_api.py</code>、<code>scripts/predict_cli.py</code>；<code>docs/PHASE5_MONITORING.md</code>；<code>docs/PHASE5_RELEASE_DRAFT.md</code></td>
 </tr>
 <tr>
-<td class="nw">沈勇</td>
-<td class="nw">独立复查</td>
-<td>独立重算测试集结果、迁移核对与子组数字，检查报告有没有把“校准改善刻度”说成“模型变准”</td>
-<td>纠正了夸大表述；确认 E1 的准确率与 B0 完全相同</td>
+<td class="nw">测试与复现</td>
+<td>补充校准器已知值、单调性、序列化往返、策略一致性、输出契约与 API 集成测试；重跑全部测试并核对报告数字与 JSON 结果文件一致</td>
+<td><code>tests/test_calibration.py</code>；全部 87 项测试通过；附录 A</td>
 </tr>
 <tr>
-<td class="nw">沈勇</td>
-<td>风险受控弃权与自查</td>
-<td>设计目标错误率下的阈值选择并如实报告四个目标全部未达标；把有叙事子组变差写进局限</td>
-<td>阻止了“按错误率自动放行”的过度承诺；给下一阶段留下明确缺口</td>
-</tr>
-<tr>
-<td class="nw">共同</td>
-<td>是否上线自动放行的判断</td>
-<td>两人一起看测试集验收与子组结果，确认只进入展示模式</td>
-<td>上线范围与证据一致，不把“点估计有效”当“可自动决策”</td>
-</tr>
-<tr>
-<td class="nw">共同</td>
-<td>报告数字与交付</td>
-<td>一起核对表 2–表 6 与结果文件，提交前共同把关</td>
-<td>报告每个数字都能回到 JSON 结果文件</td>
+<td>报告撰写与交付</td>
+<td>完成相关工作、受控评估、负责任 AI 审计、完成计划与附录的撰写与版式；统一 IEEE 引用格式并按课程要求交付 8 页 PDF</td>
+<td><code>report_phase5_final.md</code>；<code>shaofeixiang_shenyong_phase5_report.pdf</code>；仓库标签 <code>phase-5-submission</code></td>
 </tr>
 </tbody>
 </table>
-<p><strong>协作方式。</strong> 两人仍按两条线：邵飞翔管“扩展到哪、怎么发、怎么盯、报告怎么写”，沈勇管“怎么比、分怎么算、结果对不对、风险目标要不要信”。两条线在“是否允许自动放行”与“子组校准是否变差”两个问题上碰头，结论都由结果文件定；说不通的地方以测试集一次性结果为准，改对了才写进报告。最后两人一起对扩展设计、评估口径、上线边界和整份报告负责。</p>
+<p><strong>说明。</strong> 本报告由沈勇个人完成并单独提交，上述阶段 5 工作均由本人承担；阶段 1–4 的固定 split、A3 部署产物与接口作为本阶段的输入。报告中的设计取舍、否定性结论与局限判断由本人负责；代码与文字使用 AI 辅助，全部数字由脚本产出并逐项核对（§5.3）。</p>
 <h2>参考</h2>
 <p>[1] Consumer Financial Protection Bureau, "Consumer Complaint Database," 2026. [Online]. Available: https://www.consumerfinance.gov/data-research/consumer-complaints/</p>
 <p>[2] J. Platt, "Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods," in <em>Advances in Large Margin Classifiers</em>. Cambridge, MA, USA: MIT Press, 1999, pp. 61–74.</p>

@@ -51,8 +51,8 @@ a { color: #1a4fa0; text-decoration: none; }
 
 META = [
     ("项目阶段", "阶段 5：创新、部署与最终综合（A3 + Platt 置信度校准）"),
-    ("日期", "2026-12-29"),
-    ("团队成员", "邵飞翔、沈勇"),
+    ("日期", "2026-12-30"),
+    ("报告人", "沈勇"),
     ("仓库地址", '<a href="https://github.com/Shyyyggg/cfpb-issue-classifier">'
                  "https://github.com/Shyyyggg/cfpb-issue-classifier</a>"),
     ("提交版本", '基线模型 <code>fusion_no_h_lr-v1.joblib</code>（sha256 <code>7a9dd9c326aebdb8049a0cbb3acfb37bad856120b40dea3d2ddd1e5e925ed86b</code>，'
